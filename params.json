@@ -11,7 +11,7 @@
     "ertek": 0.0,
     "provenance": "muholdas",
     "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-11-29, területsúlyozott átlag országhatár-maszkkal",
-    "kor_ora": 24,
+    "kor_ora": 48,
     "datum": "2026-11-29",
     "figyelmeztetes": "Műholdas becslés, nem reanalízis. Az Early futás gyors, de kevésbé pontos, mint az ERA5-Land vagy az IMERG Final. Országhatár-maszkkal súlyozva.",
     "hivatkozas": "GPM IMERG, NASA GES DISC"
@@ -20,7 +20,7 @@
     "ertek": 0.26,
     "provenance": "muholdas",
     "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-11-29, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
-    "kor_ora": 24,
+    "kor_ora": 48,
     "datum": "2026-11-29",
     "lefedettseg": 0.952,
     "figyelmeztetes": "Országhatár-maszkkal súlyozva. A minőségszűrés miatt a felhős cellák kimaradnak — erősen felhős napon a maradék minta torzíthat.",
@@ -3548,8 +3548,8 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-11-30T10:06:15+00:00",
-    "datum": "2026-11-29",
+    "lekerve": "2026-12-01T00:09:09+00:00",
+    "datum": "2026-11-30",
     "belepo": {
       "nev": "Duna, Dévény",
       "hozam_m3s": 759.0,
@@ -3559,11 +3559,11 @@
     },
     "kilepo": {
       "nev": "Duna, Baziás",
-      "hozam_m3s": 4800.0,
+      "hozam_m3s": 4750.0,
       "sokeves_atlag_m3s": 4700.0,
       "forras": "INHGA napi hidrológiai bulletin (hidro.ro), prózából kinyerve"
     },
-    "kulonbseg_m3s": 4041.0,
+    "kulonbseg_m3s": 3991.0,
     "duna_profil": [
       {
         "nev": "Duna, Medve",
@@ -3726,20 +3726,20 @@
   },
   "_klima_megjegyzes": "Sokéves vízstressz-viszonyítás az EUMETSAT LSA SAF archívumából, naptári nap szerint. Az arány ET_act/ET_ref; az átlag ugyanannak a naptári napnak az elmúlt évekbeli értékeiből származik. A szórás megmutatja, mennyire ingadozik az adott nap évről évre — ha nagy, a mai eltérés kevésbé rendkívüli.",
   "parolgas_era5_mm_nap": {
-    "ertek": 0.98,
-    "datum": "2026-11-23",
+    "ertek": 0.55,
+    "datum": "2026-11-24",
     "provenance": "modellezett",
     "forras": "ECMWF ERA5-Land reanalízis (total_evaporation), 9 km-es rács, területsúlyozott átlag országhatár-maszkkal",
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 142.2,
+    "sullyedes_cm": 141.8,
     "evek": 10,
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "kut_db": 560,
-    "melyult": 541,
-    "emelkedett": 9,
-    "also_kvartilis": 91.0,
+    "melyult": 540,
+    "emelkedett": 11,
+    "also_kvartilis": 90.0,
     "felso_kvartilis": 209.0,
     "leginkabb": [
       {
@@ -3764,7 +3764,7 @@
       },
       {
         "nev": "Tiszajenő",
-        "cm": 398.0
+        "cm": 397.0
       },
       {
         "nev": "Jászszentlászló",
@@ -3807,23 +3807,23 @@
         ]
       },
       {
-        "nev": "Méntelek",
-        "cm": 355.0,
-        "lat": 46.9611298647258,
-        "lon": 19.5633532894941,
-        "terkep_xy": [
-          511.4,
-          348.6
-        ]
-      },
-      {
         "nev": "Csót-4",
-        "cm": 353.0,
+        "cm": 354.0,
         "lat": 47.3556829949672,
         "lon": 17.6371868159393,
         "terkep_xy": [
           227.5,
           263.1
+        ]
+      },
+      {
+        "nev": "Méntelek",
+        "cm": 354.0,
+        "lat": 46.9611298647258,
+        "lon": 19.5633532894941,
+        "terkep_xy": [
+          511.4,
+          348.6
         ]
       },
       {
@@ -3857,16 +3857,6 @@
         ]
       },
       {
-        "nev": "Csanádpalota",
-        "cm": 315.0,
-        "lat": 46.2430155802294,
-        "lon": 20.7224271183979,
-        "terkep_xy": [
-          682.3,
-          504.3
-        ]
-      },
-      {
         "nev": "Konyár",
         "cm": 315.0,
         "lat": 47.3180843741109,
@@ -3877,8 +3867,18 @@
         ]
       },
       {
+        "nev": "Csanádpalota",
+        "cm": 314.0,
+        "lat": 46.2430155802294,
+        "lon": 20.7224271183979,
+        "terkep_xy": [
+          682.3,
+          504.3
+        ]
+      },
+      {
         "nev": "Kunbaja",
-        "cm": 300.0,
+        "cm": 299.5,
         "lat": 46.0861995210745,
         "lon": 19.4101281891767,
         "terkep_xy": [
@@ -3898,7 +3898,7 @@
       },
       {
         "nev": "Medgyesbodzás",
-        "cm": 263.0,
+        "cm": 262.0,
         "lat": 46.5168292837038,
         "lon": 20.9608802368426,
         "terkep_xy": [
@@ -3917,13 +3917,13 @@
         ]
       },
       {
-        "nev": "Nagyiván (Tiszafüred)",
-        "cm": 253.0,
-        "lat": 47.537371346211,
-        "lon": 20.9163395794625,
+        "nev": "Hajdúnánás",
+        "cm": 252.0,
+        "lat": 47.7709449162053,
+        "lon": 21.4063554991631,
         "terkep_xy": [
-          710.9,
-          223.7
+          783.1,
+          173.1
         ]
       },
       {
@@ -3938,7 +3938,7 @@
       },
       {
         "nev": "Magyarmecske",
-        "cm": 227.0,
+        "cm": 224.0,
         "lat": 45.9492298418416,
         "lon": 17.9643214901695,
         "terkep_xy": [
@@ -3958,7 +3958,7 @@
       },
       {
         "nev": "Lovászpatona",
-        "cm": 207.5,
+        "cm": 204.5,
         "lat": 47.4307031975603,
         "lon": 17.6268114889549,
         "terkep_xy": [
@@ -3998,7 +3998,7 @@
       },
       {
         "nev": "Cserhátsurány",
-        "cm": 90.0,
+        "cm": 85.0,
         "lat": 47.9780696282504,
         "lon": 19.4289904724613,
         "terkep_xy": [
@@ -4984,7 +4984,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-11-30T23:34:37Z",
+    "keszult": "2026-12-01T00:09:15Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
