@@ -8,21 +8,21 @@
     "havi": "NASA/JPL GRACE es GRACE-FO mascon"
   },
   "csapadek_mm_nap": {
-    "ertek": 0.15,
+    "ertek": 0.0,
     "provenance": "muholdas",
-    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-11-30, területsúlyozott átlag országhatár-maszkkal",
-    "kor_ora": 48,
-    "datum": "2026-11-30",
+    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-12-01, területsúlyozott átlag országhatár-maszkkal",
+    "kor_ora": 24,
+    "datum": "2026-12-01",
     "figyelmeztetes": "Műholdas becslés, nem reanalízis. Az Early futás gyors, de kevésbé pontos, mint az ERA5-Land vagy az IMERG Final. Országhatár-maszkkal súlyozva.",
     "hivatkozas": "GPM IMERG, NASA GES DISC"
   },
   "parolgas_mm_nap": {
-    "ertek": 0.18,
+    "ertek": 0.23,
     "provenance": "muholdas",
-    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-11-30, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
-    "kor_ora": 48,
-    "datum": "2026-11-30",
-    "lefedettseg": 0.977,
+    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-12-01, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
+    "kor_ora": 24,
+    "datum": "2026-12-01",
+    "lefedettseg": 0.922,
     "figyelmeztetes": "Országhatár-maszkkal súlyozva. A minőségszűrés miatt a felhős cellák kimaradnak — erősen felhős napon a maradék minta torzíthat.",
     "hivatkozas": "Data provided by the EUMETSAT Satellite Application Facility on Land Surface Analysis (LSA SAF; Trigo et al., 2011), CC BY 4.0"
   },
@@ -75,17 +75,17 @@
     },
     {
       "nev": "Halastavak",
-      "ertek": 4.1,
-      "fogyaszto_m3s": 2.9,
+      "ertek": 2.7,
+      "fogyaszto_m3s": 1.9,
       "fogyaszto": true,
       "fogyaszto_hanyad": 0.7,
       "eves_millio_m3": 356.0,
       "provenance": "modellezett",
-      "megjegyzes": "Éves 356 millió m³, ebből 3% esik erre a hónapra; a kivett vízből 70% nem tér vissza közvetlenül a magyar vízrendszerbe a vizsgált időszakon belül. ÁSZ-jelentés, 2019–2023 átlag: a mezőgazdasági vízhasználat (510 millió m³) kb. 70%-a. Ez bruttó szolgáltatott víz: egy része leeresztéskor visszatér a vízrendszerbe, más része talajvizet táplál."
+      "megjegyzes": "Éves 356 millió m³, ebből 2% esik erre a hónapra; a kivett vízből 70% nem tér vissza közvetlenül a magyar vízrendszerbe a vizsgált időszakon belül. ÁSZ-jelentés, 2019–2023 átlag: a mezőgazdasági vízhasználat (510 millió m³) kb. 70%-a. Ez bruttó szolgáltatott víz: egy része leeresztéskor visszatér a vízrendszerbe, más része talajvizet táplál."
     },
     {
       "nev": "Lakossági ivóvíz",
-      "ertek": 11.1,
+      "ertek": 11.4,
       "fogyaszto_m3s": 2.8,
       "fogyaszto": false,
       "fogyaszto_hanyad": 0.25,
@@ -95,7 +95,7 @@
     },
     {
       "nev": "Ipar (erőművi hűtés nélkül)",
-      "ertek": 9.3,
+      "ertek": 9.0,
       "fogyaszto_m3s": 1.4,
       "fogyaszto": false,
       "fogyaszto_hanyad": 0.15,
@@ -113,30 +113,30 @@
     "megjegyzes": "A kivétel a hőteljesítménnyel skálázódik. A hatvanszoros különbség a két üzemállapot között a lényeg."
   },
   "ontozesigeny": {
-    "datum": "2026-11-30",
-    "et_ref_mm": 0.6,
-    "et_act_mm": 0.18,
-    "vizstressz": 0.294,
+    "datum": "2026-12-01",
+    "et_ref_mm": 0.56,
+    "et_act_mm": 0.23,
+    "vizstressz": 0.412,
     "szanto_ha": 4300000,
     "tartomany": {
       "also": {
         "kc": 0.8,
-        "hiany_mm_nap": 0.3,
-        "m3s": 150
+        "hiany_mm_nap": 0.22,
+        "m3s": 107
       },
       "kozep": {
         "kc": 1.0,
-        "hiany_mm_nap": 0.42,
-        "m3s": 209
+        "hiany_mm_nap": 0.33,
+        "m3s": 163
       },
       "felso": {
         "kc": 1.2,
-        "hiany_mm_nap": 0.54,
-        "m3s": 269
+        "hiany_mm_nap": 0.44,
+        "m3s": 218
       }
     },
     "provenance": "modellezett",
-    "forras": "LSA SAF METREF és DMETv3, 2026-11-30, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
+    "forras": "LSA SAF METREF és DMETv3, 2026-12-01, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
     "figyelmeztetes": "Nagyságrendi számítás, nem öntözési terv. A műholdas tényleges párolgás vegyes felszínborításra vonatkozik, nem tábla szintű növényállományra. A szántóterület helyőrző, KSH-adattal cserélendő."
   },
   "ontozesigeny_beallitas": {
@@ -146,10 +146,10 @@
     "megjegyzes": "Kc: FAO-56 táblázatos növénykoefficiens tartománya a nyári főnövényekre (kukorica, napraforgó, lucerna) a tenyészidőszakban."
   },
   "kivetel_modell": {
-    "datum": "2026-11-30",
-    "honap": 11,
-    "osszes_m3s": 24.5,
-    "fogyaszto_m3s": 7.0,
+    "datum": "2026-12-01",
+    "honap": 12,
+    "osszes_m3s": 23.1,
+    "fogyaszto_m3s": 6.1,
     "provenance": "modellezett",
     "modszer": "Éves statisztikai mennyiség × havi profil ÷ a hónap másodpercei, majd fogyasztó hányaddal szorozva.",
     "figyelmeztetes": "Az éves mennyiségek hivatkozott statisztikák, a HAVI ELOSZLÁS és a FOGYASZTÓ HÁNYAD viszont feltételezés. A pontos adatot a vízkészletjárulék-bevallások és a VGT3 ágazati bontása adná — ezek az OVF-nél kérhetők."
@@ -2750,7 +2750,6 @@
         "lon": 16.7604,
         "sorozat": [
           24.2,
-          24.2,
           24.1,
           24.1,
           24.0,
@@ -3468,7 +3467,6 @@
         "lon": 17.5014,
         "sorozat": [
           19.9,
-          19.9,
           20.0,
           20.0,
           20.1,
@@ -3548,7 +3546,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-02T09:36:23+00:00",
+    "lekerve": "2026-12-02T10:06:17+00:00",
     "datum": "2026-12-01",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3733,13 +3731,13 @@
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 134.0,
+    "sullyedes_cm": 133.0,
     "evek": 10,
     "datum": "2026-12-02",
-    "kut_db": 606,
-    "melyult": 572,
-    "emelkedett": 24,
-    "also_kvartilis": 83.0,
+    "kut_db": 623,
+    "melyult": 585,
+    "emelkedett": 27,
+    "also_kvartilis": 81.0,
     "felso_kvartilis": 208.0,
     "leginkabb": [
       {
@@ -4050,12 +4048,12 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 606 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 623 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
     "ertek": 0.0,
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "allomas_db": 262,
     "provenance": "helyszini",
     "forras": "OMSZ (HungaroMet) nyílt adattár, 262 automata állomás órás csapadékösszege, rácsos területi súlyozással",
@@ -4064,11 +4062,11 @@
   },
   "_helyorzo_takaritas": "2026-08-19: a hozam_be/ki és a keszletvaltozas mezők helyőrzőből tartalékká minősítve — a lap ezeket nem használja, a valódi értéket a mércékből és a mérleg zárásából számoljuk.",
   "et_ref_omsz_mm_nap": {
-    "ertek": 0.46,
-    "datum": "2026-11-30",
-    "allomas_db": 247,
+    "ertek": 0.3,
+    "datum": "2026-12-01",
+    "allomas_db": 248,
     "provenance": "helyszini",
-    "forras": "OMSZ (HungaroMet) nyílt adattár, 247 automata állomás; FAO-56 Penman-Monteith referencia-párolgás hőmérsékletből, páratartalomból, szélsebességből és globálsugárzásból",
+    "forras": "OMSZ (HungaroMet) nyílt adattár, 248 automata állomás; FAO-56 Penman-Monteith referencia-párolgás hőmérsékletből, páratartalomból, szélsebességből és globálsugárzásból",
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
@@ -4994,7 +4992,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-02T09:36:28Z",
+    "keszult": "2026-12-02T10:06:22Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
