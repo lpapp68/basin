@@ -115,48 +115,224 @@ HOKORLAT_C = 30.0
 
 
 
-# ── SSL-kontextus ────────────────────────────────────────────────────────
-# Néhány OVF-mérce (Tiszabecs) hiányos tanúsítványláncot ad: a köztes
-# tanúsítvány nincs a válaszban, ezért a rendszer gyökérkészletével nem
-# hitelesíthető. A certifi naprakész készlete a legtöbb ilyen esetet megoldja.
+# ── A műholdas vízkészlet mutatói (GRACE) ─────────────────────────────────
+# 2026-12-03-i javítás. A korábbi számítás három ponton tévedett:
+#   1. az időtávokat a sor ELEMEIBEN számolta, nem naptári hónapokban: a hiányzó
+#      hónapok (köztük a 2017–2018-as rés) miatt a „tíz év” 2015 elejére nyúlt;
+#   2. a főoldal „egy év alatt” száma két egyetlen hónapot vetett össze — aszályos
+#      nyár végén ez a legszélsőségesebb olvasat. Az éves változás mostantól a
+#      12 havi átlagokból jön, a két azonos hónap csak kiegészítés;
+#   3. a 2021 óta futó egyenleg egyszer, kézzel készült (2026-08-19), és nem
+#      követte az új hónapokat. Mostantól minden futás újraszámolja.
+# A nulla a JPL mascon termékben a 2004.0–2009.999 időszak átlaga. Ezt a sorból
+# ellenőrizzük (a hat év átlaga ~0), és a lap ennek megfelelően nevezi meg.
+
+ALAP_KEZD, ALAP_VEG = 2004 * 12, 2009 * 12 + 11      # 2004-01 … 2009-12, hónap-indexben
+
+
+def _hidx(h):
+    return int(h[:4]) * 12 + int(h[5:7]) - 1
+
+
+def _hnev(i):
+    return f"{i // 12}-{i % 12 + 1:02d}"
+
+
+def _havi_sor(idosor):
+    """Hónap-index → km³. A mascon termékben egy-egy naptári hónap kétszer is
+    előfordul (két megoldás ugyanarra a hónapra): ezeket átlagoljuk."""
+    gy = {}
+    for x in (idosor or {}).get("sorozat") or []:
+        gy.setdefault(_hidx(x["honap"]), []).append(x["km3"])
+    return {i: statistics.fmean(v) for i, v in sorted(gy.items())}
+
+
+def _keres(H, i):
+    """A kért hónap; ha hiányzik, a legközelebbi két hónapon belül. A lap
+    időablaka (2. panel) ugyanígy keres."""
+    for d in (0, -1, 1, -2, 2):
+        if i + d in H:
+            return i + d
+    return None
+
+
+def _atlag12(H, veg, min_db=10):
+    """A veg hónappal záruló 12 hónap átlaga, ha legalább min_db hónap megvan."""
+    v = [H[i] for i in range(veg - 11, veg + 1) if i in H]
+    return statistics.fmean(v) if len(v) >= min_db else None
+
+
+def _meredekseg(H, tol=None):
+    """km³/év, legkisebb négyzetekkel, valós időtengelyen. A hiányzó hónapokat
+    nem pótoljuk. A lap grafikonja ugyanígy illeszt, így a kiírt szám és a
+    kirajzolt vonal ugyanaz."""
+    p = [(i / 12.0, v) for i, v in H.items() if tol is None or i >= tol]
+    if len(p) < 24:
+        return None
+    xa = statistics.fmean(x for x, _ in p)
+    ya = statistics.fmean(y for _, y in p)
+    sxx = sum((x - xa) ** 2 for x, _ in p)
+    return sum((x - xa) * (y - ya) for x, y in p) / sxx if sxx else None
+
+
+def _alap_idoszak(H):
+    """'2004–2009', ha a sor átlaga erre a hat évre ~0 (a termék viszonyítási
+    alapja); különben None, és a lap általános megnevezést használ."""
+    v = [H[i] for i in range(ALAP_KEZD, ALAP_VEG + 1) if i in H]
+    if len(v) < 48:
+        return None, None
+    atl = statistics.fmean(v)
+    return ("2004–2009" if abs(atl) < 0.5 else None), round(atl, 2)
+
 
 def _keszlet_valtozas(idosor):
     """A készlet változásának mérőszámai a GRACE-idősorból.
 
-    Százalékot nem adunk: a GRACE ANOMÁLIÁT mér, nem abszolút készletet —
-    nincs mihez viszonyítani. Helyette a szokásos évszakos ingadozáshoz
-    mérünk, ami magából az adatból jön: az egyes évek szórásának átlaga.
-    Ha a tízéves csökkenés ennek háromszorosa, az értelmezhető állítás.
+    Százalékot nem adunk: a GRACE ANOMÁLIÁT mér, nem abszolút készletet.
+    Helyette a szokásos évszakos ingadozáshoz mérünk (az egyes évek szórásának
+    átlaga), és megadjuk, mekkora kilengés szokásos ugyanabban a mérőszámban.
 
-    Az azonos hónap évről évre külön metszet: ott az évszakos ingadozás
-    kiesik, és a tartós irány marad."""
-    sor = (idosor or {}).get("sorozat") or []
-    if len(sor) < 24:
+    ev_atlag: az utolsó 12 hónap átlaga a megelőző 12-höz — ebben az évszak
+    kiesik, ez a lap éves változása. idotavok: két azonos naptári hónap
+    különbsége (pillanatkép). utolso_honap: a legutóbbi hónap ugyanannak a
+    hónapnak a viszonyítási évekbeli átlagához."""
+    H = _havi_sor(idosor)
+    if len(H) < 24:
         return None
-    km = [x["km3"] for x in sor]
-    ho = [x["honap"] for x in sor]
+    U = max(H)
 
     evek = {}
-    for h, k in zip(ho, km):
-        evek.setdefault(h[:4], []).append(k)
+    for i, v in H.items():
+        evek.setdefault(i // 12, []).append(v)
     szoras = [statistics.pstdev(v) for v in evek.values() if len(v) >= 8]
     ing = statistics.fmean(szoras) if szoras else 1.0
 
+    def tav(n, cimke):
+        j = _keres(H, U - n)
+        if j is None:
+            return None
+        d = H[U] - H[j]
+        return {"cimke": cimke, "honnan": _hnev(j), "hova": _hnev(U),
+                "valtozas_km3": round(d, 2), "ingadozas_szorosa": round(d / ing, 1)}
+
+    idotavok = [t for t in (tav(12, "egy év"), tav(24, "két év"),
+                            tav(60, "öt év"), tav(120, "tíz év")) if t]
+
+    a1, a0 = _atlag12(H, U), _atlag12(H, U - 12)
+    ev_atlag = None
+    if a1 is not None and a0 is not None:
+        ev_atlag = {"cimke": "egy év, 12 havi átlag",
+                    "most": f"{_hnev(U - 11)}–{_hnev(U)}",
+                    "elozo": f"{_hnev(U - 23)}–{_hnev(U - 12)}",
+                    "valtozas_km3": round(a1 - a0, 2),
+                    "ingadozas_szorosa": round((a1 - a0) / ing, 1)}
+
+    # Mekkora kilengés szokásos ugyanabban a mérőszámban — a teljes sorból.
+    yy = [H[i] - H[i - 12] for i in H if i - 12 in H]
+    k12 = []
+    for i in H:
+        b, c = _atlag12(H, i), _atlag12(H, i - 12)
+        if b is not None and c is not None:
+            k12.append(b - c)
+
+    alap, _ = _alap_idoszak(H)
+    alap_ho = [H[i] for i in range(ALAP_KEZD, ALAP_VEG + 1) if i in H and i % 12 == U % 12]
+    utolso_honap = None
+    if alap and len(alap_ho) >= 4:
+        ah = statistics.fmean(alap_ho)
+        utolso_honap = {"honap": _hnev(U), "km3": round(H[U], 2),
+                        "alap_honap_km3": round(ah, 2),
+                        "elteres_km3": round(H[U] - ah, 2)}
+
     return {
         "evszakos_ingadozas_km3": round(ing, 2),
-        "idotavok": [
-            {"cimke": c, "valtozas_km3": round(km[-1] - km[-1-n], 2),
-             "ingadozas_szorosa": round((km[-1] - km[-1-n]) / ing, 1)}
-            for n, c in ((12, "egy év"), (24, "két év"),
-                         (60, "öt év"), (120, "tíz év")) if len(km) > n],
-        "azonos_honap": [{"honap": h, "km3": round(k, 2)}
-                         for h, k in zip(ho, km) if h[5:] == ho[-1][5:]][-12:],
-        "honap_neve": ho[-1][5:],
+        "ev_atlag": ev_atlag,
+        "idotavok": idotavok,
+        "kilenges": {
+            "azonos_honap_km3": round(statistics.pstdev(yy), 2) if len(yy) > 12 else None,
+            "atlag12_km3": round(statistics.pstdev(k12), 2) if len(k12) > 12 else None,
+        },
+        "utolso_honap": utolso_honap,
+        "azonos_honap": [{"honap": _hnev(i), "km3": round(v, 2)}
+                         for i, v in H.items() if i % 12 == U % 12][-12:],
+        "honap_neve": _hnev(U)[5:],
+        "alap_idoszak": alap,
         "provenance": "muholdas",
-        "megjegyzes": ("A változás a legfrissebb ponthoz mérve. Százalék helyett "
-                       "a szokásos évszakos ingadozáshoz viszonyítunk, mert a "
-                       "GRACE anomáliát ad, nem abszolút készletet."),
+        "megjegyzes": ("Az éves változás a legutóbbi és az előző 12 hónap átlagát veti "
+                       "össze, így az évszak kiesik. Az időtávok két azonos naptári "
+                       "hónapot vetnek össze (pillanatkép). Százalék helyett a szokásos "
+                       "évszakos ingadozáshoz viszonyítunk, mert a GRACE anomáliát ad, "
+                       "nem abszolút készletet."),
     }
+
+
+def _keszlet_idosor(idosor):
+    """A grace.py idősora, a sorból újraszámolt trenddel és a viszonyítási
+    időszak pontos megnevezésével. A grace.py hetente fut; ez minden futásban."""
+    if not idosor or not idosor.get("sorozat"):
+        return idosor
+    H = _havi_sor(idosor)
+    if len(H) < 24:
+        return idosor
+    U = max(H)
+    ki = dict(idosor)
+    t10, tt = _meredekseg(H, U - 120), _meredekseg(H)
+    if t10 is not None:
+        ki["trend_km3_ev"] = round(t10, 2)
+        ki["trend_ablak"] = f"{_hnev(min(i for i in H if i >= U - 120))}–{_hnev(U)}"
+    if tt is not None:
+        ki["trend_teljes_km3_ev"] = round(tt, 2)
+    alap, atl = _alap_idoszak(H)
+    ki["alap_atlag_km3"] = atl
+    if alap:
+        ki["alap_idoszak"] = alap
+        ki["egyseg"] = f"km³ anomália a {alap}-es átlaghoz képest"
+        ki["figyelmeztetes"] = (
+            f"ANOMÁLIA, nem abszolút készlet: a nulla a {alap}-es évek átlaga "
+            "(a NASA/JPL mascon termék viszonyítási alapja), nem a teli medence. "
+            "Felbontás kb. 300 km, havi, 1–2 hónapos késéssel. 2017 közepe és "
+            "2018 közepe között adathiány a két műholdpár között.")
+    return ki
+
+
+def _egyenleg(p):
+    """A 2021 eleje óta eltűnt víz: a 2021-es és a legutóbbi 12 hónap átlagának
+    különbsége, minden futásban a legfrissebb hónapig. A tartomány másik széle a
+    legutóbbi hónap a 2021-es azonos hónaphoz mérve."""
+    E = dict(p.get("egyenleg") or {})
+    H = _havi_sor(p.get("keszlet_idosor"))
+    K = 2021 * 12
+    if len(H) < 24 or max(H) < K + 23:
+        return E
+    U = max(H)
+    a0, a1 = _atlag12(H, K + 11), _atlag12(H, U)
+    if a0 is None or a1 is None:
+        return E
+    kum = a1 - a0
+    j = _keres(H, K + U % 12)
+    pont = (H[U] - H[j]) if j is not None else kum
+    E.update({
+        "kezdet": "2021-01-01",
+        "kumulalt_km3": round(kum, 1),
+        "provenance": "muholdas",
+        "forras": (f"NASA/JPL GRACE és GRACE-FO havi sorozat; a 2021-es év és a "
+                   f"legutóbbi 12 hónap ({_hnev(U - 11)}–{_hnev(U)}) átlagának "
+                   f"különbsége, minden frissítéskor újraszámolva"),
+        "ablak": {"elso": "2021-01–2021-12", "utolso": f"{_hnev(U - 11)}–{_hnev(U)}"},
+        "honap_osszevetes": ({"honnan": _hnev(j), "hova": _hnev(U), "km3": round(pont, 1)}
+                             if j is not None else None),
+        "also_becsles": round(min(kum, pont), 1),
+        "felso_becsles": round(max(kum, pont), 1),
+        "becsles_modszer": ("A tartomány két széle két számítás: a 12 havi átlagok "
+                            "különbsége, illetve a legutóbbi hónap a 2021-es azonos "
+                            "hónaphoz mérve."),
+    })
+    return E
+
+# ── SSL-kontextus ────────────────────────────────────────────────────────
+# Néhány OVF-mérce (Tiszabecs) hiányos tanúsítványláncot ad: a köztes
+# tanúsítvány nincs a válaszban, ezért a rendszer gyökérkészletével nem
+# hitelesíthető. A certifi naprakész készlete a legtöbb ilyen esetet megoldja.
 
 def _ssl_kontextus():
     """Egyesített tanúsítvány-készlet: Mozilla gyökerek + magyar Microsec lánc.
@@ -652,13 +828,13 @@ def main():
                         "kor_ora": None, "forras": "a két becslés különbsége"},
         },
         "kivetel_m3s": kivetel,
-        "egyenleg": p["egyenleg"],
+        "egyenleg": _egyenleg(p),
         # A készletváltozás mérőszámai. Százalék helyett a szokásos évszakos
         # ingadozáshoz viszonyítunk: a GRACE anomáliát ad, nincs abszolút
         # nevezője, ezért a százalékhoz kitalált szám kellene. Az ingadozás
         # viszont magából az adatból jön.
         "keszlet_valtozas": _keszlet_valtozas(p.get("keszlet_idosor")),
-        "keszlet_idosor": p.get("keszlet_idosor"),
+        "keszlet_idosor": _keszlet_idosor(p.get("keszlet_idosor")),
         "mdb_falak": p.get("mdb_falak"),
         "talaj_vizhiany": p.get("talaj_vizhiany"),
         # A talajvíz évtizedes süllyedése - a harmadik rekesz, amiről eddig

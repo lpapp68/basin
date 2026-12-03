@@ -314,14 +314,29 @@ if(TW && TW.sullyedes_cm!=null){
 }
 const KS = D.keszlet_idosor, KV = D.keszlet_valtozas;
 if(KS && Array.isArray(KS.sorozat) && KS.sorozat.length){
-  const ut = KS.sorozat[KS.sorozat.length-1], bal = ut.km3/BALATON;
+  // 2026-12-03: a nagy szám a legutóbbi hónapot UGYANANNAK a hónapnak a 2004–2009-es
+  // átlagához méri, így a nyár végi szokásos mélypont nem adódik hozzá. Az éves változás
+  // a 12 havi átlagokat veti össze (az évszak kiesik); két azonos hónap különbsége csak
+  // mellékmondat. Korábban mindkét szám egyetlen hónapból jött: aszályos nyár végén ez a
+  // legszélsőségesebb olvasat volt.
+  const ut = KS.sorozat[KS.sorozat.length-1];
+  const UH = KV && KV.utolso_honap, EA = KV && KV.ev_atlag;
+  const ALAP = KS.alap_idoszak || (KV && KV.alap_idoszak) || "";
+  const bal = (UH ? UH.elteres_km3 : ut.km3)/BALATON;
+  const mihez = UH ? `mint ${ALAP.replace("–"," és ")} között átlagosan, ugyanebben a hónapban`
+                   : (ALAP ? `mint a ${ALAP}-es átlag` : "mint a sokéves átlag");
   const ev = KV && (KV.idotavok||[]).find(t=>t.cimke==="egy év");
+  const valt = EA || ev;
+  const hoNev = HONAPOK[+ut.honap.slice(5,7)-1];
+  const mellek = (EA && ev)
+    ? `Az éves változás a legutóbbi és az előző 12 hónap átlagát veti össze; a két legutóbbi ${hoNev}t összevetve ${dec(Math.abs(ev.valtozas_km3)/BALATON,1)} Balatonnyi a ${ev.valtozas_km3<0?"csökkenés":"növekedés"}. `
+    : "";
   K.push({cim:"Az ország vízkészlete", link:"/keszlet",
     nagy:`${bal<0?"≈ ":"≈ +"}${num(Math.abs(bal))}<small>Balaton</small>`,
-    hol: bal<0 ? "ennyivel kevesebb víz, mint a sokéves átlag" : "ennyivel több víz, mint a sokéves átlag",
-    irany: ev ? `Egy év alatt ${dec(Math.abs(ev.valtozas_km3)/BALATON,1)} Balatonnyit ${ev.valtozas_km3<0?"csökkent":"nőtt"}.` : "",
-    iranyOsztaly: ev ? (ev.valtozas_km3<0?"le":"fel") : "",
-    szoveg:"Két műhold méri, havonta: a folyók, a talaj és a mélyben lévő víz együtt. Egy Balaton kb. 1,9 km³ víz.",
+    hol: `ennyivel ${bal<0?"kevesebb":"több"} víz, ${mihez}`,
+    irany: valt ? `Egy év alatt ${dec(Math.abs(valt.valtozas_km3)/BALATON,1)} Balatonnyit ${valt.valtozas_km3<0?"csökkent":"nőtt"}.` : "",
+    iranyOsztaly: valt ? (valt.valtozas_km3<0?"le":"fel") : "",
+    szoveg:`Két műhold méri, havonta: a folyók, a talaj és a mélyben lévő víz együtt. ${mellek}Egy Balaton kb. 1,9 km³ víz.`,
     datum:`műholdas adat · ${honap(ut.honap)}`});
 }
 $("#kartyak").innerHTML = K.length ? K.map(kartya).join("") : `<p class="nincs">Az adatok most nem tölthetők be.</p>`;

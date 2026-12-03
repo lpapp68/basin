@@ -45,7 +45,7 @@
       {"@type": "PropertyValue", "name": "Párolgás", "unitText": "mm/nap",
        "description": "Tényleges evapotranszspiráció (EUMETSAT LSA SAF DMETv3)"},
       {"@type": "PropertyValue", "name": "Készletváltozás", "unitText": "km3",
-       "description": "Vízkészlet-anomália a sokéves átlaghoz képest (NASA GRACE)"},
+       "description": "Vízkészlet-anomália a 2004–2009-es átlaghoz képest (NASA GRACE)"},
       {"@type": "PropertyValue", "name": "Talaj vízhiánya", "unitText": "mm",
        "description": "A 80 cm-es gyökérzóna vízhiánya, 127 állomás (OVF Aszálymonitoring)"},
       {"@type": "PropertyValue", "name": "Talajvízszint", "unitText": "cm",
@@ -828,10 +828,11 @@ a{color:var(--viz)}
 .valtbe{margin:0 0 14px;font-size:13.5px;line-height:1.6;color:var(--tinta);
   max-width:62ch}
 .valtsorok{display:flex;flex-direction:column;gap:5px}
-.valtsor{display:grid;grid-template-columns:5.5em 1fr 6em 3em;align-items:center;
+.valtsor{display:grid;grid-template-columns:7.6em 1fr 6em 3em;align-items:center;
   gap:11px;padding:5px 0;border-top:1px solid var(--vonal-halk)}
 .valtsor:first-child{border-top:none}
 .valtsor b{font-size:13.5px;color:var(--tinta)}
+.valtsor b small{display:block;font-weight:400;font-size:11px;color:var(--halvany);font-family:var(--mono)}
 .vsav{height:9px;background:color-mix(in oklab,var(--tinta) 7%,transparent);
   display:block}
 .vsav i{display:block;height:100%;background:var(--parolgas)}
@@ -850,7 +851,7 @@ a{color:var(--viz)}
 .ekm{font-family:var(--mono);font-size:10.5px;color:var(--halvany)}
 .valtmegj{margin:10px 0 0;font-size:12px;line-height:1.55;color:var(--halvany)}
 @media(max-width:640px){
-  .valtsor{grid-template-columns:4.6em 1fr 5.2em;font-size:12px}
+  .valtsor{grid-template-columns:6.6em 1fr 5.2em;font-size:12px}
   .vx{display:none}
   .eev,.ekm{font-size:9px}
 }
@@ -1039,9 +1040,9 @@ a{color:var(--viz)}
     </div>
 
     <div class="panel" id="p-egyenleg">
-      <h3>2 · Készlet <span class="pontos">a sokéves átlaghoz mérve</span></h3>
-      <p class="alcim">Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban, mint a sokéves átlagban — a felszíni vizet, a talajnedvességet és a mélyben lévő vizet együtt. A görbén ez a huszonnégy éves sorozat látszik, rajta a hosszú távú irányt mutató egyenesekkel.</p>
-      <p class="alcim">Alatta egyetlen szám: mennyivel kevesebb víz van ma, mint 2021 elején. Ezt az első és az utolsó tizenkét hónap átlagának különbsége adja — így az évszakos ingadozás kiesik, és az marad, ami tartósan eltűnt.</p>
+      <h3>2 · Készlet <span class="pontos">a 2004–2009-es átlaghoz mérve</span></h3>
+      <p class="alcim">Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban, mint 2004 és 2009 között átlagosan — a felszíni vizet, a talajnedvességet és a mélyben lévő vizet együtt. A görbén ez a huszonnégy éves sorozat látszik, rajta a hosszú távú irányt mutató egyenesekkel.</p>
+      <p class="alcim">Alatta a legutóbbi havi érték, ugyanannak a hónapnak a 2004–2009-es átlagához is mérve, és egy összesítő szám: mennyivel kevesebb víz van ma, mint 2021 elején. Ezt a 2021-es és a legutóbbi tizenkét hónap átlagának különbsége adja, minden frissítéskor a legújabb hónapig — így az évszakos ingadozás kiesik, és az marad, ami tartósan eltűnt.</p>
       <p class="alcim">Felül a mostani állapot: a műhold utolsó havi értékéből és az azóta eltelt hónapok szokásos változásából becsült készlet, mellette egy számláló, amely a napi mérleg mostani ütemével fut. Az időablakkal kiválasztod, mekkora időszak változását mutassa: rövid ablakban a napi mérleg beszél, hosszúban a műhold.</p>
       <div class="ablak" id="most2">
         <div class="most-sor">
@@ -1589,7 +1590,7 @@ a{color:var(--viz)}
       const balaton = Math.abs(IS2.trend_km3_ev)*10/R2.terfogat_km3;
       sorok += `<p><b>A tárolt vízmennyiség tíz éve csökkenő trendet mutat.</b>
         A műholdas készlet-anomália <b>${sgn(IS2.sorozat[IS2.sorozat.length-1].km3)} km³</b>
-        a sokéves átlaghoz képest, a tízéves trend
+        a ${IS2.alap_idoszak || "2004–2009"}-es átlaghoz képest (${IS2.veg}), a tízéves trend
         <b>${dec(IS2.trend_km3_ev,2)} km³ évente</b> — nagyjából
         ${dec(balaton,1)} ${R2.nev} tíz év alatt. Ez a lap legstabilabb hosszú távú jelzése: 24 év havi műholdas becslésén alapul, körülbelül 300 km-es természetes felbontással.</p>`;
     }
@@ -1627,17 +1628,29 @@ a{color:var(--viz)}
     const honev = HO[parseInt(V.honap_neve, 10)] || V.honap_neve;
     let h = "";
 
+    // 2026-12-03: az első sor a 12 havi átlagokat veti össze (évszak nélkül); a többi sor
+    // két azonos naptári hónapot, a hónapok kiírásával. Korábban minden sor két egyetlen
+    // hónapot vetett össze, és a „tíz év” a hiányzó hónapok miatt 2015-ig nyúlt vissza.
+    const ALAPV = V.alap_idoszak || "2004–2009", KIL = V.kilenges || {};
     h += "<div class=\"valtfej\">Mennyit változott</div>" +
       "<p class=\"valtbe\">A készlet változása a <b>szokásos évszakos ingadozáshoz</b> " +
       "mérve. Ez a viszonyítás azért kell, mert a műholdas adat eltérést mutat a " +
-      "sokéves átlaghoz képest, nem teljes készletet — nincs mihez százalékot " +
+      ALAPV + "-es átlaghoz képest, nem teljes készletet — nincs mihez százalékot " +
       "számolni. A szokásos ingadozás <b>±" + dec(V.evszakos_ingadozas_km3,1) +
       " km³</b>: ennyivel tér el egy átlagos évben a tavasz a nyár végétől.</p>" +
+      (V.ev_atlag ? "<p class=\"valtbe\">Az <b>első sor</b> a legutóbbi 12 hónap (" + V.ev_atlag.most +
+        ") átlagát veti össze az előző 12 hónapéval: ebben az évszak kiesik, ez az éves változás" +
+        (KIL.atlag12_km3 != null ? " (2002 óta évről évre jellemzően ±" + dec(KIL.atlag12_km3,1) + " km³-t mozdul)" : "") +
+        ". A <b>többi sor</b> két azonos naptári hónapot vet össze, egyetlen hónap pillanatképét" +
+        (KIL.azonos_honap_km3 != null ? " (ez évről évre jellemzően ±" + dec(KIL.azonos_honap_km3,1) + " km³-t mozdul)" : "") +
+        ".</p>" : "") +
       "<div class=\"valtsorok\">";
 
-    V.idotavok.forEach(t => {
+    const VSOROK = (V.ev_atlag ? [Object.assign({}, V.ev_atlag, {cimke:"egy év", al:"12 havi átlag"})] : [])
+      .concat(V.idotavok.map(t => Object.assign({}, t, {al: t.honnan && t.hova ? t.honnan + " → " + t.hova : ""})));
+    VSOROK.forEach(t => {
       const sz = Math.min(Math.abs(t.ingadozas_szorosa) / 4, 1) * 100;
-      h += "<div class=\"valtsor\"><b>" + t.cimke + "</b>" +
+      h += "<div class=\"valtsor\"><b>" + t.cimke + (t.al ? "<small>" + t.al + "</small>" : "") + "</b>" +
         "<span class=\"vsav\"><i style=\"width:" + sz.toFixed(0) + "%\"></i></span>" +
         "<span class=\"vkm\">" + (t.valtozas_km3 > 0 ? "+" : "") +
         dec(t.valtozas_km3,1) + " km³</span>" +
@@ -1660,7 +1673,7 @@ a{color:var(--viz)}
           "<span class=\"ekm\">" + dec(x.km3,0) + "</span></div>";
       });
       h += "</div><p class=\"valtmegj\">A kiemelt oszlop a sorozat legalacsonyabb " +
-        honev + "i értéke. Az alsó szám km³ eltérés a sokéves átlagtól — a hosszabb " +
+        honev + "i értéke. Az alsó szám km³ eltérés a " + ALAPV + "-es átlagtól — a hosszabb " +
         "oszlop kevesebb vizet jelent.</p>";
     }
     const cel = $("#keszletvaltozas");
@@ -2783,7 +2796,25 @@ a{color:var(--viz)}
       `<div class="nagy ${IS.sorozat[IS.sorozat.length-1].km3<0?"neg":""}">`+
       `${sgn(IS.sorozat[IS.sorozat.length-1].km3)}<span class="egys">&nbsp;km³</span></div>`+
       `<div style="margin-top:6px;font-size:12px;color:var(--halvany)">`+
-      `${pr(IS.provenance)} &nbsp;${IS.veg} · ${IS.pontok} havi pont ${IS.kezdet} óta</div>`+
+      `${pr(IS.provenance)} &nbsp;${IS.veg} · ${IS.pontok} havi pont ${IS.kezdet} óta · a ${IS.alap_idoszak || "2004–2009"}-es átlaghoz képest</div>`+
+      // 2026-12-03: a legutóbbi hónap az azonos hónap 2004–2009-es átlagához, és a 2021 óta
+      // eltűnt víz (12 havi átlagok, minden frissítéskor a legújabb hónapig). Az alcím eddig
+      // is ígérte ezt a számot, a panel azonban nem mutatta.
+      (() => {
+        const UH = (D.keszlet_valtozas || {}).utolso_honap, ALAPE = IS.alap_idoszak || "2004–2009";
+        const km = v => sgn(Math.round(v*10)/10);
+        let t = "";
+        if(UH) t += `<p style="font-size:13px;margin:10px 0 0">Ugyanennek a hónapnak a ${ALAPE}-es átlagához mérve ` +
+          `<b style="font-family:var(--mono)">${km(UH.elteres_km3)} km³</b> — kb. ${dec(Math.abs(UH.elteres_km3)/R.terfogat_km3,1)} ${R.nev}. ` +
+          `Így az évszakos ingadozás kiesik a számból.</p>`;
+        if(E && E.provenance === "muholdas" && E.kumulalt_km3 != null) t +=
+          `<p style="font-size:13px;margin:8px 0 0"><b>2021 eleje óta: <span style="font-family:var(--mono)">${km(E.kumulalt_km3)} km³</span></b> ` +
+          `— kb. ${dec(Math.abs(E.kumulalt_km3)/R.terfogat_km3,1)} ${R.nev}. A 2021-es év és a legutóbbi 12 hónap` +
+          `${E.ablak ? ` (${E.ablak.utolso})` : ""} átlagának különbsége.` +
+          (E.honap_osszevetes ? ` Ha csak a legutóbbi hónapot mérjük a 2021-es azonos hónaphoz ` +
+            `(${E.honap_osszevetes.honnan} → ${E.honap_osszevetes.hova}): ${km(E.honap_osszevetes.km3)} km³.` : "") + `</p>`;
+        return t;
+      })() +
       `<svg viewBox="0 0 ${W2} ${H2}" width="100%" style="margin-top:14px" role="img"
         aria-label="Vízkészlet-anomália idősora ${IS.kezdet} és ${IS.veg} között">
         ${racs}${evek}
@@ -2823,15 +2854,15 @@ a{color:var(--viz)}
         `<span>${dec(R.terfogat_km3 / Math.abs(j.m), 1)} év</span></div>`
       ).join("") +
       `<p class="imegj"><b>Ez ütem-összevetés, nem előrejelzés.</b> A műholdas adat ` +
-      `a sokéves átlaghoz mért eltérés, nem a teljes készlet — nincs olyan szint, ` +
+      `a ${IS.alap_idoszak || "2004–2009"}-es átlaghoz mért eltérés, nem a teljes készlet — nincs olyan szint, ` +
       `amely alá esve valami bekövetkezne. A hidrológiai rendszer visszacsatol: ` +
       `ahogy a talajvíz süllyed, a párolgás és a beszivárgás aránya is változik, ` +
       `ezért az egyenes vonal meghosszabbítása félrevezetne.</p></div>` +
       `<p style="font-size:12.5px;color:var(--halvany);margin:6px 0 0">`+
-      `A nulla nem a teli medencét jelenti, hanem a termék sokéves átlagát. `+
+      `A nulla nem a teli medencét jelenti, hanem a ${IS.alap_idoszak || "2004–2009"}-es évek átlagát (a NASA/JPL termék viszonyítási alapja). `+
       `A görbe azt mutatja, hogy egy-egy aszály után <b>visszaáll-e a korábbi szint</b>. `+
       `<b>A négy szaggatott vonal.</b> Különböző hosszú időszakokra illesztett lineáris trend: a teljes idősor 2002-től, valamint a 10, 5 és 3 év. Nem a szint, hanem a <b>meredekségük sorrendje</b> a lényeg: ha a rövidebb időszaké meredekebb, a fogyás <b>gyorsul</b>, ha laposabb, lassul. A négy érték együtt azt mutatja meg, hogy a gyorsulás maga erősödik-e vagy mérséklődik. Az illesztés a meglévő havi pontokra megy, a 2017–2018-as hézagot (a két műholdpár közti átállás) nem pótoljuk ki, mert az kitalált adat volna. `+
-      `Tízéves trend: <b style="font-family:var(--mono);color:var(--rekord)">`+
+      `Tízéves trend${IS.trend_ablak ? ` (${IS.trend_ablak})` : ""}: <b style="font-family:var(--mono);color:var(--rekord)">`+
       `${dec(IS.trend_km3_ev,2)} km³/év</b> — kb. `+
       `${dec(Math.abs(IS.trend_km3_ev)/R.terfogat_km3*10,1)} ${R.nev} tíz év alatt.</p>`+
       `<p style="font-size:11.5px;color:var(--halvany);margin:12px 0 0;padding-top:10px;`+

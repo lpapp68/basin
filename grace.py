@@ -16,7 +16,7 @@ vagy lépcsőzetesen lejjebb marad. A második a komolyabb állítás, és csak 
 
 MIT MÉR A GRACE
 A teljes vízkészlet-anomáliát (TWS): talajnedvesség, felszín alatti víz, felszíni víz,
-hó és jég EGYÜTT, egy sokéves átlaghoz képest, vízoszlop-centiméterben.
+hó és jég EGYÜTT, a 2004–2009-es évek átlagához képest, vízoszlop-centiméterben.
 Nem abszolút készlet — ANOMÁLIA. Ezért mutat a kártya hiányt, nem telítettséget.
 
 KORLÁTOK, AMIKET A LAPNAK KI KELL ÍRNIA
@@ -114,23 +114,32 @@ def main():
         raise RuntimeError("Üres idősor.")
 
     elso, utolso = sor[0], sor[-1]
-    # Tíz év alatti trend: a legutóbbi 120 hónapra illesztett egyenes meredeksége.
-    utolso120 = sor[-120:]
-    x = np.arange(len(utolso120), dtype=float)
-    y = np.array([r["km3"] for r in utolso120])
-    meredekseg = float(np.polyfit(x, y, 1)[0]) * 12.0    # km³/év
+    # Tízéves trend: az utolsó tíz NAPTÁRI év meglévő pontjaira illesztett egyenes,
+    # valós időtengelyen (évben). A lap grafikonja ugyanígy illeszt.
+    # 2026-12-03-ig az utolsó 120 PONTRA illesztettünk egyenletes havi lépést feltételezve:
+    # a hiányzó hónapok miatt ez 11,6 évet nyomott össze tízbe, és a meredekséget
+    # túlbecsülte (−1,51 a helyes −1,44 km³/év helyett).
+    def ev(h):
+        return int(h[:4]) + (int(h[5:7]) - 1) / 12.0
+    veg = ev(utolso["honap"])
+    resz = [r for r in sor if ev(r["honap"]) >= veg - 10]
+    x = np.array([ev(r["honap"]) for r in resz])
+    y = np.array([r["km3"] for r in resz])
+    meredekseg = float(np.polyfit(x, y, 1)[0])            # km³/év
 
     p = json.loads(PARAMS.read_text(encoding="utf-8"))
     p["keszlet_idosor"] = {
         "provenance": "muholdas",
         "forras": "NASA/JPL GRACE és GRACE-FO mascon (PO.DAAC), országhatár-maszkkal",
-        "egyseg": "km³ anomália a termék sokéves átlagához képest",
+        # A JPL mascon termék nullája a 2004.0–2009.999 időszak átlaga.
+        "egyseg": "km³ anomália a 2004–2009-es átlaghoz képest",
         "terulet_km2": round(terulet),
         "kezdet": elso["honap"], "veg": utolso["honap"],
         "pontok": len(sor),
         "trend_km3_ev": round(meredekseg, 2),
-        "figyelmeztetes": ("ANOMÁLIA, nem abszolút készlet: a nulla a termék sokéves "
-                           "átlagát jelenti, nem a teli medencét. Felbontás kb. 300 km, "
+        "figyelmeztetes": ("ANOMÁLIA, nem abszolút készlet: a nulla a 2004–2009-es évek "
+                           "átlaga (a NASA/JPL mascon termék viszonyítási alapja), nem a "
+                           "teli medence. Felbontás kb. 300 km, "
                            "havi, 1–2 hónapos késéssel. 2017 közepe és 2018 közepe között "
                            "adathiány a két műholdpár között."),
         "sorozat": sor,
@@ -140,7 +149,7 @@ def main():
     print(f"{len(sor)} havi pont: {elso['honap']} – {utolso['honap']}")
     print(f"  maszkolt terület: {terulet:,.0f} km²")
     print(f"  legutóbbi érték:  {utolso['km3']:+.1f} km³ ({utolso['cm']:+.1f} cm vízoszlop)")
-    print(f"  tízéves trend:    {meredekseg:+.2f} km³/év")
+    print(f"  tízéves trend:    {meredekseg:+.2f} km³/év ({resz[0]['honap']} – {utolso['honap']})")
     print("\nEzután: python fetch_data.py")
 
 

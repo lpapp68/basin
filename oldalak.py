@@ -43,7 +43,7 @@ OLDALAK = {
         mutat=["#beszivargas-sec"]),
     "keszlet": dict(
         cim="Az ország vízkészlete",
-        lead="Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban a sokéves átlagnál: "
+        lead="Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban, mint 2004 és 2009 között átlagosan: "
              "a folyókban, a talajban és a mélyben együtt. A görbe 2002 óta mutatja a változást.",
         mutat=["#panel-sec", "#valt-sec"],
         rejt=["#panel-sec>.sz", "#panel-sec .jelmagy", "#p-pulzus", "#p-hovalett", "#p-kivetel"]),
