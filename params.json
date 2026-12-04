@@ -3572,7 +3572,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-04T07:05:57+00:00",
+    "lekerve": "2026-12-04T07:36:44+00:00",
     "datum": "2026-12-03",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3760,11 +3760,11 @@
     "sullyedes_cm": 130.0,
     "evek": 10,
     "datum": "2026-12-04",
-    "kut_db": 700,
-    "melyult": 639,
-    "emelkedett": 45,
+    "kut_db": 702,
+    "melyult": 641,
+    "emelkedett": 46,
     "also_kvartilis": 75.0,
-    "felso_kvartilis": 205.0,
+    "felso_kvartilis": 204.5,
     "leginkabb": [
       {
         "nev": "Tiszajenő Cs 56/2",
@@ -3941,16 +3941,6 @@
         ]
       },
       {
-        "nev": "Fertőrákos",
-        "cm": 252.0,
-        "lat": 47.7100936633579,
-        "lon": 16.6608281220053,
-        "terkep_xy": [
-          83.6,
-          186.2
-        ]
-      },
-      {
         "nev": "Hajdúnánás",
         "cm": 252.0,
         "lat": 47.7709449162053,
@@ -3958,6 +3948,16 @@
         "terkep_xy": [
           783.1,
           173.1
+        ]
+      },
+      {
+        "nev": "Fertőrákos",
+        "cm": 252.0,
+        "lat": 47.7100936633579,
+        "lon": 16.6608281220053,
+        "terkep_xy": [
+          83.6,
+          186.2
         ]
       },
       {
@@ -4053,7 +4053,7 @@
       },
       {
         "nev": "Eger",
-        "cm": -3.5,
+        "cm": -3.0,
         "lat": 47.8946522620158,
         "lon": 20.3886224017715,
         "terkep_xy": [
@@ -4074,7 +4074,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 700 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 702 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -5018,7 +5018,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-04T07:06:02Z",
+    "keszult": "2026-12-04T07:36:49Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
