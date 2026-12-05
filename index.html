@@ -711,7 +711,7 @@ p.elojel{font-size:11.5px;color:var(--halvany);margin:14px 0 0;padding-top:10px;
 .bsz-tan{font-size:12.5px;line-height:1.5;color:var(--halvany);margin:0 0 12px;padding:8px 10px;border-left:2px solid var(--viz);background:var(--papir)}
 .bsz-tan div + div{margin-top:4px}
 .bsz-tan b{color:var(--tinta)}
-.bsz-gorbe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin:20px 0 0}
+.bsz-gorbe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin:20px 0 0;align-items:start}
 .bsz-gorbe svg{display:block;width:100%;max-width:420px;height:auto;margin:10px 0 0}
 .bsz-allsor{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;margin:10px 0 0}
 .bsz-allsor > b{width:7em;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--halvany)}
@@ -1165,8 +1165,8 @@ a{color:var(--viz)}
   <p class="forrasmegj">A medence mintázatai: a műholdas párolgási mezőt (EUMETSAT LSA SAF, 0,05°)
   főkomponens-bontás (EOF) írja le néhány visszatérő mintázat összegeként. A lap 8 párolgási és
   3 vízstressz-mintázatot közöl 0,1°-on; hogy ezek mennyit adnak vissza a változékonyságból, azt az
-  illesztésből kihagyott napokon teszteljük. A bontást és a szondák ellenőrzését saját fejlesztésű
-  tanuló algoritmus végzi (i-Tango Tanácsadó Kft.); a lapra az eredmény kerül.</p>
+  illesztésből kihagyott napokon teszteljük. A bontást és a szondák ellenőrzését az EQUORA Institute saját fejlesztésű
+  tanuló algoritmusa végzi; a lapra az eredmény kerül.</p>
 </section>
 
 <div class="alairas">
@@ -1341,8 +1341,8 @@ a{color:var(--viz)}
       const ED = D.tanulo.elorejelzes;
       cel.appendChild(el("p","emegj",
         `<b>Tanuló réteg.</b> A szolgálat minden kiadott előrejelzését eltesszük, és összevetjük a később ` +
-        `mért vízállással (eddig ${num(ED.kiadas_db)} kiadás, ${num(ED.par_db)} összevetés). Mércénként saját ` +
-        `fejlesztésű tanuló algoritmus (i-Tango Tanácsadó Kft.) tanulja a hibát. A szaggatott vörös vonal a ` +
+        `mért vízállással (eddig ${num(ED.kiadas_db)} kiadás, ${num(ED.par_db)} összevetés). Mércénként az EQUORA ` +
+        `Institute saját fejlesztésű tanuló algoritmusa tanulja a hibát. A szaggatott vörös vonal a ` +
         `javított előrejelzés: csak ott jelenik meg, ahol a tanításból kihagyott legutóbbi időszakon ` +
         `pontosabb volt a szolgálatinál. A pontozott vörös vonalak a tanult tévedési sáv (a hibák 10–90%-a).`));
     }
@@ -3499,7 +3499,7 @@ a{color:var(--viz)}
           <div class="bsz-allsor"><b>Országosan</b>${sor(db)}</div>
           <div class="bsz-allsor"><b>Hátság</b>${sor(hdb)}</div>
           <div class="m">${G.ervenyes ? `<b>Vízkorlátozott:</b> a tanult görbe szerint a víz hiánya a lehetséges párolgás negyedénél többet vesz el. ` : ""}<b>Nyugalmi:</b> nedves talajjal is alacsony a párolgás — az évszak korlátozza, ilyenkor töltődik a száraz réteg és a talajvíz. <b>Aktív:</b> aktív növényzet, a párolgás a lehetséges közelében.${G.ervenyes ? ` <b>Mélyről táplált:</b> száraz felső 75 cm mellett a növényzet többet párologtat, mint amit a talaj magyaráz — a víz mélyebbről, akár a talajvízből jön.` : ""}
-          Az állapotbecslés saját fejlesztésű tanuló algoritmussal készül (i-Tango Tanácsadó Kft.); naponta új adatból tanul.</div></div></div>`;
+          Az állapotbecslés az EQUORA Institute saját fejlesztésű tanuló algoritmusával készül, és naponta új adatból tanul.</div></div></div>`;
       }
 
       hova.innerHTML = fej +
@@ -3763,7 +3763,7 @@ a{color:var(--viz)}
          kék: ma kevesebbet párologtat a megszokottnál · okker: többet. A térkép a mintázat alakját mutatja, a szám a mai erősségét.</div>
        <div class="mz-racs2">${ma}${ido}</div>
        ${beta}
-       <p class="mz-lab">Forrás: EUMETSAT LSA SAF napi párolgás és referencia-párolgás, 0,05°. A mintázatokat saját fejlesztésű tanuló algoritmus bontja ki (i-Tango Tanácsadó Kft.); a lapra az eredmény kerül.
+       <p class="mz-lab">Forrás: EUMETSAT LSA SAF napi párolgás és referencia-párolgás, 0,05°. A mintázatokat az EQUORA Institute saját fejlesztésű tanuló algoritmusa bontja ki; a lapra az eredmény kerül.
        Legutóbbi illesztés: ${IL.datum || "—"}, ${IL.napok || "—"} műholdas nap (${IL.elso || ""} – ${IL.utolso || ""}), ${IL.cellak ? num(IL.cellak) : "—"} cella. ${pr("muholdas")}</p>`;
 
     let bazis = null, k = 4;
