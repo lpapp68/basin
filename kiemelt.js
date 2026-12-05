@@ -344,7 +344,7 @@
       if (typeof s !== "string" || s.length > HATAR[k]) return { ok: false, ok_szoveg: `${k}: hossz` };
       if (/[<>]/.test(s)) return { ok: false, ok_szoveg: `${k}: jelölő` };
       if (HELYEK(s).some((h) => !(h in j.ertekek))) return { ok: false, ok_szoveg: `${k}: ismeretlen hely` };
-      if (/\d/.test(s.replace(/\{[a-zA-Z0-9_]+\}/g, ""))) return { ok: false, ok_szoveg: `${k}: szám a helyeken kívül` };
+      if (/\d/.test(s.replace(/\{[a-zA-Z0-9_]+\}/g, "").replace(/Natura 2000/g, ""))) return { ok: false, ok_szoveg: `${k}: szám a helyeken kívül` };
     }
     return { ok: true, jelolt: j };
   }
