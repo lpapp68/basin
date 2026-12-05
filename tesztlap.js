@@ -104,6 +104,8 @@ if (duna) {
   KELL.push(["ov-a-graf", "öntözővíz A grafikon"], ["ov-b-ki", "öntözővíz B összegzés"]);
 }
 // A medence mintázatai és a szondák állapota (2026-11-22): csak ha a tanuló réteg már adott eredményt.
+// Hódtavak (2026-12-05): csak ha az Erdőfigyelő adata már bekerült.
+if (adat.hodtavak && adat.hodtavak.m3) KELL.push(["hodtavak", "hódtavak"]);
 if (adat.tanulo && adat.tanulo.szerkezet) {
   KELL.push(["mintazat", "mintázat-szakasz"], ["szondaallapot", "szondaállapot"]);
 }

@@ -843,6 +843,8 @@ def main():
         # A beszivárgás: az aszálymonitoring órás talajprofiljából számolt
         # nedvesedési front, tárolt víz és zárási arány (beszivargas.py).
         "beszivargas": p.get("beszivargas"),
+        # A hódtavak tárolt vize az Erdőfigyelőből (hodtavak.py).
+        "hodtavak": p.get("hodtavak"),
         # A tanuló réteg eredményei (párolgási állapot, hőmérséklet-korrekció,
         # előrejelzés-javítás). A tanulás a repón kívül fut; ide csak az eredmény
         # kerül, a tanulo.json fájlban.

@@ -216,6 +216,10 @@ fi
 # params.json új tagja már ugyanebben a körben a lapra kerüljön.
 futtat "beszivárgás (órás talajprofil)" python beszivargas.py || true
 
+# Hódtavak (2026-12-05): az Erdőfigyelő nyílt adatából (forest.equora.institute/adat/hodtavak.json) a hódtavak
+# tárolt vize. Naponta egyszer kér, hibánál az előző érték marad.
+futtat "hódtavak (Erdőfigyelő)" python hodtavak.py || true
+
 python fetch_data.py || { echo "!! a mérce-lekérés elhasalt"; exit 1; }
 
 # A duna.json minden futásban elkészül a gyorsítótárból, hálózat nélkül:
