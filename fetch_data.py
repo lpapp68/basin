@@ -845,6 +845,9 @@ def main():
         "beszivargas": p.get("beszivargas"),
         # A hódtavak tárolt vize az Erdőfigyelőből (hodtavak.py).
         "hodtavak": p.get("hodtavak"),
+        # Talajfagy (talajfagy.py) és a hóban tárolt víz a visszatartási ablakkal (hokeszlet.py).
+        "talajfagy": p.get("talajfagy"),
+        "hokeszlet": p.get("hokeszlet"),
         # A tanuló réteg eredményei (párolgási állapot, hőmérséklet-korrekció,
         # előrejelzés-javítás). A tanulás a repón kívül fut; ide csak az eredmény
         # kerül, a tanulo.json fájlban.

@@ -216,6 +216,12 @@ fi
 # params.json új tagja már ugyanebben a körben a lapra kerüljön.
 futtat "beszivárgás (órás talajprofil)" python beszivargas.py || true
 
+# Talajfagy és hókészlet (2026-12-05): az aszálymonitoring talajhőmérséklete (10–45 cm, háromóránként)
+# és az OVF hóvízkészlet-táblája (naponta); a kettőből a visszatartási ablak. A hokeszlet.py a talajfagy
+# után fut, mert az ablak a fagyállapotot is olvassa.
+futtat "talajfagy (talajhőmérséklet)" python talajfagy.py || true
+futtat "hókészlet (OVF)" python hokeszlet.py || true
+
 # Hódtavak (2026-12-05): az Erdőfigyelő nyílt adatából (forest.equora.institute/adat/hodtavak.json) a hódtavak
 # tárolt vize. Naponta egyszer kér, hibánál az előző érték marad.
 futtat "hódtavak (Erdőfigyelő)" python hodtavak.py || true
