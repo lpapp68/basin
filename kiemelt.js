@@ -321,7 +321,7 @@
           kontroll: fmt(H.kontroll_pontok || 0), kontroll_uj: fmt(H.kontroll_uj_viz || 0),
         },
         p: 0.1, p_forras: "heti egyszer frissülő becslés, p = 0,1", kor_nap: korNap(H.keszult, most), tau: 7,
-        link: "/beszivargas", linkSz: "Megnézem a hódtavakat →", reteg: "talaj", adat_ido: H.keszult || "",
+        link: "/beszivargas", linkSz: "Megnézem a hódtavakat →", reteg: "talaj", adat_ido: String(H.keszult || "").slice(0, 10),
       });
     });
 
