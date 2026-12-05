@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "keszult": "2026-12-05T18:08:12Z",
+ "ervenyes_ig": "2026-12-06T02:08:12Z",
+ "jelolt_id": "hodto:2026-12-05",
+ "cim": "{helyek} ismert hódhelyből {uj} helyen jelent meg új nyílt víz a műholdképeken {ev0} óta",
+ "szoveg": "Ezekben a hódtavakban a tavak mélységétől függően {also} és {felso} közötti víz áll.",
+ "osszevetes": "Véletlenszerűen választott patakszakaszokon ugyanezen idő alatt {kontroll} pontból {kontroll_uj} helyen jelent meg új nyílt víz.",
+ "gyanus": [],
+ "indoklas": "Ez a legmagasabb pontú jelölt, az adatai egymással összhangban vannak, és a véletlenszerűen választott patakszakaszokkal való összevetés laikusnak is világosan mutatja a különbséget. A Tyukod-jelöltben az állomásszám ellentmondásos (49 a becslésben, 127 a szövegben), ezt a jelöltet nem választottam.",
+ "jeloltek": [
+  {
+   "id": "hodto:2026-12-05",
+   "pont": 2.981
+  },
+  {
+   "id": "valtozas:Tisza:Szolnok:le",
+   "pont": 2.89
+  },
+  {
+   "id": "talajhet:Katymár:le:2026-12-03",
+   "pont": 2.238
+  },
+  {
+   "id": "szaraz:Tyukod",
+   "pont": 1.683
+  },
+  {
+   "id": "talajviz:Tiszajenő Cs 56/2",
+   "pont": 1.425
+  },
+  {
+   "id": "fagy:Sárospatak:2026-12-05",
+   "pont": 1
+  }
+ ],
+ "keszito": "EQUORA Institute kiemelt-ügynök (Claude Code, claude -p)"
+}
