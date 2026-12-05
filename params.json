@@ -8304,7 +8304,7 @@
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
   },
   "hodtavak": {
-    "futas_utc": "2026-12-05T13:34:29+00:00",
+    "futas_utc": "2026-12-05T19:55:48+00:00",
     "forras": "https://forest.equora.institute/adat/hodtavak.json",
     "modszer": "https://forest.equora.institute/modszer/#hodtavak",
     "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
@@ -8341,7 +8341,101 @@
         "m3_kozep": 7920,
         "epitett_kizarva": 1
       }
-    }
+    },
+    "kozelito": [
+      {
+        "hely": "Lipót környéke",
+        "megye": "Győr-Moson-Sopron",
+        "fajta": "hodgyanus",
+        "helyek": 2,
+        "m3_kozep": 7000
+      },
+      {
+        "hely": "Sáp környéke",
+        "megye": "Hajdú-Bihar",
+        "fajta": "ismert_hodhely",
+        "helyek": 2,
+        "m3_kozep": 3100
+      },
+      {
+        "hely": "Szögliget környéke",
+        "megye": "Borsod-Abaúj-Zemplén",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 1700
+      },
+      {
+        "hely": "Jászfényszaru környéke",
+        "megye": "Jász-Nagykun-Szolnok",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 1500
+      },
+      {
+        "hely": "Tiszaug környéke",
+        "megye": "Bács-Kiskun",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 1500
+      },
+      {
+        "hely": "Diósjenő környéke",
+        "megye": "Nógrád",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 1000
+      },
+      {
+        "hely": "Rétság környéke",
+        "megye": "Nógrád",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 1000
+      },
+      {
+        "hely": "Iván környéke",
+        "megye": "Győr-Moson-Sopron",
+        "fajta": "hodgyanus",
+        "helyek": 1,
+        "m3_kozep": 900
+      },
+      {
+        "hely": "Mende környéke",
+        "megye": "Pest",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 800
+      },
+      {
+        "hely": "Tiszacsege környéke",
+        "megye": "Hajdú-Bihar",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 700
+      },
+      {
+        "hely": "Tiszafüred környéke",
+        "megye": "Jász-Nagykun-Szolnok",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 700
+      },
+      {
+        "hely": "Budaörs környéke",
+        "megye": "Pest",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 400
+      },
+      {
+        "hely": "Tetétlen környéke",
+        "megye": "Hajdú-Bihar",
+        "fajta": "ismert_hodhely",
+        "helyek": 1,
+        "m3_kozep": 200
+      }
+    ],
+    "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
     "futas_utc": "2026-12-05T17:35:05+00:00",

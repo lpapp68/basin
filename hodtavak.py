@@ -42,6 +42,10 @@ def main():
         "evek": i["evek"], "helyek": i["helyek"], "uj_viz_helyek": i["uj_viz_helyek"], "uj_viz_m2": i["uj_viz_m2"],
         "m3": i["m3"], "kontroll_pontok": i["kontroll"]["pontok"], "kontroll_uj_viz": i["kontroll"]["uj_viz_pontok"],
         "melyseg_m": d["modszer"]["melyseg_m"], "megyek": megyek,
+        # Közelítő hely (2026-12-05): kb. 10 km-es négyzet neve és megyéje; a pontos hely környezetvédelmi okból belső adat.
+        "kozelito": [{k: c[k] for k in ("hely", "megye", "fajta", "helyek", "m3_kozep")}
+                     for c in (d.get("kozelito") or {}).get("negyzetek", [])],
+        "kozelito_leiras": (d.get("kozelito") or {}).get("leiras"),
     }
     PARAMS.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"hódtavak: {i['uj_viz_helyek']}/{i['helyek']} helyen új víz, {i['m3']['kozep']} m³ ({i['m3']['also']}–{i['m3']['felso']})")

@@ -125,6 +125,15 @@ h2{font-family:var(--serif);font-size:21px;margin:44px 0 12px;padding-bottom:6px
 .talalat .halk{color:var(--halvany);font-size:14px}
 
 /* Mélyebben */
+.frisseg table{width:100%;border-collapse:collapse;background:var(--papir-2);border:1px solid var(--vonal);font-size:14px}
+.frisseg th,.frisseg td{text-align:left;padding:7px 12px;border-top:1px solid var(--vonal-halk);vertical-align:baseline}
+.frisseg thead th{border-top:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--halvany);font-weight:400}
+.frisseg tbody th{font-weight:600}
+.frisseg td small{color:var(--halvany);margin-left:6px}
+.frisseg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px;background:var(--zold)}
+.frisseg i.kesik{background:var(--parolgas)}
+.frisseg .jel{font-size:12.5px;color:var(--halvany);margin-top:6px}
+@media(max-width:560px){.frisseg th,.frisseg td{padding:6px 8px}.frisseg .utem{display:none}}
 .melyebben{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .melyebben a{display:block;padding:12px 14px;border:1px solid var(--vonal);background:var(--papir-2);
   text-decoration:none;color:var(--tinta)}
@@ -184,6 +193,9 @@ footer a{color:var(--halvany)}
   <a href="/modszertan"><b>Módszertan és források</b><span>minden adat nyilvános</span></a>
   <a href="/reszvetel"><b>Közös kutatás</b><span>egy terület vizsgálata a lap adataiból</span></a>
 </nav>
+
+<h2>Mennyire friss az adat?</h2>
+<div class="frisseg" id="frisseg"></div>
 
 <footer id="lab">
   Kutatási felület · EQUORA Institute · a módszertan hivatkozható:
@@ -471,6 +483,41 @@ if(D.generalva){
   const p = Math.max(0, Math.round((Date.now()-Date.parse(D.generalva))/60000));
   $("#frissites").textContent = `Az adat ${p < 90 ? p+" perce" : Math.round(p/60)+" órája"} frissült. A folyók adata óránként, a talajé naponta, a műholdas készleté havonta érkezik.`;
 }
+/* ── Mennyire friss az adat? (2026-12-05) ────────────────────────────
+   Adatforrásonként a legutóbbi adat ideje, a frissülés üteme, és hogy az adat a szokásos késésen belül van-e
+   (zöld: friss, okker: késik). A határ a forrás saját ritmusa: a folyóknál 3 óra, a műholdas készletnél 4 hónap. */
+(function(){
+  const doboz = $("#frisseg"); if(!doboz) return;
+  const most = Date.now();
+  // „2026.12.05. 19:15”, „2026-12-05 17” (óra), „2026-12-03”, „2026-09” → helyi idő szerinti időpont
+  const ido = s => { const m = /(\d{4})[-.](\d{2})(?:[-.](\d{2}))?\.?(?:\s+(\d{1,2})(?::(\d{2}))?)?/.exec(String(s||"")); if(!m) return null;
+    return m[3] ? new Date(+m[1], +m[2]-1, +m[3], m[4]!=null ? +m[4] : 0, m[5]!=null ? +m[5] : 0).getTime()
+                : new Date(+m[1], +m[2], 0).getTime(); };          // csak hónap: a hónap utolsó napja
+  // A kor a forrás pontosságával: órás adatnál órában, napinál napban („ma”, „tegnap”), havinál hónapban.
+  const kor = r => {
+    if(/^\d{4}-\d{2}$/.test(String(r.s))){ const h = Math.round((most - r.t)/(30.44*864e5)); return h < 1 ? "e hónapban" : `kb. ${h} hónapja`; }
+    if(/\d:\d\d|\d{4}-\d{2}-\d{2}\s+\d/.test(String(r.s))){ const o = (most - r.t)/36e5; return o < 1 ? "egy órán belül" : o < 36 ? `${Math.round(o)} órája` : `${Math.round(o/24)} napja`; }
+    const ma = new Date(); ma.setHours(0,0,0,0); const n = Math.round((ma.getTime() - r.t)/864e5);
+    return n <= 0 ? "ma" : n === 1 ? "tegnap" : `${n} napja`; };
+  const SOR = [
+    ["Folyók (22 főmérce)", (D.mercek||[]).map(m=>m.utolso_ido).filter(Boolean).sort((a,b)=>(ido(b)||0)-(ido(a)||0))[0], "óránként", 3],
+    ["Eső és párolgás", D.merleg_datum, "naponta, 1–2 nap késéssel", 72],
+    ["A talaj vízhiánya", (D.talaj_vizhiany||{}).datum, "naponta", 96],
+    ["Talajfagy", (D.talajfagy||{}).adat_ido, "háromóránként", 8],
+    ["Hó a vízgyűjtőn", (D.hokeszlet||{}).eszleles, "naponta", 48],
+    ["Talajvíz (kutak)", (D.talajviz||{}).datum, "naponta", 96],
+    ["Az ország vízkészlete", (((D.keszlet_idosor||{}).sorozat||[]).slice(-1)[0]||{}).honap, "havonta, 2–3 hónap késéssel", 24*125],
+  ].map(([nev, s, utem, maxOra]) => ({nev, t: ido(s), s, utem, maxOra})).filter(r => r.t);
+  if(!SOR.length) return;
+  const datumSz = r => { const t = String(r.s); if(/^\d{4}-\d{2}$/.test(t)) return honap(t);
+    const o = /(\d{1,2}:\d\d)/.exec(t) || (/\d{4}-\d{2}-\d{2}\s+(\d{1,2})$/.exec(t) || [])[1] && [0, `${/\s(\d{1,2})$/.exec(t)[1]}:00`];
+    return nap(t.replace(/\./g,"-")) + (o ? " " + o[1] : ""); };
+  doboz.innerHTML = `<table><thead><tr><th>Adat</th><th>Legutóbbi adat</th><th class="utem">Frissül</th></tr></thead><tbody>${
+    SOR.map(r => { const kesik = most - r.t > r.maxOra*36e5;
+      return `<tr><th>${esc(r.nev)}</th><td><i class="${kesik?"kesik":""}" title="${kesik?"a szokásosnál régebbi":"friss"}"></i>${esc(datumSz(r))}<small>${kor(r)}</small></td><td class="utem">${esc(r.utem)}</td></tr>`; }).join("")
+  }</tbody></table><div class="jel"><i></i>friss · <i class="kesik"></i>a szokásosnál régebbi. A források és a feldolgozás leírása a <a href="/modszertan">Módszertan</a> oldalon.</div>`;
+})();
+
 window.BASIN_FOOLDAL = {ma, kartyak: K.length, helyek: lista.length, terkep: svg ? svg.innerHTML.length : 0};
 })();
 </script>

@@ -3574,9 +3574,13 @@ a{color:var(--viz)}
     if(!hova || !H || !H.m3) return;
     try{
       const kerek = n => num(Math.round(n/100)*100);
+      const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
       hova.innerHTML = `<div class="hod"><h3>Beaver ponds</h3>
         <p class="hod-fo"><b>${kerek(H.m3.kozep)} m³</b> <span>of water stands in new ponds that appeared at known beaver sites</span> (${H.evek[0]}–${H.evek[1]}), <span>about</span> ${dec(H.m3.kozep/2500,0)} <span>Olympic swimming pools.</span></p>
         <p><span>Of</span> ${H.helyek} <span>known beaver sites,</span> ${H.uj_viz_helyek} <span>show new open water on satellite images; on randomly chosen stream reaches,</span> ${H.kontroll_pontok} <span>points:</span> ${H.kontroll_uj_viz} <span>with new water. The volume depends on pond depth:</span> ${kerek(H.m3.also)}–${kerek(H.m3.felso)} m³.</p>
+        ${(H.kozelito||[]).length ? `<p class="hod-hely"><b><span>Közelítő helyek</span></b> — ${H.kozelito.filter(c=>c.fajta==="ismert_hodhely").map(c=>`${esc(c.hely)} (${esc(c.megye)}${c.helyek>1?`, ${c.helyek} <span>hely</span>`:""})`).join(", ")}.${
+          H.kozelito.some(c=>c.fajta==="hodgyanus") ? ` <span>Hódgyanús új tó, terepen ellenőrizendő:</span> ${H.kozelito.filter(c=>c.fajta==="hodgyanus").map(c=>`${esc(c.hely)} (${esc(c.megye)})`).join(", ")}.` : ""}</p>
+        <p class="bsz-forras"><span>A hód védett faj; a pontos helyet környezetvédelmi okból csak kb. 10 km-es pontossággal közöljük. Térképen: Erdőfigyelő, Változások csoport, Hódtavak réteg.</span></p>` : ""}
         <p class="bsz-forras"><span>A lower bound: ponds under tree cover and those smaller than 300 m² are left out. Measurement and calculation:</span> <a href="${H.modszer}">Erdőfigyelő</a> (Sentinel-2, GBIF).</p></div>`;
     }catch(err){ hova.innerHTML = ""; }
   })();
