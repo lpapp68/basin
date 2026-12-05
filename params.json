@@ -5015,7 +5015,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-05T13:04:24Z",
+    "keszult": "2026-12-05T13:34:27Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8262,5 +8262,45 @@
     "provenance": "szarmaztatott",
     "forras": "OVF Aszálymonitoring hivatalos API (api.php), órás talajnedvesség 10–75 cm és csapadék; talajvízkutak: OVF nyílt adat-API (adatfajta 69)",
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
+  },
+  "hodtavak": {
+    "futas_utc": "2026-12-05T13:34:29+00:00",
+    "forras": "https://forest.equora.institute/adat/hodtavak.json",
+    "modszer": "https://forest.equora.institute/modszer/#hodtavak",
+    "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
+    "keszult": "2026-12-05T13:12:18+00:00",
+    "evek": [
+      2019,
+      2026
+    ],
+    "helyek": 86,
+    "uj_viz_helyek": 12,
+    "uj_viz_m2": 22713,
+    "m3": {
+      "also": 6800,
+      "kozep": 12500,
+      "felso": 20400
+    },
+    "kontroll_pontok": 125,
+    "kontroll_uj_viz": 3,
+    "melyseg_m": {
+      "also": 0.3,
+      "kozep": 0.55,
+      "felso": 0.9
+    },
+    "megyek": {
+      "Veszprém": {
+        "hodgyanus_to": 0,
+        "terulet_ha": 0.0,
+        "m3_kozep": 0,
+        "epitett_kizarva": 4
+      },
+      "Győr-Moson-Sopron": {
+        "hodgyanus_to": 3,
+        "terulet_ha": 1.44,
+        "m3_kozep": 7920,
+        "epitett_kizarva": 1
+      }
+    }
   }
 }
