@@ -106,6 +106,16 @@ jobs:
           if [ -f szerkezet.json ]; then cp szerkezet.json _publish/; fi
           # Hierarchikus lap (2026-11-25): főoldal + aloldalak. Hibás főoldallal nem publikálunk.
           python3 oldalak.py _publish
+          # Változatjel a szkriptekre (2026-12-05): a zóna a .js/.css fájlokat 4 órára a böngésző gyorsítótárában hagyja,
+          # így a visszatérő látogató órákig régi data.js-t látott (és a frissességi tábla is régi kort mutatott).
+          # A HTML mindig újraellenőrződik, ezért a ?v=<tartalom-hash> a friss fájlra mutat; a változatlan fájl gyorsítótárban marad.
+          for f in data.js kiemelt.js merce.js merce.css; do
+            if [ -f "_publish/$f" ]; then
+              h=$(sha1sum "_publish/$f" | cut -c1-10)
+              find _publish -name '*.html' -exec sed -i -E "s#((src|href)=\"/?)${f//./\\.}\"#\1$f?v=$h\"#g" {} +
+            fi
+          done
+          grep -q 'data.js?v=' _publish/index.html || { echo "HIBA: a data.js változatjele hiányzik"; exit 1; }
           node tesztfooldal.js _publish/data.json
           npx --yes wrangler pages deploy _publish \
             --project-name basin --commit-dirty=true
