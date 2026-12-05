@@ -24,7 +24,7 @@ const elem = id => {
     addEventListener() {}, setAttribute() {} });
   return elemek.get(id);
 };
-global.window = { BASIN_DATA: adat };
+global.window = { BASIN_DATA: adat, KIEMELT: require("./kiemelt.js") };
 global.document = { querySelector: s => elem(String(s).replace(/^#/, "")), querySelectorAll: () => [] };
 global.location = { hash: "" };
 
@@ -41,6 +41,16 @@ const nagy = (kartyaHtml.match(/class="nagy"/g) || []).length;
 if (nagy > NAGY_MAX) { console.error(`TÚL SOK NAGY SZÁM: ${nagy} > ${NAGY_MAX}`); hiba++; }
 const latszo = (elem("ma").innerHTML + kartyaHtml).replace(/<[^>]+>/g, " ");
 for (const t of TILTOTT) if (t.test(latszo)) { console.error(`SZAKSZÓ A FŐOLDALON: ${t}`); hiba++; }
+// A kiemelt megfigyelés (kiemelt.js): minden jelölt sablonja hiánytalanul kitölthető, és a blokkban nincs kitöltetlen hely.
+const KM = require("./kiemelt.js");
+const kmLista = KM.jeloltek(adat);
+if (!kmLista.length) { console.error("KIEMELT: nincs jelölt"); hiba++; }
+for (const j of kmLista) for (const k of ["cim", "szoveg", "osszevetes"]) {
+  const t = KM.kitolt(j.sablon[k], j.ertekek);
+  if (/\{[a-zA-Z0-9_]+\}/.test(t)) { console.error(`KIEMELT: kitöltetlen hely (${j.id}, ${k}): ${t}`); hiba++; }
+  if (/(^|[^0-9])-[0-9]/.test(t)) { console.error(`KIEMELT: kötőjeles negatív szám (${j.id}): ${t}`); hiba++; }
+}
+if (/\{[a-zA-Z0-9_]+\}/.test(elem("ma").innerHTML)) { console.error("KIEMELT: kitöltetlen hely a Ma blokkban"); hiba++; }
 const F = window.BASIN_FOOLDAL || {};
 if (hiba) process.exit(1);
-console.log(`Főoldal-teszt OK — kiemelt: „${F.ma && F.ma.cim}”, ${F.kartyak} kártya, ${nagy} nagy szám, ${F.helyek} hely a keresőben.`);
+console.log(`Főoldal-teszt OK — kiemelt: „${F.ma && F.ma.megjelenik && F.ma.megjelenik.cim}” (${kmLista.length} jelölt), ${F.kartyak} kártya, ${nagy} nagy szám, ${F.helyek} hely a keresőben.`);

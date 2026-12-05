@@ -99,6 +99,10 @@ jobs:
           cp -R fonts _publish/ && cp _headers _routes.json 404.html impresszum.html adatkezeles.html og.png _publish/
           # Egy mérce közelről (2026-11-19): az index.html hivatkozik rájuk; a /motor/* továbbító a functions/ alatt él.
           cp merce.js merce.css mercek_tsz.json _publish/
+          # A főoldal kiemelt megfigyelése (2026-12-05): a jelöltek a kiemelt.js-ben, az ütemezett ügynök választása a
+          # kiemelt-ugynok.json-ban (a Mac-en futó ügynök teszi a repóba; ha hiányzik, a lap a saját sorrendjét mutatja).
+          cp kiemelt.js _publish/
+          if [ -f kiemelt-ugynok.json ]; then cp kiemelt-ugynok.json _publish/; fi
           # A medence mintázatai (2026-11-22): a publikus bázis, a tanuló réteg teszi a repóba.
           if [ -f szerkezet.json ]; then cp szerkezet.json _publish/; fi
           # Hierarchikus lap (2026-11-25): főoldal + aloldalak. Hibás főoldallal nem publikálunk.

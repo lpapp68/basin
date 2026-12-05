@@ -100,6 +100,7 @@ h2{font-family:var(--serif);font-size:21px;margin:44px 0 12px;padding-bottom:6px
 .terkepdoboz{position:relative;max-width:900px;margin:0 auto}
 #terkep{display:block;width:100%;height:auto}
 #terkep .pont{cursor:pointer;transition:opacity .15s}
+#terkep .pont.kiemelt{stroke:var(--tinta);stroke-width:3.5}
 #terkep .pont:hover,#terkep .pont:focus{stroke:var(--tinta);stroke-width:2.5;outline:none}
 #terkep .varos{font-family:var(--sans);font-size:15px;fill:var(--halvany);paint-order:stroke;stroke:var(--papir-2);stroke-width:4}
 #terkep .folyonev{font-family:var(--serif);font-style:italic;font-size:17px;fill:var(--viz);opacity:.8;paint-order:stroke;stroke:var(--papir-2);stroke-width:4}
@@ -192,6 +193,7 @@ footer a{color:var(--halvany)}
 </footer>
 </div>
 
+<script src="/kiemelt.js"></script>
 <script src="/data.js"></script>
 <script>
 (function(){
@@ -214,57 +216,44 @@ const tav = (a,b) => { const R=6371, r=Math.PI/180, dl=(b[0]-a[0])*r, dn=(b[1]-a
   const h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
 const ekezetlen = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 
-/* ── 1. Ma: a nap kiemelt megfigyelése ─────────────────────────────────
-   Minden jelölt kap egy súlyt; a legnagyobb nyer. A súly azt méri, mennyi új
-   információt hordoz a megfigyelés ma: a ritka esemény (kisvíz-rekord) erősebb,
-   mint a friss eső, az pedig erősebb, mint a lassan változó állapot. */
-const jeloltek = [];
+/* ── 1. Ma: a nap kiemelt megfigyelése (kiemelt.js, 2026-12-05) ──────────
+   A jelöltek és a sorrend a kiemelt.js-ben: pont = meglepetés (bit) × frissesség; minden jelölt egy helyhez és
+   számhoz kötött tény. A látogató által 1 óránál régebben, 3 napon belül látott tény hátrébb kerül; az ütemezett
+   ügynök választása (/kiemelt-ugynok.json) érvényessége alatt elöl áll, a számokat akkor is a data.json adja. */
+const KM = window.KIEMELT;
 const mercek = D.mercek || [];
 const rekord = mercek.filter(m => m.rekord_alatt);
-if(rekord.length){
-  jeloltek.push({suly:100, cim:`${rekord.length} mércén a víz a valaha mért legalacsonyabb szint alatt van`,
-    szoveg:`${rekord.map(m=>`${esc(m.folyo)}, ${esc(m.nev)}`).join(" · ")}. A folyó ezeken a helyeken alacsonyabban jár, mint a mérések kezdete óta bármikor.`,
-    link:"/folyok", linkSz:"Megnézem a mércéket →",
-    miert:"A kisvíz-rekord ritka esemény, ezért ma ez a legfontosabb hír a lapon."});
-}
-const B = D.beszivargas, H = B && B.hatsag_osszeg;
-if(H && H.P_atlag >= 8 && Array.isArray(B.hatsag) && B.hatsag.length){
-  const kezdetek = B.hatsag.map(a=>a.kezd).filter(Boolean).sort();
-  const vege = (B.ablak||[])[1], kor = vege ? (Date.now()-Date.parse(vege))/864e5 : 99;
-  const le = H.legmelyebb_eloszlas || {}, mely75 = le["75"]||0;
-  // „a nov. 19–22. közötti esők”, hónapváltáskor „a nov. 29–dec. 2. közötti esők”
-  const k1 = nap(kezdetek[0]||""), k2 = nap(kezdetek[kezdetek.length-1]||"");
-  const idoszak = !k1 ? "a legutóbbi eső" : k1 === k2 ? `a ${k1} kezdődött eső`
-      : `a ${k1.replace(/\.$/,"")}–${k2.split(" ")[0] === k1.split(" ")[0] ? k2.split(" ")[1] : k2} közötti esők`;
-  jeloltek.push({suly: kor <= 3 ? 80 + Math.min(15, H.P_atlag/3) : 30,
-    cim:`Duna–Tisza köze · ${idoszak}`,
-    szoveg:`Átlagosan <b>${num(H.P_atlag)} liter eső</b> esett négyzetméterenként. Ebből <b>${num(H.dS_atlag)} liter</b> maradt a talaj felső 75 centiméterében. ` +
-      (mely75 ? `${H.allomas_db} állomás közül ${mely75} helyen a víz 75 centiméter mélyre is lejutott.` : `A víz a legtöbb állomáson ${Object.entries(le).filter(e=>e[0]!=="None").sort((a,b)=>b[1]-a[1])[0]?.[0]||"—"} centiméterig jutott.`),
-    link:"/beszivargas", linkSz:"Megnézem, hogyan haladt lefelé a víz →",
-    miert:"A lap minden nap azt a megfigyelést emeli ki, amelyik a legtöbbet változott. Ma ez a friss eső útja a talajban."});
-}
-const valto = mercek.filter(m => m.valtozas_24h_cm!=null).sort((a,b)=>Math.abs(b.valtozas_24h_cm)-Math.abs(a.valtozas_24h_cm))[0];
-if(valto && Math.abs(valto.valtozas_24h_cm) >= 25){
-  const v = valto.valtozas_24h_cm;
-  jeloltek.push({suly: 50 + Math.min(40, Math.abs(v)/3),
-    cim:`${esc(valto.folyo)}, ${esc(valto.nev)}: egy nap alatt ${num(Math.abs(v))} centimétert ${v>0?"emelkedett":"apadt"} a víz`,
-    szoveg:`A vízállás most ${num(valto.utolso_cm)} cm a helyi mérce nullpontjához képest. Ekkora napi változás áradáskor vagy gyors apadáskor jellemző.`,
-    link:"/folyok", linkSz:"Megnézem a mércéket →",
-    miert:"A lap minden nap azt a megfigyelést emeli ki, amelyik a legtöbbet változott. Ma ez a folyó gyors mozgása."});
-}
+const B = D.beszivargas;
 const TV = D.talaj_vizhiany;
-if(TV && TV.atlag_mm!=null){
-  jeloltek.push({suly:10, cim:`A talajból ${dec(TV.atlag_mm,1)} liter víz hiányzik négyzetméterenként`,
-    szoveg:`Ennyi eső kellene, hogy a szántóföldi növények gyökérzónája (a felső 80 cm) megteljen. Az érték ${TV.allomas_db} mérőállomás átlaga, ${nap(TV.datum)}`,
-    link:"/talaj", linkSz:"Megnézem, hol a legszárazabb →",
-    miert:"Ma egyik mért érték sem változott kiugróan, ezért a lap a talaj állapotát emeli ki."});
+const LATOTT = "basin.kiemelt.latott";
+const latott = (() => { try { const o = JSON.parse(localStorage.getItem(LATOTT) || "{}"); return o && typeof o === "object" ? o : {}; } catch(e){ return {}; } })();
+const kmLista = KM ? KM.jeloltek(D) : [];
+// „2026.12.05. 17:00” → „dec. 5. 17:00”; „2026-12-03” → „dec. 3.”; „2026-09” → „2026. szeptember”
+const idoSz = s => { s = String(s||""); const o = /(\d{1,2}:\d{2})/.exec(s); const d = nap(s.replace(/\./g,"-"));
+  return d ? d + (o ? " " + o[1] : "") : honap(s); };
+const maRajzol = rang => {
+  const j = rang && rang[0];
+  if(!j){ $("#ma").innerHTML = `<p class="nincs">Most egyik forrásból sincs friss adat. A részletek az aloldalakon olvashatók.</p>`; return null; }
+  const m = j.megjelenik, ido = idoSz(j.adat_ido);
+  $("#ma").innerHTML = `<div class="u">Kiemelt megfigyelés${ido ? ` · ${esc(ido)}` : ""}</div><h3>${esc(m.cim)}</h3><p>${esc(m.szoveg)}</p>
+     <a class="tovabb" href="${j.link}">${j.linkSz}</a>${m.osszevetes ? `<div class="miert">${esc(m.osszevetes)}</div>` : ""}`;
+  return j;
+};
+let ma = maRajzol(KM ? KM.rangsor(kmLista, {latott}) : []);
+// Az ütemezett ügynök választása: ha érvényes, és mást mond, mint a helyi sorrend, átvált rá.
+if(KM && typeof fetch === "function" && typeof location !== "undefined" && /^https?:$/.test(location.protocol || "")){
+  fetch("/kiemelt-ugynok.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).then(U => {
+    if(!U) return;
+    const rang = KM.rangsor(kmLista, {latott, ugynok:U});
+    if(rang[0] && (!ma || rang[0].id !== ma.id || rang[0].forras === "ugynok")){ ma = maRajzol(rang); kiemelTerkep(); }
+  }).catch(() => {});
 }
-jeloltek.sort((a,b)=>b.suly-a.suly);
-const ma = jeloltek[0];
-$("#ma").innerHTML = ma
-  ? `<div class="u">Kiemelt megfigyelés</div><h3>${ma.cim}</h3><p>${ma.szoveg}</p>
-     <a class="tovabb" href="${ma.link}">${ma.linkSz}</a><div class="miert">${ma.miert}</div>`
-  : `<p class="nincs">Most egyik forrásból sincs friss adat. A részletek az aloldalakon olvashatók.</p>`;
+// Látottnak számít, ha 10 másodpercig a lapon volt; a 3 napnál régebbi jelölés törlődik.
+if(typeof localStorage !== "undefined") setTimeout(() => { try {
+  if(!ma) return; const o = {...latott}, most = Date.now();
+  for(const k in o) if(!(most - o[k] < 3*864e5)) delete o[k];
+  if(!o[ma.id]) o[ma.id] = most;
+  localStorage.setItem(LATOTT, JSON.stringify(o)); } catch(e){} }, 10000);
 
 /* ── 2. Négy kártya: folyó, talaj, talajvíz, az ország vízkészlete ──── */
 const kartya = o => `<a class="kartya" href="${o.link}">
@@ -465,8 +454,15 @@ if(svg && svg.addEventListener){
   document.querySelectorAll(".retegek button").forEach(b => b.addEventListener("click", () => rajzolTerkep(b.dataset.reteg)));
 }
 // Az alapréteg a kiemelt megfigyeléshez igazodik: friss eső után az eső útja látszik.
-const kezdo = ma && ma.link === "/beszivargas" ? "eso" : ma && ma.link === "/folyok" ? "talaj" : "talaj";
+// A kiemelt tény helye karikát kap a térképen (ha a térkép rétegén szerepel).
+function kiemelTerkep(){
+  if(!svg || !svg.querySelectorAll || !ma) return;
+  if(ma.reteg && RETEG[ma.reteg] && !document.querySelector(`.retegek button[data-reteg="${ma.reteg}"][aria-selected="true"]`)) rajzolTerkep(ma.reteg);
+  svg.querySelectorAll(".pont").forEach(c => c.classList.toggle("kiemelt", !!ma.terkep_nev && c.dataset.nev === ma.terkep_nev));
+}
+const kezdo = (ma && ma.reteg) || "talaj";
 if(!rajzolTerkep(kezdo)) rajzolTerkep("talaj");
+kiemelTerkep();
 // Egy réteg gombja eltűnik, ha nincs hozzá adat.
 document.querySelectorAll && document.querySelectorAll(".retegek button").forEach(b => { if(!(RETEG[b.dataset.reteg]())) b.hidden = true; });
 
