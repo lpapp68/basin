@@ -11,7 +11,7 @@
    Az ügynök csak megfogalmazást ad: a {kulcs} helyekre a lap a mindenkori adatot írja, a szövegében más szám
    nem állhat (ugynokErvenyes). Így minden szám forrása a data.json.
 
-   Böngészőben: window.KIEMELT · Node-ban: require("./kiemelt.js") · parancssor: node kiemelt.js data.json [n]
+   Böngészőben: window.KIEMELT · Node-ban: require("./kiemelt.js") · a felhős ügynök (kiemelt-ugynok Worker) beépítve használja
    © 2026 i-Tango Tanácsadó Kft. (EQUORA Institute) */
 (function (gyoker, gyar) {
   if (typeof module === "object" && module.exports) module.exports = gyar();
@@ -370,11 +370,5 @@
 
   const API = { V, jeloltek, kitolt, ugynokErvenyes, rangsor, nal, nevelo, telepules };
 
-  if (typeof require !== "undefined" && typeof module === "object" && require.main === module) {
-    const fs = require("fs");
-    const D = JSON.parse(fs.readFileSync(process.argv[2] || "data.json", "utf8"));
-    const n = +(process.argv[3] || 8);
-    process.stdout.write(JSON.stringify({ v: V, generalva: D.generalva || null, jeloltek: jeloltek(D).slice(0, n) }, null, 1) + "\n");
-  }
   return API;
 });
