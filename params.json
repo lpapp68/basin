@@ -8,21 +8,21 @@
     "havi": "NASA/JPL GRACE es GRACE-FO mascon"
   },
   "csapadek_mm_nap": {
-    "ertek": 0.05,
+    "ertek": 0.0,
     "provenance": "muholdas",
-    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-12-04, területsúlyozott átlag országhatár-maszkkal",
-    "kor_ora": 48,
-    "datum": "2026-12-04",
+    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-12-05, területsúlyozott átlag országhatár-maszkkal",
+    "kor_ora": 24,
+    "datum": "2026-12-05",
     "figyelmeztetes": "Műholdas becslés, nem reanalízis. Az Early futás gyors, de kevésbé pontos, mint az ERA5-Land vagy az IMERG Final. Országhatár-maszkkal súlyozva.",
     "hivatkozas": "GPM IMERG, NASA GES DISC"
   },
   "parolgas_mm_nap": {
-    "ertek": 0.1,
+    "ertek": 0.08,
     "provenance": "muholdas",
-    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-12-04, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
-    "kor_ora": 48,
-    "datum": "2026-12-04",
-    "lefedettseg": 0.995,
+    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-12-05, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
+    "kor_ora": 24,
+    "datum": "2026-12-05",
+    "lefedettseg": 0.992,
     "figyelmeztetes": "Országhatár-maszkkal súlyozva. A minőségszűrés miatt a felhős cellák kimaradnak — erősen felhős napon a maradék minta torzíthat.",
     "hivatkozas": "Data provided by the EUMETSAT Satellite Application Facility on Land Surface Analysis (LSA SAF; Trigo et al., 2011), CC BY 4.0"
   },
@@ -113,30 +113,30 @@
     "megjegyzes": "A kivétel a hőteljesítménnyel skálázódik. A hatvanszoros különbség a két üzemállapot között a lényeg."
   },
   "ontozesigeny": {
-    "datum": "2026-12-04",
+    "datum": "2026-12-05",
     "et_ref_mm": 0.6,
-    "et_act_mm": 0.1,
-    "vizstressz": 0.169,
+    "et_act_mm": 0.08,
+    "vizstressz": 0.139,
     "szanto_ha": 4300000,
     "tartomany": {
       "also": {
         "kc": 0.8,
-        "hiany_mm_nap": 0.38,
-        "m3s": 188
+        "hiany_mm_nap": 0.4,
+        "m3s": 198
       },
       "kozep": {
         "kc": 1.0,
-        "hiany_mm_nap": 0.5,
-        "m3s": 247
+        "hiany_mm_nap": 0.52,
+        "m3s": 258
       },
       "felso": {
         "kc": 1.2,
-        "hiany_mm_nap": 0.62,
-        "m3s": 307
+        "hiany_mm_nap": 0.64,
+        "m3s": 318
       }
     },
     "provenance": "modellezett",
-    "forras": "LSA SAF METREF és DMETv3, 2026-12-04, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
+    "forras": "LSA SAF METREF és DMETv3, 2026-12-05, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
     "figyelmeztetes": "Nagyságrendi számítás, nem öntözési terv. A műholdas tényleges párolgás vegyes felszínborításra vonatkozik, nem tábla szintű növényállományra. A szántóterület helyőrző, KSH-adattal cserélendő."
   },
   "ontozesigeny_beallitas": {
@@ -146,7 +146,7 @@
     "megjegyzes": "Kc: FAO-56 táblázatos növénykoefficiens tartománya a nyári főnövényekre (kukorica, napraforgó, lucerna) a tenyészidőszakban."
   },
   "kivetel_modell": {
-    "datum": "2026-12-04",
+    "datum": "2026-12-05",
     "honap": 12,
     "osszes_m3s": 23.1,
     "fogyaszto_m3s": 6.1,
@@ -2776,7 +2776,6 @@
         "lon": 16.7604,
         "sorozat": [
           24.0,
-          24.0,
           24.1,
           24.0,
           24.0,
@@ -3490,7 +3489,6 @@
         "lon": 17.5014,
         "sorozat": [
           20.1,
-          20.1,
           20.2,
           20.4,
           20.5,
@@ -3570,7 +3568,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-06T09:35:53+00:00",
+    "lekerve": "2026-12-06T10:06:05+00:00",
     "datum": "2026-12-05",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -4076,18 +4074,18 @@
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
-    "ertek": 0.04,
-    "datum": "2026-12-04",
-    "allomas_db": 259,
+    "ertek": 0.0,
+    "datum": "2026-12-05",
+    "allomas_db": 264,
     "provenance": "helyszini",
-    "forras": "OMSZ (HungaroMet) nyílt adattár, 259 automata állomás órás csapadékösszege, rácsos területi súlyozással",
+    "forras": "OMSZ (HungaroMet) nyílt adattár, 264 automata állomás órás csapadékösszege, rácsos területi súlyozással",
     "figyelmeztetes": "Földi mérés, pontszerű: az állomások között interpolálni kell. A rácsos súlyozás azt kezeli, hogy a hálózat egyenetlen — cellánként átlagolunk, majd a cellák átlagát vesszük, így a sűrűn műszerezett térségek nem nyomják el a ritkábbakat.",
     "hivatkozas": "odp.met.hu"
   },
   "_helyorzo_takaritas": "2026-08-19: a hozam_be/ki és a keszletvaltozas mezők helyőrzőből tartalékká minősítve — a lap ezeket nem használja, a valódi értéket a mércékből és a mérleg zárásából számoljuk.",
   "et_ref_omsz_mm_nap": {
-    "ertek": 0.2,
-    "datum": "2026-12-04",
+    "ertek": 0.26,
+    "datum": "2026-12-05",
     "allomas_db": 249,
     "provenance": "helyszini",
     "forras": "OMSZ (HungaroMet) nyílt adattár, 249 automata állomás; FAO-56 Penman-Monteith referencia-párolgás hőmérsékletből, páratartalomból, szélsebességből és globálsugárzásból",
@@ -4372,127 +4370,127 @@
         "megjegyzes": "a Tisza középső szakasza",
         "pontok": [
           {
-            "ido": "2026-12-05 12:00:00",
-            "cm": -125.0,
+            "ido": "2026-12-06 12:00:00",
+            "cm": -144.0,
             "sav": 2.4
           },
           {
-            "ido": "2026-12-05 18:00:00",
-            "cm": -133.0,
+            "ido": "2026-12-06 18:00:00",
+            "cm": -148.0,
             "sav": 4.7
           },
           {
-            "ido": "2026-12-06 00:00:00",
-            "cm": -141.0,
+            "ido": "2026-12-07 00:00:00",
+            "cm": -152.0,
             "sav": 7.1
           },
           {
-            "ido": "2026-12-06 06:00:00",
-            "cm": -149.0,
+            "ido": "2026-12-07 06:00:00",
+            "cm": -156.0,
             "sav": 9.4
           },
           {
-            "ido": "2026-12-06 12:00:00",
-            "cm": -155.0,
+            "ido": "2026-12-07 12:00:00",
+            "cm": -160.0,
             "sav": 11.3
           },
           {
-            "ido": "2026-12-06 18:00:00",
-            "cm": -161.0,
+            "ido": "2026-12-07 18:00:00",
+            "cm": -163.0,
             "sav": 13.2
           },
           {
-            "ido": "2026-12-07 00:00:00",
+            "ido": "2026-12-08 00:00:00",
             "cm": -166.0,
             "sav": 15.1
           },
           {
-            "ido": "2026-12-07 06:00:00",
-            "cm": -170.0,
+            "ido": "2026-12-08 06:00:00",
+            "cm": -168.0,
             "sav": 17.1
           },
           {
-            "ido": "2026-12-07 12:00:00",
-            "cm": -173.0,
+            "ido": "2026-12-08 12:00:00",
+            "cm": -169.0,
             "sav": 18.5
           },
           {
-            "ido": "2026-12-07 18:00:00",
-            "cm": -175.0,
+            "ido": "2026-12-08 18:00:00",
+            "cm": -170.0,
             "sav": 20.0
           },
           {
-            "ido": "2026-12-08 00:00:00",
-            "cm": -178.0,
+            "ido": "2026-12-09 00:00:00",
+            "cm": -171.0,
             "sav": 21.5
           },
           {
-            "ido": "2026-12-08 06:00:00",
-            "cm": -179.0,
+            "ido": "2026-12-09 06:00:00",
+            "cm": -172.0,
             "sav": 23.0
           },
           {
-            "ido": "2026-12-08 12:00:00",
-            "cm": -181.0,
+            "ido": "2026-12-09 12:00:00",
+            "cm": -172.0,
             "sav": 23.9
           },
           {
-            "ido": "2026-12-08 18:00:00",
-            "cm": -182.0,
+            "ido": "2026-12-09 18:00:00",
+            "cm": -173.0,
             "sav": 24.9
           },
           {
-            "ido": "2026-12-09 00:00:00",
-            "cm": -184.0,
+            "ido": "2026-12-10 00:00:00",
+            "cm": -173.0,
             "sav": 25.8
           },
           {
-            "ido": "2026-12-09 06:00:00",
-            "cm": -185.0,
+            "ido": "2026-12-10 06:00:00",
+            "cm": -174.0,
             "sav": 26.8
           },
           {
-            "ido": "2026-12-09 12:00:00",
-            "cm": -186.0,
+            "ido": "2026-12-10 12:00:00",
+            "cm": -174.0,
             "sav": 28.0
           },
           {
-            "ido": "2026-12-09 18:00:00",
-            "cm": -187.0,
+            "ido": "2026-12-10 18:00:00",
+            "cm": -175.0,
             "sav": 29.3
           },
           {
-            "ido": "2026-12-10 00:00:00",
-            "cm": -188.0,
+            "ido": "2026-12-11 00:00:00",
+            "cm": -176.0,
             "sav": 30.5
           },
           {
-            "ido": "2026-12-10 06:00:00",
-            "cm": -189.0,
+            "ido": "2026-12-11 06:00:00",
+            "cm": -176.0,
             "sav": 31.7
           },
           {
-            "ido": "2026-12-10 12:00:00",
-            "cm": -191.0,
+            "ido": "2026-12-11 12:00:00",
+            "cm": -177.0,
             "sav": 33.4
           },
           {
-            "ido": "2026-12-10 18:00:00",
-            "cm": -192.0,
+            "ido": "2026-12-11 18:00:00",
+            "cm": -178.0,
             "sav": 35.1
           },
           {
-            "ido": "2026-12-11 00:00:00",
-            "cm": -194.0,
+            "ido": "2026-12-12 00:00:00",
+            "cm": -179.0,
             "sav": 36.9
           },
           {
-            "ido": "2026-12-11 06:00:00",
-            "cm": -195.0,
+            "ido": "2026-12-12 06:00:00",
+            "cm": -181.0,
             "sav": 38.6
           }
         ],
-        "valtozas_cm": -70.0,
+        "valtozas_cm": -37.0,
         "orak": 144
       },
       {
@@ -4502,127 +4500,127 @@
         "megjegyzes": "nyitott fal: Szlovákia felől",
         "pontok": [
           {
-            "ido": "2026-12-05 12:00:00",
+            "ido": "2026-12-06 12:00:00",
             "cm": -111.0,
             "sav": 2.2
           },
           {
-            "ido": "2026-12-05 18:00:00",
+            "ido": "2026-12-06 18:00:00",
             "cm": -111.0,
             "sav": 4.5
           },
           {
-            "ido": "2026-12-06 00:00:00",
+            "ido": "2026-12-07 00:00:00",
             "cm": -111.0,
             "sav": 6.7
           },
           {
-            "ido": "2026-12-06 06:00:00",
+            "ido": "2026-12-07 06:00:00",
             "cm": -111.0,
             "sav": 9.0
           },
           {
-            "ido": "2026-12-06 12:00:00",
-            "cm": -111.0,
+            "ido": "2026-12-07 12:00:00",
+            "cm": -110.0,
             "sav": 10.3
           },
           {
-            "ido": "2026-12-06 18:00:00",
-            "cm": -111.0,
-            "sav": 11.7
-          },
-          {
-            "ido": "2026-12-07 00:00:00",
-            "cm": -111.0,
-            "sav": 13.0
-          },
-          {
-            "ido": "2026-12-07 06:00:00",
-            "cm": -111.0,
-            "sav": 14.4
-          },
-          {
-            "ido": "2026-12-07 12:00:00",
-            "cm": -111.0,
-            "sav": 15.1
-          },
-          {
             "ido": "2026-12-07 18:00:00",
-            "cm": -111.0,
-            "sav": 15.8
+            "cm": -110.0,
+            "sav": 11.7
           },
           {
             "ido": "2026-12-08 00:00:00",
             "cm": -111.0,
-            "sav": 16.5
+            "sav": 13.0
           },
           {
             "ido": "2026-12-08 06:00:00",
+            "cm": -110.0,
+            "sav": 14.4
+          },
+          {
+            "ido": "2026-12-08 12:00:00",
+            "cm": -110.0,
+            "sav": 15.1
+          },
+          {
+            "ido": "2026-12-08 18:00:00",
+            "cm": -111.0,
+            "sav": 15.8
+          },
+          {
+            "ido": "2026-12-09 00:00:00",
+            "cm": -111.0,
+            "sav": 16.5
+          },
+          {
+            "ido": "2026-12-09 06:00:00",
             "cm": -112.0,
             "sav": 17.2
           },
           {
-            "ido": "2026-12-08 12:00:00",
+            "ido": "2026-12-09 12:00:00",
             "cm": -113.0,
             "sav": 17.6
           },
           {
-            "ido": "2026-12-08 18:00:00",
-            "cm": -114.0,
+            "ido": "2026-12-09 18:00:00",
+            "cm": -112.0,
             "sav": 18.0
           },
           {
-            "ido": "2026-12-09 00:00:00",
-            "cm": -115.0,
+            "ido": "2026-12-10 00:00:00",
+            "cm": -113.0,
             "sav": 18.4
           },
           {
-            "ido": "2026-12-09 06:00:00",
-            "cm": -116.0,
+            "ido": "2026-12-10 06:00:00",
+            "cm": -114.0,
             "sav": 18.8
           },
           {
-            "ido": "2026-12-09 12:00:00",
-            "cm": -116.0,
+            "ido": "2026-12-10 12:00:00",
+            "cm": -113.0,
             "sav": 19.0
           },
           {
-            "ido": "2026-12-09 18:00:00",
-            "cm": -116.0,
+            "ido": "2026-12-10 18:00:00",
+            "cm": -114.0,
             "sav": 19.3
           },
           {
-            "ido": "2026-12-10 00:00:00",
-            "cm": -117.0,
+            "ido": "2026-12-11 00:00:00",
+            "cm": -114.0,
             "sav": 19.5
           },
           {
-            "ido": "2026-12-10 06:00:00",
-            "cm": -117.0,
+            "ido": "2026-12-11 06:00:00",
+            "cm": -114.0,
             "sav": 19.7
           },
           {
-            "ido": "2026-12-10 12:00:00",
-            "cm": -117.0,
+            "ido": "2026-12-11 12:00:00",
+            "cm": -115.0,
             "sav": 20.5
           },
           {
-            "ido": "2026-12-10 18:00:00",
-            "cm": -118.0,
+            "ido": "2026-12-11 18:00:00",
+            "cm": -115.0,
             "sav": 21.2
           },
           {
-            "ido": "2026-12-11 00:00:00",
-            "cm": -118.0,
+            "ido": "2026-12-12 00:00:00",
+            "cm": -115.0,
             "sav": 22.0
           },
           {
-            "ido": "2026-12-11 06:00:00",
-            "cm": -118.0,
+            "ido": "2026-12-12 06:00:00",
+            "cm": -115.0,
             "sav": 22.7
           }
         ],
-        "valtozas_cm": -7.0,
+        "valtozas_cm": -4.0,
         "orak": 144
       },
       {
@@ -4632,127 +4630,127 @@
         "megjegyzes": "nyitott fal: Románia felől",
         "pontok": [
           {
-            "ido": "2026-12-05 12:00:00",
-            "cm": 138.0,
+            "ido": "2026-12-06 12:00:00",
+            "cm": 137.0,
             "sav": 1.3
           },
           {
-            "ido": "2026-12-05 18:00:00",
-            "cm": 140.0,
+            "ido": "2026-12-06 18:00:00",
+            "cm": 137.0,
             "sav": 2.6
           },
           {
-            "ido": "2026-12-06 00:00:00",
-            "cm": 140.0,
+            "ido": "2026-12-07 00:00:00",
+            "cm": 137.0,
             "sav": 3.9
           },
           {
-            "ido": "2026-12-06 06:00:00",
-            "cm": 140.0,
+            "ido": "2026-12-07 06:00:00",
+            "cm": 137.0,
             "sav": 5.2
           },
           {
-            "ido": "2026-12-06 12:00:00",
-            "cm": 141.0,
+            "ido": "2026-12-07 12:00:00",
+            "cm": 137.0,
             "sav": 7.1
           },
           {
-            "ido": "2026-12-06 18:00:00",
-            "cm": 140.0,
+            "ido": "2026-12-07 18:00:00",
+            "cm": 137.0,
             "sav": 9.0
           },
           {
-            "ido": "2026-12-07 00:00:00",
-            "cm": 141.0,
+            "ido": "2026-12-08 00:00:00",
+            "cm": 137.0,
             "sav": 10.9
           },
           {
-            "ido": "2026-12-07 06:00:00",
-            "cm": 141.0,
+            "ido": "2026-12-08 06:00:00",
+            "cm": 136.0,
             "sav": 12.7
           },
           {
-            "ido": "2026-12-07 12:00:00",
-            "cm": 141.0,
+            "ido": "2026-12-08 12:00:00",
+            "cm": 137.0,
             "sav": 15.2
           },
           {
-            "ido": "2026-12-07 18:00:00",
-            "cm": 141.0,
+            "ido": "2026-12-08 18:00:00",
+            "cm": 137.0,
             "sav": 17.7
           },
           {
-            "ido": "2026-12-08 00:00:00",
-            "cm": 140.0,
+            "ido": "2026-12-09 00:00:00",
+            "cm": 137.0,
             "sav": 20.2
           },
           {
-            "ido": "2026-12-08 06:00:00",
-            "cm": 140.0,
-            "sav": 22.6
-          },
-          {
-            "ido": "2026-12-08 12:00:00",
-            "cm": 140.0,
-            "sav": 24.3
-          },
-          {
-            "ido": "2026-12-08 18:00:00",
-            "cm": 138.0,
-            "sav": 26.0
-          },
-          {
-            "ido": "2026-12-09 00:00:00",
-            "cm": 138.0,
-            "sav": 27.7
-          },
-          {
             "ido": "2026-12-09 06:00:00",
-            "cm": 137.0,
-            "sav": 29.3
+            "cm": 136.0,
+            "sav": 22.6
           },
           {
             "ido": "2026-12-09 12:00:00",
             "cm": 137.0,
-            "sav": 30.2
+            "sav": 24.3
           },
           {
             "ido": "2026-12-09 18:00:00",
             "cm": 137.0,
-            "sav": 31.1
+            "sav": 26.0
           },
           {
             "ido": "2026-12-10 00:00:00",
-            "cm": 135.0,
-            "sav": 32.0
+            "cm": 136.0,
+            "sav": 27.7
           },
           {
             "ido": "2026-12-10 06:00:00",
-            "cm": 134.0,
-            "sav": 33.0
+            "cm": 136.0,
+            "sav": 29.3
           },
           {
             "ido": "2026-12-10 12:00:00",
-            "cm": 134.0,
-            "sav": 33.7
+            "cm": 136.0,
+            "sav": 30.2
           },
           {
             "ido": "2026-12-10 18:00:00",
-            "cm": 133.0,
-            "sav": 34.5
+            "cm": 136.0,
+            "sav": 31.1
           },
           {
             "ido": "2026-12-11 00:00:00",
-            "cm": 133.0,
-            "sav": 35.3
+            "cm": 136.0,
+            "sav": 32.0
           },
           {
             "ido": "2026-12-11 06:00:00",
-            "cm": 132.0,
+            "cm": 136.0,
+            "sav": 33.0
+          },
+          {
+            "ido": "2026-12-11 12:00:00",
+            "cm": 137.0,
+            "sav": 33.7
+          },
+          {
+            "ido": "2026-12-11 18:00:00",
+            "cm": 138.0,
+            "sav": 34.5
+          },
+          {
+            "ido": "2026-12-12 00:00:00",
+            "cm": 139.0,
+            "sav": 35.3
+          },
+          {
+            "ido": "2026-12-12 06:00:00",
+            "cm": 140.0,
             "sav": 36.1
           }
         ],
-        "valtozas_cm": -6.0,
+        "valtozas_cm": 3.0,
         "orak": 144
       },
       {
@@ -4762,123 +4760,123 @@
         "megjegyzes": "nyitott fal: Románia felől",
         "pontok": [
           {
-            "ido": "2026-12-05 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-06 12:00:00",
+            "cm": 138.0,
             "sav": 4.2
           },
           {
-            "ido": "2026-12-05 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-06 18:00:00",
+            "cm": 138.0,
             "sav": 8.4
           },
           {
-            "ido": "2026-12-06 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-07 00:00:00",
+            "cm": 138.0,
             "sav": 12.6
           },
           {
-            "ido": "2026-12-06 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-07 06:00:00",
+            "cm": 138.0,
             "sav": 16.8
           },
           {
-            "ido": "2026-12-06 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-07 12:00:00",
+            "cm": 138.0,
             "sav": 17.4
           },
           {
-            "ido": "2026-12-06 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-07 18:00:00",
+            "cm": 138.0,
             "sav": 17.9
           },
           {
-            "ido": "2026-12-07 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-08 00:00:00",
+            "cm": 138.0,
             "sav": 18.5
           },
           {
-            "ido": "2026-12-07 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-08 06:00:00",
+            "cm": 138.0,
             "sav": 19.1
           },
           {
-            "ido": "2026-12-07 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-08 12:00:00",
+            "cm": 138.0,
             "sav": 20.7
           },
           {
-            "ido": "2026-12-07 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-08 18:00:00",
+            "cm": 138.0,
             "sav": 22.3
           },
           {
-            "ido": "2026-12-08 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-09 00:00:00",
+            "cm": 138.0,
             "sav": 24.0
           },
           {
-            "ido": "2026-12-08 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-09 06:00:00",
+            "cm": 138.0,
             "sav": 25.6
           },
           {
-            "ido": "2026-12-08 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-09 12:00:00",
+            "cm": 138.0,
             "sav": 26.8
           },
           {
-            "ido": "2026-12-08 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-09 18:00:00",
+            "cm": 138.0,
             "sav": 28.1
           },
           {
-            "ido": "2026-12-09 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-10 00:00:00",
+            "cm": 138.0,
             "sav": 29.3
           },
           {
-            "ido": "2026-12-09 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-10 06:00:00",
+            "cm": 138.0,
             "sav": 30.5
           },
           {
-            "ido": "2026-12-09 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-10 12:00:00",
+            "cm": 138.0,
             "sav": 31.2
           },
           {
-            "ido": "2026-12-09 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-10 18:00:00",
+            "cm": 138.0,
             "sav": 31.8
           },
           {
-            "ido": "2026-12-10 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-11 00:00:00",
+            "cm": 138.0,
             "sav": 32.4
           },
           {
-            "ido": "2026-12-10 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-11 06:00:00",
+            "cm": 138.0,
             "sav": 33.0
           },
           {
-            "ido": "2026-12-10 12:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-11 12:00:00",
+            "cm": 138.0,
             "sav": 34.1
           },
           {
-            "ido": "2026-12-10 18:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-11 18:00:00",
+            "cm": 138.0,
             "sav": 35.1
           },
           {
-            "ido": "2026-12-11 00:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-12 00:00:00",
+            "cm": 138.0,
             "sav": 36.2
           },
           {
-            "ido": "2026-12-11 06:00:00",
-            "cm": 135.0,
+            "ido": "2026-12-12 06:00:00",
+            "cm": 138.0,
             "sav": 37.2
           }
         ],
@@ -4892,131 +4890,131 @@
         "megjegyzes": "nyitott fal: Románia felől",
         "pontok": [
           {
-            "ido": "2026-12-05 12:00:00",
-            "cm": -119.0,
+            "ido": "2026-12-06 12:00:00",
+            "cm": -124.0,
             "sav": 1.3
           },
           {
-            "ido": "2026-12-05 18:00:00",
-            "cm": -120.0,
+            "ido": "2026-12-06 18:00:00",
+            "cm": -124.0,
             "sav": 2.6
           },
           {
-            "ido": "2026-12-06 00:00:00",
-            "cm": -120.0,
+            "ido": "2026-12-07 00:00:00",
+            "cm": -124.0,
             "sav": 3.8
           },
           {
-            "ido": "2026-12-06 06:00:00",
-            "cm": -121.0,
+            "ido": "2026-12-07 06:00:00",
+            "cm": -124.0,
             "sav": 5.1
           },
           {
-            "ido": "2026-12-06 12:00:00",
-            "cm": -121.0,
+            "ido": "2026-12-07 12:00:00",
+            "cm": -125.0,
             "sav": 6.7
           },
           {
-            "ido": "2026-12-06 18:00:00",
-            "cm": -122.0,
+            "ido": "2026-12-07 18:00:00",
+            "cm": -125.0,
             "sav": 8.3
           },
           {
-            "ido": "2026-12-07 00:00:00",
-            "cm": -122.0,
+            "ido": "2026-12-08 00:00:00",
+            "cm": -125.0,
             "sav": 9.9
           },
           {
-            "ido": "2026-12-07 06:00:00",
-            "cm": -122.0,
+            "ido": "2026-12-08 06:00:00",
+            "cm": -125.0,
             "sav": 11.5
           },
           {
-            "ido": "2026-12-07 12:00:00",
-            "cm": -122.0,
+            "ido": "2026-12-08 12:00:00",
+            "cm": -125.0,
             "sav": 13.0
           },
           {
-            "ido": "2026-12-07 18:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-08 18:00:00",
+            "cm": -125.0,
             "sav": 14.5
           },
           {
-            "ido": "2026-12-08 00:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-09 00:00:00",
+            "cm": -125.0,
             "sav": 16.0
           },
           {
-            "ido": "2026-12-08 06:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-09 06:00:00",
+            "cm": -125.0,
             "sav": 17.5
           },
           {
-            "ido": "2026-12-08 12:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-09 12:00:00",
+            "cm": -125.0,
             "sav": 18.6
           },
           {
-            "ido": "2026-12-08 18:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-09 18:00:00",
+            "cm": -125.0,
             "sav": 19.8
           },
           {
-            "ido": "2026-12-09 00:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-10 00:00:00",
+            "cm": -125.0,
             "sav": 20.9
           },
           {
-            "ido": "2026-12-09 06:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-10 06:00:00",
+            "cm": -125.0,
             "sav": 22.1
           },
           {
-            "ido": "2026-12-09 12:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-10 12:00:00",
+            "cm": -125.0,
             "sav": 22.8
           },
           {
-            "ido": "2026-12-09 18:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-10 18:00:00",
+            "cm": -125.0,
             "sav": 23.6
           },
           {
-            "ido": "2026-12-10 00:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-11 00:00:00",
+            "cm": -125.0,
             "sav": 24.3
           },
           {
-            "ido": "2026-12-10 06:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-11 06:00:00",
+            "cm": -125.0,
             "sav": 25.0
           },
           {
-            "ido": "2026-12-10 12:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-11 12:00:00",
+            "cm": -125.0,
             "sav": 25.9
           },
           {
-            "ido": "2026-12-10 18:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-11 18:00:00",
+            "cm": -125.0,
             "sav": 26.9
           },
           {
-            "ido": "2026-12-11 00:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-12 00:00:00",
+            "cm": -125.0,
             "sav": 27.8
           },
           {
-            "ido": "2026-12-11 06:00:00",
-            "cm": -123.0,
+            "ido": "2026-12-12 06:00:00",
+            "cm": -124.0,
             "sav": 28.8
           }
         ],
-        "valtozas_cm": -4.0,
+        "valtozas_cm": 0.0,
         "orak": 144
       }
     ],
-    "keszult": "2026-12-06T09:35:56Z",
+    "keszult": "2026-12-06T10:06:10Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8430,12 +8428,12 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-06T06:36:24+00:00",
-    "adat_ido": "2026-12-06 07",
+    "futas_utc": "2026-12-06T10:06:11+00:00",
+    "adat_ido": "2026-12-06 10",
     "allomas": 135,
-    "fagyott_10cm": 3,
+    "fagyott_10cm": 4,
     "fagyott_10cm_24h": 5,
-    "arany_10cm": 0.022,
+    "arany_10cm": 0.03,
     "legmelyebb": {
       "cm": 10,
       "nev": "Sárospatak"
@@ -8443,39 +8441,39 @@
     "leghidegebb": [
       {
         "nev": "Sárospatak",
-        "ido": "2026-12-06 01",
-        "t10": -0.4,
-        "t20": 1.2,
+        "ido": "2026-12-06 07",
+        "t10": -0.6,
+        "t20": 1.3,
         "fagy_cm": 10,
-        "min10_24h": -1.5
+        "min10_24h": -1.3
       },
       {
         "nev": "Szilvásvárad",
-        "ido": "2026-12-06 01",
-        "t10": -0.3,
+        "ido": "2026-12-06 07",
+        "t10": -0.5,
         "t20": 0.6,
         "fagy_cm": 10,
         "min10_24h": -0.5
       },
       {
         "nev": "Gemzse",
-        "ido": "2026-12-06 01",
-        "t10": -0.1,
+        "ido": "2026-12-06 07",
+        "t10": -0.3,
         "t20": 0.2,
         "fagy_cm": 10,
         "min10_24h": -0.7
       },
       {
         "nev": "Tiszaeszlár",
-        "ido": "2026-12-06 01",
-        "t10": 0.1,
-        "t20": 0.6,
-        "fagy_cm": null,
+        "ido": "2026-12-06 07",
+        "t10": 0.0,
+        "t20": 0.7,
+        "fagy_cm": 10,
         "min10_24h": -0.6
       },
       {
         "nev": "Cigánd",
-        "ido": "2026-12-06 01",
+        "ido": "2026-12-06 07",
         "t10": 0.1,
         "t20": 1.5,
         "fagy_cm": null,
@@ -8483,27 +8481,27 @@
       },
       {
         "nev": "Nyíregyháza",
-        "ido": "2026-12-06 01",
+        "ido": "2026-12-06 07",
         "t10": 0.2,
         "t20": 1.1,
         "fagy_cm": null,
         "min10_24h": 0.1
       },
       {
-        "nev": "Prügy",
-        "ido": "2026-12-06 01",
-        "t10": 0.3,
-        "t20": 1.5,
-        "fagy_cm": null,
-        "min10_24h": 0.2
-      },
-      {
         "nev": "Demecser",
-        "ido": "2026-12-06 01",
+        "ido": "2026-12-06 07",
         "t10": 0.3,
         "t20": 1.0,
         "fagy_cm": null,
         "min10_24h": 0.1
+      },
+      {
+        "nev": "Nyírmártonfalva",
+        "ido": "2026-12-06 07",
+        "t10": 0.3,
+        "t20": 1.1,
+        "fagy_cm": null,
+        "min10_24h": 0.2
       }
     ],
     "median_t10": 1.5,
@@ -8528,60 +8526,60 @@
     "forras": "OVF aszálymonitoring (aszalymonitoring.vizugy.hu), talajhőmérséklet 10–45 cm, órás"
   },
   "hokeszlet": {
-    "futas_utc": "2026-12-05T14:04:43+00:00",
-    "eszleles": "2026-12-05",
-    "elozo_eszleles": null,
+    "futas_utc": "2026-12-06T10:06:28+00:00",
+    "eszleles": "2026-12-06",
+    "elozo_eszleles": "2026-12-05",
     "forras": "https://www.hydroinfo.hu/tables/hvktab.html",
     "forras_nev": "OVF Országos Vízjelző Szolgálat",
     "vizgyujtok": {
       "Duna-Nagymaros": {
         "terulet_km2": 183250,
-        "km3": 1.497,
-        "also_1000_km3": 0.894,
-        "felso_2000_km3": 0.297,
+        "km3": 1.627,
+        "also_1000_km3": 1.012,
+        "felso_2000_km3": 0.304,
         "savok": [
           {
             "sav": "0–500",
             "terulet_km2": 97323,
-            "hovastagsag_cm": 3.7,
-            "mm": 6.1,
-            "km3": 0.59
+            "hovastagsag_cm": 4.2,
+            "mm": 7.2,
+            "km3": 0.705
           },
           {
             "sav": "500–1000",
             "terulet_km2": 60312,
-            "hovastagsag_cm": 3.1,
-            "mm": 5.0,
-            "km3": 0.304
+            "hovastagsag_cm": 3.0,
+            "mm": 5.1,
+            "km3": 0.307
           },
           {
             "sav": "1000–1500",
             "terulet_km2": 11849,
-            "hovastagsag_cm": 7.1,
-            "mm": 11.9,
-            "km3": 0.141
+            "hovastagsag_cm": 6.9,
+            "mm": 12.0,
+            "km3": 0.142
           },
           {
             "sav": "1500–2000",
             "terulet_km2": 7468,
-            "hovastagsag_cm": 13.5,
-            "mm": 22.2,
-            "km3": 0.166
+            "hovastagsag_cm": 13.3,
+            "mm": 22.6,
+            "km3": 0.169
           },
           {
             "sav": "2000–4000",
             "terulet_km2": 6708,
-            "hovastagsag_cm": 26.3,
-            "mm": 44.2,
-            "km3": 0.297
+            "hovastagsag_cm": 26.0,
+            "mm": 45.3,
+            "km3": 0.304
           }
         ],
-        "atlag_mm": 8.2
+        "atlag_mm": 8.9
       },
       "Tisza-Szeged": {
         "terulet_km2": 138420,
-        "km3": 0.066,
-        "also_1000_km3": 0.036,
+        "km3": 0.061,
+        "also_1000_km3": 0.029,
         "felso_2000_km3": 0.002,
         "savok": [
           {
@@ -8595,61 +8593,72 @@
             "sav": "200–500",
             "terulet_km2": 43041,
             "hovastagsag_cm": 0.1,
-            "mm": 0.2,
-            "km3": 0.008
+            "mm": 0.1,
+            "km3": 0.005
           },
           {
             "sav": "500–1000",
             "terulet_km2": 27429,
-            "hovastagsag_cm": 0.6,
-            "mm": 1.0,
-            "km3": 0.027
+            "hovastagsag_cm": 0.5,
+            "mm": 0.8,
+            "km3": 0.023
           },
           {
             "sav": "1000–1500",
             "terulet_km2": 8228,
-            "hovastagsag_cm": 0.8,
-            "mm": 1.6,
-            "km3": 0.014
+            "hovastagsag_cm": 1.2,
+            "mm": 1.9,
+            "km3": 0.016
           },
           {
             "sav": "1500–2000",
             "terulet_km2": 1181,
             "hovastagsag_cm": 6.8,
-            "mm": 12.0,
+            "mm": 12.1,
             "km3": 0.014
           },
           {
             "sav": "2000–3000",
             "terulet_km2": 79,
             "hovastagsag_cm": 13.5,
-            "mm": 30.3,
+            "mm": 30.4,
             "km3": 0.002
           }
         ],
-        "atlag_mm": 0.5
+        "atlag_mm": 0.4
       }
     },
-    "valtozas_km3": {},
+    "valtozas_km3": {
+      "Duna-Nagymaros": 0.129,
+      "Tisza-Szeged": -0.005
+    },
     "idosor": {
       "Duna-Nagymaros": [
         [
           "2026-12-05",
           1.498
+        ],
+        [
+          "2026-12-06",
+          1.627
         ]
       ],
       "Tisza-Szeged": [
         [
           "2026-12-05",
           0.066
+        ],
+        [
+          "2026-12-06",
+          0.061
         ]
       ]
     },
     "ablak": {
       "allapot": "keszenlet",
-      "fagy_arany_10cm": 0.022,
-      "duna_valtozas_km3": null,
-      "duna_also_1000_km3": 0.894,
+      "fagy_arany_10cm": 0.03,
+      "duna_valtozas_km3": 0.129,
+      "duna_also_1000_km3": 1.012,
       "kuszobok": {
         "fagy_zar": 0.5,
         "olvad_km3": 0.05,
