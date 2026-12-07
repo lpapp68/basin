@@ -3569,7 +3569,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-07T02:06:36+00:00",
+    "lekerve": "2026-12-07T02:36:45+00:00",
     "datum": "2026-12-06",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3988,16 +3988,6 @@
         ]
       },
       {
-        "nev": "Tiszadob",
-        "cm": 168.0,
-        "lat": 47.9943372498142,
-        "lon": 21.1726246997214,
-        "terkep_xy": [
-          748.7,
-          124.6
-        ]
-      },
-      {
         "nev": "Vaja  (I)",
         "cm": 168.0,
         "lat": 47.9963160993862,
@@ -4005,6 +3995,16 @@
         "terkep_xy": [
           895.0,
           124.2
+        ]
+      },
+      {
+        "nev": "Tiszadob",
+        "cm": 168.0,
+        "lat": 47.9943372498142,
+        "lon": 21.1726246997214,
+        "terkep_xy": [
+          748.7,
+          124.6
         ]
       },
       {
@@ -5015,7 +5015,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-07T02:06:42Z",
+    "keszult": "2026-12-07T02:36:51Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5312,44 +5312,44 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-06T23:34:59+00:00",
-    "adat_ido": "2026-12-06 23",
+    "futas_utc": "2026-12-07T02:36:52+00:00",
+    "adat_ido": "2026-12-07 01",
     "allomas": 135,
     "fagyott_10cm": 3,
-    "fagyott_10cm_24h": 5,
+    "fagyott_10cm_24h": 4,
     "arany_10cm": 0.022,
     "legmelyebb": {
       "cm": 10,
-      "nev": "Sárospatak"
+      "nev": "Gemzse"
     },
     "leghidegebb": [
       {
+        "nev": "Gemzse",
+        "ido": "2026-12-07 01",
+        "t10": -0.4,
+        "t20": 0.3,
+        "fagy_cm": 10,
+        "min10_24h": -0.4
+      },
+      {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-07 01",
+        "t10": -0.3,
+        "t20": 0.6,
+        "fagy_cm": 10,
+        "min10_24h": -0.5
+      },
+      {
         "nev": "Sárospatak",
-        "ido": "2026-12-06 19",
+        "ido": "2026-12-06 23",
         "t10": -0.3,
         "t20": 1.4,
         "fagy_cm": 10,
         "min10_24h": -0.6
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-06 19",
-        "t10": -0.2,
-        "t20": 0.6,
-        "fagy_cm": 10,
-        "min10_24h": -0.5
-      },
-      {
-        "nev": "Gemzse",
-        "ido": "2026-12-06 19",
-        "t10": -0.1,
-        "t20": 0.3,
-        "fagy_cm": 10,
-        "min10_24h": -0.4
-      },
-      {
         "nev": "Tiszaeszlár",
-        "ido": "2026-12-06 19",
+        "ido": "2026-12-07 01",
         "t10": 0.1,
         "t20": 0.7,
         "fagy_cm": null,
@@ -5357,15 +5357,15 @@
       },
       {
         "nev": "Cigánd",
-        "ido": "2026-12-06 19",
+        "ido": "2026-12-07 01",
         "t10": 0.1,
         "t20": 1.5,
         "fagy_cm": null,
-        "min10_24h": 0.0
+        "min10_24h": 0.1
       },
       {
         "nev": "Nyíregyháza",
-        "ido": "2026-12-06 19",
+        "ido": "2026-12-07 01",
         "t10": 0.2,
         "t20": 1.1,
         "fagy_cm": null,
@@ -5373,19 +5373,19 @@
       },
       {
         "nev": "Demecser",
-        "ido": "2026-12-06 19",
+        "ido": "2026-12-07 01",
         "t10": 0.3,
         "t20": 1.0,
         "fagy_cm": null,
         "min10_24h": 0.2
       },
       {
-        "nev": "Nyírmártonfalva",
-        "ido": "2026-12-06 10",
-        "t10": 0.3,
-        "t20": 1.1,
+        "nev": "Prügy",
+        "ido": "2026-12-07 01",
+        "t10": 0.4,
+        "t20": 1.6,
         "fagy_cm": null,
-        "min10_24h": 0.2
+        "min10_24h": 0.3
       }
     ],
     "median_t10": 1.6,
