@@ -3569,7 +3569,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-07T00:36:41+00:00",
+    "lekerve": "2026-12-07T01:06:37+00:00",
     "datum": "2026-12-06",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3988,16 +3988,6 @@
         ]
       },
       {
-        "nev": "Tiszadob",
-        "cm": 168.0,
-        "lat": 47.9943372498142,
-        "lon": 21.1726246997214,
-        "terkep_xy": [
-          748.7,
-          124.6
-        ]
-      },
-      {
         "nev": "Vaja  (I)",
         "cm": 168.0,
         "lat": 47.9963160993862,
@@ -4005,6 +3995,16 @@
         "terkep_xy": [
           895.0,
           124.2
+        ]
+      },
+      {
+        "nev": "Tiszadob",
+        "cm": 168.0,
+        "lat": 47.9943372498142,
+        "lon": 21.1726246997214,
+        "terkep_xy": [
+          748.7,
+          124.6
         ]
       },
       {
@@ -5015,7 +5015,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-07T00:36:46Z",
+    "keszult": "2026-12-07T01:06:43Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
