@@ -5022,7 +5022,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-07T12:04:23Z",
+    "keszult": "2026-12-07T12:34:35Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5319,9 +5319,9 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-07T09:06:40+00:00",
-    "adat_ido": "2026-12-07 09",
-    "allomas": 135,
+    "futas_utc": "2026-12-07T12:34:36+00:00",
+    "adat_ido": "2026-12-07 13",
+    "allomas": 134,
     "fagyott_10cm": 4,
     "fagyott_10cm_24h": 4,
     "arany_10cm": 0.03,
@@ -5379,23 +5379,23 @@
         "min10_24h": 0.2
       },
       {
+        "nev": "Látrány",
+        "ido": "2026-12-07 13",
+        "t10": 0.2,
+        "t20": 1.1,
+        "fagy_cm": null,
+        "min10_24h": 0.2
+      },
+      {
         "nev": "Demecser",
         "ido": "2026-12-07 07",
         "t10": 0.3,
         "t20": 1.0,
         "fagy_cm": null,
         "min10_24h": 0.2
-      },
-      {
-        "nev": "Enying",
-        "ido": "2026-12-07 07",
-        "t10": 0.3,
-        "t20": 0.9,
-        "fagy_cm": null,
-        "min10_24h": 0.3
       }
     ],
-    "median_t10": 1.6,
+    "median_t10": 1.5,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
