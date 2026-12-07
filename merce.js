@@ -184,7 +184,7 @@
       // a sebességnél egy jeggyel finomabb egység: a ± mellette áll, így a jegy jelentése látható
       const us = egyseg(e.sv) / 10, ds = Math.min(2, tizedes(us));
       kSeb.v.textContent = `${elojel(kerekit(e.v, us), ds)} ${f.seb}`;
-      kSeb.m.textContent = `90%-os sáv: ± ${fmt(Math.max(us, Math.ceil((Z90 * e.sv) / us) * us), ds)} ${f.seb} · a legutolsó mérésig tanult sebesség`;
+      kSeb.m.textContent = `90%-os sáv: ± ${fmt(Math.max(us, Math.ceil((Z90 * e.sv) / us) * us), ds)} ${f.seb} · a változás üteme a legutóbbi mérésig gyűjtött adatok alapján`;
     } else {
       kMost.v.textContent = '–';
       kMost.m.textContent = a ? 'a becslés az első mérések után indul' : '';

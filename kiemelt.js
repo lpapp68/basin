@@ -19,6 +19,11 @@
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
   const V = 1;
+  // Sablonváltozat a jelölt azonosítójában (2026-12-07). Ha egy jelölt mondata vagy egy {kulcs} értékének alakja megváltozik,
+  // az azonosító is változik: így a régi sablonra írt ügynöki szöveg (a Worker a kiemelt.js-t kitételkor beépíti) nem kerülhet
+  // az új értékek mellé, és a Worker újrakitételéig ezeknél a jelölteknél a lap a saját sablonját mutatja.
+  const SV = { valtozas: 2, fagy: 2, eso: 2 };
+  const azon = (fajta, kulcs) => `${fajta}${SV[fajta] > 1 ? "." + SV[fajta] : ""}:${kulcs}`;
   const RHONAP = ["jan.", "febr.", "márc.", "ápr.", "máj.", "jún.", "júl.", "aug.", "szept.", "okt.", "nov.", "dec."];
   const HONAP = ["január", "február", "március", "április", "május", "június", "július", "augusztus", "szeptember", "október", "november", "december"];
 
@@ -117,17 +122,21 @@
       const m = V2[0], v = m.valtozas_24h_cm, a = Math.abs(v);
       if (a < 10) return;
       const m2 = V2[1];
+      // A korábbi minimumhoz mért eltérés a kijelzett (egész cm-es) pontossággal: pozitív → fölött, negatív → alatt, 0 → eléri.
+      const lkv = m.lkv_folott_cm, lkvK = lkv == null ? null : Math.round(Math.abs(lkv));
       add({
-        id: `valtozas:${m.folyo}:${m.nev}:${v > 0 ? "fel" : "le"}`, fajta: "valtozas",
+        id: azon("valtozas", `${m.folyo}:${m.nev}:${v > 0 ? "fel" : "le"}`), fajta: "valtozas",
         sablon: {
-          cim: "{folyo_A} {hely_nal} egy nap alatt {dv} {irany} a víz",
-          szoveg: m.lkv_folott_cm != null ? "A vízállás most {szint}, {lkv_folott} a valaha mért legalacsonyabb szint fölött." : "A vízállás most {szint}.",
+          cim: "{folyo_A} vízszintje {hely_nal} egy nap alatt {dv} {irany}.",
+          szoveg: lkv == null ? "A vízállás most {szint}."
+            : lkvK === 0 ? "A vízállás most {szint}, és ezzel eléri a korábban mért legalacsonyabb vízállást."
+            : `A vízállás most {szint}, {lkv_folott} a korábban mért legalacsonyabb vízállás ${lkv > 0 ? "fölött" : "alatt"}.`,
           osszevetes: m2 ? "A {n_merce} főmérce közül itt változott a legtöbbet; a második {masodik}: {masodik_dv}." : "A {n_merce} főmérce közül itt változott a legtöbbet.",
         },
         ertekek: {
           folyo_A: nevelo(m.folyo, true), folyo: m.folyo, hely: m.nev, hely_nal: nal(m.nev), dv: `${fmt(a)} centimétert`,
           irany: v > 0 ? "emelkedett" : "apadt", szint: cm(m.utolso_cm), n_merce: fmt(nM),
-          ...(m.lkv_folott_cm != null ? { lkv_folott: `${fmt(Math.abs(m.lkv_folott_cm))} cm-rel` } : {}),
+          ...(lkvK ? { lkv_folott: `${fmt(lkvK)} cm-rel` } : {}),
           ...(m2 ? { masodik: `${nevelo(m2.folyo, false)} ${nal(m2.nev)}`, masodik_dv: `${fmt(Math.abs(m2.valtozas_24h_cm))} cm-t ${m2.valtozas_24h_cm > 0 ? "emelkedett" : "apadt"}` } : {}),
         },
         p: Math.exp(-a / 15), p_forras: "a napi vízállás-változás nagysága 15 cm-es skálájú exponenciális eloszlással becsülve",
@@ -167,9 +176,9 @@
       const p = [12, 1, 2].includes(ho) ? 0.5 : [11, 3].includes(ho) ? 0.15 : 0.03;
       const tobbi = (F.leghidegebb || []).filter((x) => x && x.fagy_cm != null && x.nev !== F.legmelyebb.nev).map((x) => x.nev).slice(0, 5);
       add({
-        id: `fagy:${F.legmelyebb.nev}:${String(F.adat_ido || "").slice(0, 10)}`, fajta: "fagy",
+        id: azon("fagy", `${F.legmelyebb.nev}:${String(F.adat_ido || "").slice(0, 10)}`), fajta: "fagy",
         sablon: {
-          cim: "{hely}: {mely} mélyen átfagyott a talaj",
+          cim: "{hely} – {mely} mélységben is fagyott a talaj",
           szoveg: "Most {n_fagy} mérőállomáson fagyott a talaj 10 centiméteren, {n_all} közül; az elmúlt 24 órában {n_24} helyen.",
           osszevetes: tobbi.length ? "Fagyott még: {tobbi}." : "{n_all} állomás méri a talaj hőmérsékletét 10 centiméteren.",
         },
@@ -265,18 +274,22 @@
       if (!H || !(H.P_atlag >= 8) || !Array.isArray(B.hatsag) || !B.hatsag.length) return;
       const kezdetek = B.hatsag.map((a) => a.kezd).filter(Boolean).sort();
       const vege = kezdetek[kezdetek.length - 1] || (B.ablak || [])[1];
-      const k1 = nap(kezdetek[0] || ""), k2 = nap(kezdetek[kezdetek.length - 1] || "");
-      const idoszak = !k1 ? "a legutóbbi eső" : k1 === k2 ? `a ${k1} kezdődött eső`
-        : `a ${k1.replace(/\.$/, "")}–${k2.split(" ")[0] === k1.split(" ")[0] ? k2.split(" ")[1] : k2} közötti esők`;
+      // Az időszak önálló érték; a dátum („dec. 3.”) a saját pontjával zárul, a cím ezért csak pont nélküli érték után tesz pontot.
+      const napok = [...new Set(kezdetek.map(nap).filter(Boolean))];
+      const idoszak = !napok.length ? "legutóbbi esőzés" : napok.length === 1 ? `az esőzés kezdete: ${napok[0]}`
+        : `${napok[0]} – ${napok[napok.length - 1]} (az esőzések kezdőnapjai)`;
+      // A talaj felső 75 cm-ének nettó változása a kijelzett (egész literes) pontossággal; a módszertan külön küszöböt nem rögzít.
+      const dSk = Math.round(Math.abs(H.dS_atlag));
       const le = H.legmelyebb_eloszlas || {}, m75 = le["75"] || 0;
       add({
-        id: `eso:${kezdetek[0] || ""}`, fajta: "eso",
+        id: azon("eso", kezdetek[0] || ""), fajta: "eso",
         sablon: {
-          cim: "Duna–Tisza köze: {idoszak} átlagosan {P} esőt hoztak négyzetméterenként",
-          szoveg: H.dS_atlag >= 0.5 ? "Ebből {dS} maradt a talaj felső 75 centiméterében." : "A talaj felső 75 centiméterének víztartalma közben {dS_rel} csökkent: a víz továbbment a mélybe, vagy elpárolgott.",
+          cim: "Átlagosan {P} eső hullott négyzetméterenként a Duna–Tisza közén. Időszak: {idoszak}" + (/\.$/.test(idoszak) ? "" : "."),
+          szoveg: dSk === 0 ? "A talaj felső 75 centiméterének víztartalma a kijelzett pontosság mellett változatlan maradt."
+            : `A talaj felső 75 centiméterében négyzetméterenként {dS_rel} ${H.dS_atlag > 0 ? "nőtt" : "csökkent"} a víz mennyisége.`,
           osszevetes: m75 ? "{n_all} mérőállomás közül {n_75} helyen a víz 75 centiméter mélyre is lejutott." : "{n_all} mérőállomás méri, milyen mélyre jut a víz.",
         },
-        ertekek: { idoszak, P: `${fmt(H.P_atlag)} liter`, dS: `${fmt(Math.abs(H.dS_atlag))} liter`, dS_rel: `${fmt(Math.abs(H.dS_atlag))} literrel`, n_all: fmt(H.allomas_db || 0), ...(m75 ? { n_75: fmt(m75) } : {}) },
+        ertekek: { idoszak, P: `${fmt(H.P_atlag)} liter`, dS: `${fmt(dSk)} liter`, dS_rel: `${fmt(dSk)} literrel`, n_all: fmt(H.allomas_db || 0), ...(m75 ? { n_75: fmt(m75) } : {}) },
         p: Math.exp(-H.P_atlag / 8), p_forras: "a területi átlagos eső mennyisége 8 mm-es skálájú exponenciális eloszlással becsülve",
         kor_nap: korNap(vege, most), tau: 3, link: "/beszivargas", linkSz: "Megnézem, hogyan haladt lefelé a víz →", reteg: "eso", adat_ido: vege || "",
       });

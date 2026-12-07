@@ -948,8 +948,9 @@ a{color:var(--viz)}
 
 <section id="mercek-sec">
   <div class="sz"><h2>A mércék</h2><span class="n" id="mercen"></span></div>
-  <p class="lead">Vízállás, vízhozam és vízhő <b>negyedóránként</b>, az OVF nyílt adat-API-jából — mind mérés. Minden oszlop egy mérce
-  mindenkori vízjárása: a tetején a legnagyobb, az alján a legkisebb valaha mért vízállás.
+  <p class="lead">A grafikon az OVF negyedórás vízállás-, vízhozam- és vízhőmérséklet-adatait mutatja. A vízállás és a
+  vízhőmérséklet <span class="pr mert">helyszíni mérés</span>, a vízhozam <span class="pr szarmaztatott">helyszíni adatból számított</span> érték.
+  Az oszlopok egy-egy mérőhely vízállásait mutatják. Felül az ott valaha mért legmagasabb, alul a legalacsonyabb vízállás látható.
   A nagyító a legalsó sávot mutatja, mert a víz jelenleg ott van. Balról jobbra görgethető.
   Egy oszlopra kattintva a mérce alább közelről is megnyílik: becsléssel, bizonytalansággal, a nézethez illő bontásban.</p>
   <div id="rovid"></div>
@@ -966,18 +967,18 @@ a{color:var(--viz)}
       ott van; benne a görbe az utolsó 24 óra</span>
   </div>
   <!-- Egy mérce közelről (merce.js, 2026-11-19): az adat a lap saját címéről jön (/motor/*). -->
-  <div class="mnezet" id="mnezet"><p class="mn-uzenet">A mérce-nézet betöltése…</p></div>
+  <div class="mnezet" id="mnezet"><p class="mn-uzenet">A vízmércék adatainak betöltése…</p></div>
 </section>
 
 <section id="paks-sec">
-  <div class="sz"><h2>Paks · a vízoldal</h2><span class="n">csomópont</span></div>
+  <div class="sz"><h2>A paksi erőmű hűtővize</h2><span class="n">csomópont</span></div>
   <p class="lead">Az erőmű a Duna vizével hűt: kiveszi, átvezeti, felmelegítve visszaengedi — a víz nem fogy el. Paks mégis külön szekciót kap, mert ez az egyetlen pont az országban, ahol néhány centiméter vízszint és néhány tizedfok hőmérséklet korlátozhatja a paksi blokkok termelését. A modell többi adata mennyiségről szól, ez küszöbökről.</p>
   <div class="paksdoboz" id="paks"></div>
 </section>
 
 <section id="ontozo-sec">
   <div class="sz"><h2>Öntözővíz a Dunából</h2><span class="n">mikor és kinek a rovására</span></div>
-  <p class="lead">Egy elképzelt szivattyútelep a Mezőföldnél, a dunaújvárosi szelvény fölött. A modell 1991 óta minden napra lefut két üzemmódban. <b>A</b>: a telep akkor szív, amikor a növénynek kell. <b>B</b>: csak akkor szív, amikor a Duna a küszöb fölött jár, és a többletet nyárig tárolja. Mindkét esetben ugyanaz a kérdés: mennyi víz jut a földekre, és mennyi marad Paks hűtésére a kisvizes, meleg napokon. A három csúszka ugyanazt a telepet állítja mindkét üzemmódban.</p>
+  <p class="lead">Egy elképzelt szivattyútelep a Mezőföldnél, a dunaújvárosi szelvény fölött. A modell 1991 óta minden napra lefut két üzemmódban. <b>A</b>: a telep akkor szív, amikor a növénynek kell. <b>B</b>: csak akkor szív, amikor a Duna a küszöb fölött jár, és a többletet nyárig tárolja. Mindkét esetben ugyanaz a kérdés: mennyi víz jut a földekre, és mennyi marad Paks hűtésére a kisvizes, meleg napokon. A három csúszkával mindkét üzemmódhoz ugyanazokat a feltételeket állíthatod be.</p>
   <div class="ov-vezer">
     <div class="ablak">
       <div class="ablak-fej"><span class="u">Éves öntözési igény</span><b id="ov-cel-f">700 millió m³</b></div>
@@ -998,14 +999,14 @@ a{color:var(--viz)}
   <div class="racs">
     <div class="panel" id="p-ov-a">
       <h3>A · Kivétel az igény szerint <span class="pontos">nyári csúcs, folyamatos szívás</span></h3>
-      <p class="alcim">A havi igény a lap kivételmodelljének vegetációs profilját követi: április 3%, május 12%, június 22%, július 28%, augusztus 24%, szeptember 9%, október 2%. A napi kivétel legfeljebb a kapacitás. A grafikon évente a <b>Paks-napokat</b> számolja: a paksi vízhő legalább 25 °C, és a dunaújvárosi hozam a sokéves alsó ötödében jár.</p>
+      <p class="alcim">A modell az éves öntözővízigényt a következőképpen osztja el a hónapok között: április 3%, május 12%, június 22%, július 28%, augusztus 24%, szeptember 9%, október 2%. A napi kivétel legfeljebb a kapacitás. A grafikon évente a <b>Paks-napokat</b> számolja: a paksi vízhő legalább 25 °C, és a dunaújvárosi hozam a sokéves alsó ötödében jár.</p>
       <div class="ov-most" id="ov-a-most"></div>
       <div class="ov-graf" id="ov-a-graf"></div>
       <div class="ov-ki" id="ov-a-ki"></div>
     </div>
     <div class="panel" id="p-ov-b">
       <h3>B · Csak a küszöb fölötti vízből <span class="pontos">tavaszi áradás, tározással</span></h3>
-      <p class="alcim">A telep csak akkor szív, amikor a dunaújvárosi hozam a küszöb fölött jár, legfeljebb a kapacitásig; amit a növény még nem kér, azt tárolja. A vízgazdálkodási év november 1-jén indul, üres tárolóval. Az oszlop a havonta kivehető víz mediánéve, a sötétebb mag a száraz év (alsó ötöd), a pontsor az igény.</p>
+      <p class="alcim">A telep csak akkor szív, amikor a dunaújvárosi hozam a küszöb fölött jár, legfeljebb a kapacitásig; amit a növény még nem kér, azt tárolja. A vízgazdálkodási év november 1-jén indul, üres tárolóval. Az oszlop a hónapban kivehető vízmennyiség mediánját mutatja. A sötétebb rész a 20. percentilist, a pontsor az öntözővízigényt jelzi. A mediánt és a 20. percentilist hónaponként külön számoljuk a lezárt vízgazdálkodási évekből; a legutóbbi lezárt évet a vonal mutatja.</p>
       <div class="ov-graf" id="ov-b-graf"></div>
       <div class="ov-ki" id="ov-b-ki"></div>
     </div>
@@ -1031,7 +1032,7 @@ a{color:var(--viz)}
     <div class="panel" id="p-pulzus">
       <h3>1 · Pulzus <span class="pontos" id="pulzusnap">a modell öt adata</span></h3>
       <p class="alcim">Öt számadat <b>ugyanarra az időablakra</b>, mind azonos
-      mértékegységben. Az ablak a legutóbbi teljes naphoz van horgonyozva, mert a modell
+      mértékegységben. A vizsgált időszakot a legutóbbi teljes naphoz viszonyítjuk, mert a modell
       akkor értelmezhető, ha minden adata ugyanahhoz az időszakhoz tartozik: a tegnapi eső
       egy része ma is a mederben van. Az ablak hossza állítható, egy másodperctől egy hónapig.</p>
       <div class="ablak" id="ablak">
@@ -1044,9 +1045,9 @@ a{color:var(--viz)}
           aria-label="Az időablak hossza, egy másodperctől egy hónapig">
         <div class="ablak-skala" id="ablakskala"></div>
         <div class="ablak-ora" id="ablakora" hidden>
-          <label for="oracsuszka">A horgonynapon belül: <b id="orafelirat">—</b></label>
+          <label for="oracsuszka">Időpont a legutóbbi teljes napon: <b id="orafelirat">—</b></label>
           <input type="range" id="oracsuszka" min="1" max="1440" step="1" value="720"
-            aria-label="Az ablak vége a napon belül">
+            aria-label="Időpont a legutóbbi teljes napon: az időablak vége">
         </div>
         <div class="sogorbe" id="sogorbe"></div>
       </div>
@@ -1058,7 +1059,7 @@ a{color:var(--viz)}
     <div class="panel" id="p-egyenleg">
       <h3>2 · Készlet <span class="pontos">a 2004–2009-es átlaghoz mérve</span></h3>
       <p class="alcim">Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban, mint 2004 és 2009 között átlagosan — a felszíni vizet, a talajnedvességet és a mélyben lévő vizet együtt. A görbén ez a huszonnégy éves sorozat látszik, rajta a hosszú távú irányt mutató egyenesekkel.</p>
-      <p class="alcim">Alatta egyetlen szám: mennyivel kevesebb víz van ma, mint 2021 elején. Ezt a 2021-es és a legutóbbi tizenkét hónap átlagának különbsége adja — így az évszakos ingadozás kiesik, és az marad, ami tartósan eltűnt.</p>
+      <p class="alcim">A kiemelt érték a 2021-es átlag és a legutóbbi tizenkét hónap átlaga közötti különbséget mutatja. Az éves átlagok összehasonlítása mérsékli az évszakos ingadozás hatását.</p>
       <p class="alcim">Felül a mostani állapot: a műhold utolsó havi értékéből és az azóta eltelt hónapok szokásos változásából becsült készlet, mellette egy számláló, amely a napi mérleg mostani ütemével fut. Az időablakkal kiválasztod, mekkora időszak változását mutassa: rövid ablakban a napi mérleg beszél, hosszúban a műhold.</p>
       <div class="ablak" id="most2">
         <div class="most-sor">
@@ -1083,13 +1084,13 @@ a{color:var(--viz)}
     </div>
 
     <div class="panel" id="p-hovalett">
-      <h3>3 · Hova lett <span class="pontos">amit nem tudunk elszámolni</span></h3>
+      <h3>3 · A párolgás <span class="pontos">Mennyivel tér el a két becslés?</span></h3>
       <p class="alcim">Ugyanazt a párolgást kétféleképpen is meg lehet becsülni: műholdas mérésből és a mérleg maradékaként. A kettő különbsége azt mutatja meg, mennyi víz mozgását nem tudjuk elszámolni. Ez a becslések közti eltérés, nem a teljes modell bizonytalansága.</p>
       <div id="hovalett"></div>
     </div>
 
     <div class="panel" id="p-kivetel">
-      <h3>4 · Kivétel <span class="pontos">amit az ember kivesz</span></h3>
+      <h3>4 · Vízkivétel <span class="pontos">mennyi vizet használunk, és mennyi jut vissza?</span></h3>
       <p class="alcim">Amit az ember kivesz a rendszerből. A nagy szám a teljes kivétel — de a víz egy része tisztítva vagy felmelegítve visszatér. Csak az számít veszteségnek, ami nem jön vissza: az elpárolgó öntözővíz, a locsolás, a halastavak felszíne.</p>
       <div class="kiv" id="kivetel"></div>
     </div>
@@ -1104,7 +1105,7 @@ a{color:var(--viz)}
 </section>
 
 <section id="talaj-sec">
-  <div class="sz"><h2>A talaj</h2><span class="n">ahol az aszály zajlik</span></div>
+  <div class="sz"><h2>A talaj</h2><span class="n">mennyi víz jut a növényeknek?</span></div>
   <p class="lead">A folyó és a levegő mellett van egy harmadik hely, ahol a víz megfordul: a talaj. Itt marad napokig-hetekig, és itt dől el, mit ér a lehullott csapadék. Ez az a rekesz, amiről a hírek nem szólnak, pedig az aszály itt zajlik — nem a folyómederben.</p>
   <div id="talaj"></div>
   <div id="szondaallapot"></div>
@@ -1112,14 +1113,14 @@ a{color:var(--viz)}
 
 <section id="beszivargas-sec">
   <div class="sz"><h2>Beszivárgás</h2><span class="n">hová jut a lehullott eső</span></div>
-  <p class="lead">Az eső a talajfelszínen még csak bevétel. Az aszálymonitoring-állomások hat mélységben, óránként rögzítik a talajnedvességet: ebből látszik, meddig jutott le a víz, és mekkora a talajban maradt hányad: a lehullott eső hány százaléka jelenik meg többletként a felső 75 cm-ben. A nedvesedési front útját a Duna–Tisza közi hátság állomásain mutatjuk részletesen; a talajban maradt hányad az ország minden állomására elkészül.</p>
+  <p class="lead">A lehullott eső egy része beszivárog a talajba. Az aszálymonitoring-állomások hat mélységben, óránként rögzítik a talajnedvességet: ebből látszik, meddig jutott le a víz, és mekkora a talajban maradt hányad: a lehullott eső hány százaléka jelenik meg többletként a felső 75 cm-ben. A nedvesedési front útját a Duna–Tisza közi hátság állomásain mutatjuk részletesen; a talajban maradt hányad az ország minden állomására elkészül.</p>
   <div id="olvadas"></div>
   <div id="beszivargas"></div>
   <div id="hodtavak"></div>
 </section>
 
 <section id="valt-sec">
-  <div class="sz"><h2>Mennyivel változott</h2><span class="n">a készlet mozgása</span></div>
+  <div class="sz"><h2>Mennyivel változott a vízkészlet?</h2></div>
   <div id="keszletvaltozas"></div>
 </section>
 
@@ -1130,7 +1131,7 @@ a{color:var(--viz)}
 
 <section id="kutatas-sec">
   <div class="sz"><h2>Közös kutatás</h2><span class="n">Insight Contribution Network</span></div>
-  <p class="dek">Egy kijelölt terület — vízgyűjtő, tó vagy öntözött térség — közös kutatása a lap adataiból: a vízmérleg tagjai, a talajnedvesség és a készletváltozás egy kérdés köré rendezve. A hozzájáruló kérdést, saját mérési adatot (kútszint, vízhozam, öntözési napló), helyszíni ellenőrzést vagy szakértelmet hoz; az eredmény a közös kutatási memóriába kerül.</p>
+  <p class="dek">Egy kijelölt terület — vízgyűjtő, tó vagy öntözött térség — közös kutatása a lap adataiból: a vízmérleg tagjai, a talajnedvesség és a készletváltozás egy kérdés köré rendezve. Kérdéssel, saját mérési adatokkal, helyszíni ellenőrzéssel vagy szaktudással kapcsolódhatsz be. Megoszthatsz például kútvízszintet, vízhozamadatot vagy öntözési naplót. Az eredményeket a közös kutatási gyűjteményben rögzítjük.</p>
   <p><a class="kut-gomb" href="https://forest.equora.institute/kutatas/?tema=viz#csatlakozas">Csatlakozás →</a></p>
 </section>
 
@@ -1977,7 +1978,7 @@ a{color:var(--viz)}
         let vonal = "";
         SOR.forEach((h, k) => {
           const x = L + k*sav + (sav-bw)/2, cx = x + bw/2;
-          s += `<g><title>${HO_ROVID[h]}: mediánév ${num(Math.round(med[k]))}, száraz év ${num(Math.round(szaraz[k]))}, `+
+          s += `<g><title>${HO_ROVID[h]}: medián ${num(Math.round(med[k]))}, 20. percentilis ${num(Math.round(szaraz[k]))}, `+
                `${vizEv(utolso.vy)} ${num(Math.round(idei[k]))} millió m³ kivehető; igény ${num(Math.round(igeny[k]))} millió m³</title>`+
                `<rect x="${x}" y="${Y(med[k])}" width="${bw}" height="${F+ph-Y(med[k])}" fill="var(--viz)" opacity=".32"/>`+
                `<rect x="${x}" y="${Y(szaraz[k])}" width="${bw}" height="${F+ph-Y(szaraz[k])}" fill="var(--viz)" opacity=".85"/>`+
@@ -1988,8 +1989,8 @@ a{color:var(--viz)}
         });
         s += `<path d="${vonal}" fill="none" stroke="var(--parolgas)" stroke-width="1.2" stroke-dasharray="3 3"/>`;
         s += `</svg><div class="ov-meta">` +
-             `<i style="display:inline-block;width:10px;height:10px;background:var(--viz);opacity:.32"></i> mediánév &nbsp; ` +
-             `<i style="display:inline-block;width:10px;height:10px;background:var(--viz);opacity:.85"></i> száraz év (alsó ötöd) &nbsp; ` +
+             `<i style="display:inline-block;width:10px;height:10px;background:var(--viz);opacity:.32"></i> medián &nbsp; ` +
+             `<i style="display:inline-block;width:10px;height:10px;background:var(--viz);opacity:.85"></i> 20. percentilis &nbsp; ` +
              `<i style="display:inline-block;width:12px;height:2px;background:var(--tinta);vertical-align:middle"></i> ${vizEv(utolso.vy)} &nbsp; ` +
              `<i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--parolgas)"></i> igény · millió m³ havonta</div>`;
         ir("#ov-b-graf", s);
@@ -2038,7 +2039,7 @@ a{color:var(--viz)}
         `<li>Paks-nap: a paksi vízhő legalább ${T_PAKS} °C, vagyis 5 °C-on belül van a ${HOKORLAT} °C-os hőterhelési korláthoz, amely a melegvíz-csatorna torkolatától 500 m-re érvényes; és a dunaújvárosi napi hozam ${num(Q20)} m³/s alatt jár, ami az ${EV0}–${EV1-1} közötti napi hozamok 20 %-os percentilise (kisvíz-határ).</li>`+
         `<li>Melegedés: ΔT = H/(ρc) · (1/(Q − w) − 1/Q), ahol w a telep kivétele, H = P · (1/η − 1) a Dunába jutó hő, P = 2 000 MW névleges villamos teljesítmény (a múltbeli napi teljesítmény itt ismeretlen; a „most” sor az élő blokkteljesítménnyel számol, ha elérhető), η = 0,33 és ρc = 4,19 MJ/(m³·K). Teljes elkeveredést feltételez; a hatósági pont a csóván belül van, ott a hatás nagyobb lehet. ${pr("modellezett")}</li>`+
         `<li>Igény: az éves mennyiség (alapérték 700 millió m³ = 350 000 ha × 200 mm, mindkettő feltételezés) a lap kivételmodelljének havi profilja szerint oszlik el, hónapon belül egyenletesen. ${pr("modellezett")}</li>`+
-        `<li>B üzemmód: napi mérleg korlátlan tárolóval. A „szükséges tároló” az a legnagyobb, előre feltöltendő készlet, amely a későbbi hiányokat fedezi (hátrafelé haladó szekvens-csúcs számítás). Párolgási és szivárgási veszteség nélkül, ezért alsó becslés; a száraz év a havi értékek 20 %-os percentilise. ${pr("modellezett")}</li>`+
+        `<li>B üzemmód: napi mérleg korlátlan tárolóval. A „szükséges tároló” az a legnagyobb, előre feltöltendő készlet, amely a későbbi hiányokat fedezi (hátrafelé haladó szekvens-csúcs számítás). Párolgási és szivárgási veszteség nélkül, ezért alsó becslés; a sötétebb rész a havi értékek hónaponként számolt 20 %-os percentilise. ${pr("modellezett")}</li>`+
         `<li>A „most” sor a lap élő mércéiből jön (Dunaújváros, Paks), a hőtartalék a paksi szelvény vízhőjéből.</li></ol>`);
     };
 
@@ -2236,7 +2237,7 @@ a{color:var(--viz)}
           }
           const kitolt = nH>0 ? napiS*Math.sqrt(nH)*NAP : 0;
           sor[k] = {mu, meres, kitolt, rata: (ossz+nH*atl)/n,
-                    lefed: n===1 ? "a horgonynap adata" : `${nM}/${n} nap megfigyelt`, kitoltes: nH>0};
+                    lefed: n===1 ? "a legutóbbi teljes nap adata" : `${nM}/${n} nap megfigyelt`, kitoltes: nH>0};
         });
         sor.ablak = {n, napok};
         sor.K = K_RATA*dt;
@@ -2418,7 +2419,7 @@ a{color:var(--viz)}
       });
       P.appendChild(el("p","elojel",D.elojel));
       P.appendChild(el("p","elojel pilot",
-        `<b>Pilot.</b> Az ablak a legutóbbi teljes naphoz van horgonyozva. Napon belül a párolgás a napjárást követi ` +
+        `<b>Pilot.</b> A vizsgált időszakot a legutóbbi teljes naphoz viszonyítjuk. Napon belül a párolgás a napjárást követi ` +
         `(napkelte ${ido(NAPJARAS.kel)}, napnyugta ${ido(NAPJARAS.nyug)}), a hozam sima; több napnál az archívum napi sorai ` +
         `összegződnek, a hiányzó napokat a megfigyeltek átlaga tölti ki. A bizonytalanság forrástípusonként rögzített ` +
         `feltevés: hozam 5 %, párolgás 20 %, csapadék 10 %. A halvány jegyek a 90%-os tartományon belül húzott, ` +

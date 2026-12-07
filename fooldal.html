@@ -160,7 +160,7 @@ footer a{color:var(--halvany)}
 <h2>Ma</h2>
 <div class="ma" id="ma"><p class="nincs">Az adatok betöltése…</p></div>
 
-<h2>Hol tart a víz?</h2>
+<h2>Mi történik most a vízzel?</h2>
 <div class="orszag" id="orszag">
   <div class="retegek" role="tablist" aria-label="Térképréteg">
     <button type="button" role="tab" data-reteg="talaj">A talaj vízhiánya</button>
@@ -176,7 +176,7 @@ footer a{color:var(--halvany)}
 
 <h2>A te környéked</h2>
 <div class="kornyek">
-  <label for="kereso">Írd be a településed vagy a közeli nagyobb helység nevét</label>
+  <label for="kereso">Írd be a saját településed nevét vagy egy közeli nagyobb település nevét.</label>
   <input id="kereso" list="helyek" autocomplete="off" placeholder="például Kecskemét, Szeged, Kalocsa">
   <datalist id="helyek"></datalist>
   <div class="talalat" id="talalat" aria-live="polite"></div>
@@ -184,17 +184,17 @@ footer a{color:var(--halvany)}
 
 <h2>Részletesebben</h2>
 <nav class="melyebben" aria-label="Aloldalak">
-  <a href="/folyok"><b>A folyók</b><span>a 22 főmérce, kereső mind az 507 mércéhez, előrejelzés</span></a>
+  <a href="/folyok"><b>A folyók</b><span>22 kiemelt vízmérce, keresés az 507 vízmérce között és hatnapos előrejelzés</span></a>
   <a href="/talaj"><b>A talaj</b><span>vízhiány, talajvíz, szondák</span></a>
   <a href="/beszivargas"><b>Hová jut az eső?</b><span>milyen mélyre jutott, mennyi maradt a talajban</span></a>
   <a href="/keszlet"><b>Az ország vízkészlete</b><span>műholdas mérés 2002 óta</span></a>
   <a href="/mi-lenne-ha"><b>Mi lenne, ha…?</b><span>Paks hűtővize, öntözés a Dunából</span></a>
-  <a href="/merleg"><b>A napi vízmérleg</b><span>szakmai nézet, bizonytalansággal</span></a>
+  <a href="/merleg"><b>A napi vízmérleg</b><span>a napi mérleg és a becslések bizonytalansága</span></a>
   <a href="/modszertan"><b>Módszertan és források</b><span>minden adat nyilvános</span></a>
-  <a href="/reszvetel"><b>Közös kutatás</b><span>egy terület vizsgálata a lap adataiból</span></a>
+  <a href="/reszvetel"><b>Közös kutatás</b><span>helyi kérdések és mérések a közös kutatáshoz</span></a>
 </nav>
 
-<h2>Mennyire friss az adat?</h2>
+<h2>Mikor frissültek az adatok?</h2>
 <div class="frisseg" id="frisseg"></div>
 
 <footer id="lab">
@@ -363,7 +363,7 @@ const legkozelebb = (arr, ll) => arr.map(a=>({a, km:tav(ll,a.ll)})).sort((x,y)=>
 const kmSz = km => km < 1 ? "helyben" : `${num(km)} km-re`;
 const mutat = nev => {
   const h = helyek.get(nev), out = $("#talalat");
-  if(!h){ out.innerHTML = nev ? `<p class="halk">Erre a névre nincs mérőhely a listában. Próbáld a legközelebbi nagyobb település nevével.</p>` : ""; return; }
+  if(!h){ out.innerHTML = nev ? `<p class="halk">Ezen a néven nem találtunk mérőhelyet. Próbáld meg egy közeli nagyobb település nevével.</p>` : ""; return; }
   const sor = [];
   const sz = legkozelebb(szondak, h.ll);
   if(sz){
@@ -387,7 +387,7 @@ const keres = () => {
   if(pontos) return mutat(pontos);
   const reszl = lista.filter(n => ekezetlen(n).startsWith(q));
   if(reszl.length === 1) return mutat(reszl[0]);
-  $("#talalat").innerHTML = reszl.length ? `<p class="halk">Lehetséges helyek: ${reszl.slice(0,8).map(esc).join(", ")}</p>` : (q.length >= 3 ? `<p class="halk">Erre a névre nincs mérőhely a listában. Próbáld a legközelebbi nagyobb település nevével.</p>` : "");
+  $("#talalat").innerHTML = reszl.length ? `<p class="halk">Lehetséges helyek: ${reszl.slice(0,8).map(esc).join(", ")}</p>` : (q.length >= 3 ? `<p class="halk">Ezen a néven nem találtunk mérőhelyet. Próbáld meg egy közeli nagyobb település nevével.</p>` : "");
 };
 kereso.addEventListener("input", keres);
 kereso.addEventListener("change", keres);
@@ -481,9 +481,9 @@ document.querySelectorAll && document.querySelectorAll(".retegek button").forEac
 /* ── frissesség ── */
 if(D.generalva){
   const p = Math.max(0, Math.round((Date.now()-Date.parse(D.generalva))/60000));
-  $("#frissites").textContent = `Az adat ${p < 90 ? p+" perce" : Math.round(p/60)+" órája"} frissült. A folyók adata óránként, a talajé naponta, a műholdas készleté havonta érkezik.`;
+  $("#frissites").textContent = `Az adat ${p < 90 ? p+" perce" : Math.round(p/60)+" órája"} frissült. A folyókról óránként, a talajról naponta, az ország vízkészletéről pedig havonta érkeznek új adatok.`;
 }
-/* ── Mennyire friss az adat? (2026-12-05) ────────────────────────────
+/* ── Mikor frissültek az adatok? (2026-12-05) ────────────────────────────
    Adatforrásonként a legutóbbi adat ideje, a frissülés üteme, és hogy az adat a szokásos késésen belül van-e
    (zöld: friss, okker: késik). A határ a forrás saját ritmusa: a folyóknál 3 óra, a műholdas készletnél 4 hónap. */
 (function(){

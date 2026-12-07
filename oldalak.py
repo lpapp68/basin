@@ -25,49 +25,52 @@ FOOLDAL = pathlib.Path(__file__).with_name("fooldal.html")
 OLDALAK = {
     "folyok": dict(
         cim="A folyók",
-        lead="A folyók vize gyorsan mozog: ami ma Dévénynél belép, egy hét múlva Mohácsnál jár. "
-             "Itt a 22 főmérce mai állása látszik, egy kereső mind az 507 mércéhez, és a hatnapos előrejelzés.",
+        lead="Ami ma Dévénynél érkezik a Dunán, nagyjából egy hét múlva Mohácsnál jár. "
+             "Itt megnézheted a 22 kiemelt vízmérce mai adatait és a hatnapos előrejelzést. "
+             "A keresőben mind az 507 vízmércét megtalálod.",
         mutat=["#mercek-sec", "#elore-sec"],
         rejt=["#rovid"]),
     "talaj": dict(
         cim="A talaj",
-        lead="A talajban hetekig marad a víz, és itt dől el, mit ér a lehullott eső. Az aszály itt zajlik. "
-             "Lejjebb a talajvíz: az évtizedek alatt pótlódó, lassú rekesz.",
+        lead="Az esővíz hetekig is a talajban maradhat. "
+             "A talajnedvesség mérésével követhetjük, hogyan változik a talaj víztartalma. "
+             "Mélyebben található a talajvíz, amelynek utánpótlása akár évtizedekig is eltarthat.",
         mutat=["header", "#talaj-sec"],
         fej=["#stressz"],
         rejt=["#dobozjel"]),
     "beszivargas": dict(
         cim="Hová jut az eső?",
-        lead="Az eső a felszínen még csak bevétel. A mérőállomások hat mélységben, óránként mérik a talaj "
-             "nedvességét: ebből látszik, milyen mélyre jutott le a víz, és mennyi maradt belőle a talajban.",
+        lead="Milyen mélyre jut az esővíz, és mennyi marad belőle a talajban? "
+             "Ezt a talajnedvesség változásából becsüljük meg. Az állomások óránként mérnek, hat különböző mélységben.",
         mutat=["#beszivargas-sec"]),
     "keszlet": dict(
         cim="Az ország vízkészlete",
-        lead="Két műhold havonta megméri, mennyivel több vagy kevesebb víz van az országban, mint 2004 és 2009 között átlagosan: "
-             "a folyókban, a talajban és a mélyben együtt. A görbe 2002 óta mutatja a változást.",
+        lead="Mennyivel több vagy kevesebb víz van Magyarországon a 2004–2009-es átlagnál? "
+             "A két műhold méréseiből a felszíni és a felszín alatti vízkészlet, valamint a talajnedvesség együttes változását becsüljük meg. "
+             "A grafikon 2002-től mutatja a változást.",
         mutat=["#panel-sec", "#valt-sec"],
         rejt=["#panel-sec>.sz", "#panel-sec .jelmagy", "#p-pulzus", "#p-hovalett", "#p-kivetel"]),
     "merleg": dict(
         cim="A napi vízmérleg",
-        lead="Szakmai nézet. Mennyi víz érkezik naponta esőből és a folyókon, mennyi párolog el és folyik ki, "
-             "és mekkora az a rész, amit a mérőrendszer még nem tud elszámolni. Minden szám mellett ott a bizonytalansága.",
+        lead="Mennyi víz érkezik naponta az esővel és a folyókon? Mennyi párolog el, és mennyi hagyja el az országot a folyókon? "
+             "A napi mérlegből az is kiderül, mekkora az elszámolatlan különbség. Az értékek mellett feltüntetjük a bizonytalanságukat.",
         mutat=["header", "#mdb-sec", "#panel-sec", "#mintazat-sec"],
         fej=[".fejracs"],
         rejt=["#p-egyenleg"]),
     "mi-lenne-ha": dict(
         cim="Mi lenne, ha…?",
-        lead="Két kérdés a Duna vizéről. Mikor korlátozhatja a folyó a paksi erőművet? "
-             "És mennyi öntözővizet lehetne kivenni a Dunából, kinek a rovására?",
+        lead="Mikor korlátozhatja a Duna vízállása vagy hőmérséklete a paksi erőmű működését? "
+             "Hogyan változna a hűtéshez rendelkezésre álló vízmennyiség, ha a Dunából öntözővizet is kivennénk?",
         mutat=["#paks-sec", "#ontozo-sec"]),
     "modszertan": dict(
         cim="Módszertan és források",
-        lead="Minden adat nyilvános forrásból jön. Itt olvasható, honnan, milyen felbontásban, "
-             "és mit nem fog még be a modell.",
+        lead="Nyilvános adatokkal dolgozunk. Itt találod az adatforrásokat, az adatok felbontását "
+             "és azoknak a folyamatoknak a leírását, amelyeket a modell egyelőre nem vesz figyelembe.",
         mutat=["#forras-sec", ".alairas"]),
     "reszvetel": dict(
         cim="Közös kutatás",
-        lead="Egy kiválasztott terület — vízgyűjtő, tó vagy öntözött térség — vizsgálata a lap adataiból, "
-             "a helyiek méréseivel és kérdéseivel kiegészítve.",
+        lead="Egy vízgyűjtőt, tavat vagy öntözött térséget vizsgálunk közösen. "
+             "A helyiek kérdéseit és méréseit az itt elérhető adatokkal együtt használjuk fel.",
         mutat=["#kutatas-sec"]),
 }
 
