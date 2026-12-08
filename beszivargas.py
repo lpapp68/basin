@@ -40,6 +40,9 @@ FORRÁS
 FUTÁS
   python beszivargas.py          hatóránként dolgozik; közben azonnal kilép
   python beszivargas.py --most   a kapu kihagyásával
+  python beszivargas.py --most --letolt 14
+                                 hosszabb letöltési ablak (egyszeri visszatöltés);
+                                 a lapon az ablak továbbra is tíz nap
 
   Az állomások télen hatóránként töltenek fel, ezért a hatórás kapu semmit
   nem veszít. Egy futás hét kérés, összesen ~25 MB, ~30 másodperc.
@@ -47,7 +50,10 @@ FUTÁS
 KIMENET
   params.json → "beszivargas"            a lap adatai
   archiv/beszivargas_napi.csv            napi profil állomásonként (hozzáfűzés)
-  archiv/beszivargas_esemenyek.json      esemény-összegzések, állomásonként
+  archiv/beszivargas_esemenyek.json      esemény-összegzések, állomásonként (a hátságon
+                                         a közeli kutak legutóbbi leolvasásával)
+  archiv/beszivargas_utolso.json         állomásonként a legutóbbi esemény teljes alakban;
+                                         ha az ablakban nincs új eső, a lap ezt mutatja
   archiv/beszivargas_rogzites_eredmeny.json   az előzetes rögzítések eredménye
 """
 
@@ -66,6 +72,7 @@ PARAMS = pathlib.Path("params.json")
 ARCHIV = pathlib.Path("archiv")
 NAPI_CSV = ARCHIV / "beszivargas_napi.csv"
 ESEMENY_JSON = ARCHIV / "beszivargas_esemenyek.json"
+UTOLSO_JSON = ARCHIV / "beszivargas_utolso.json"
 ROGZITES = pathlib.Path("elozetes_rogzites.json")
 ROGZ_EREDMENY = ARCHIV / "beszivargas_rogzites_eredmeny.json"
 
@@ -453,10 +460,30 @@ def esemeny_archiv_olvas():
 
 def esemeny_archiv_ir(archiv, esemenyek):
     for e in esemenyek:
-        archiv[f"{e['nev']}|{e['kezd']}"] = {k: v for k, v in e.items()
-                                             if k not in ("sorozat", "most", "reteg_mm", "kutak", "xy")}
+        kulcs = f"{e['nev']}|{e['kezd']}"
+        uj = {k: v for k, v in e.items()
+              if k not in ("sorozat", "most", "reteg_mm", "kutak", "xy", "korabbi")}
+        # A közeli kutak leolvasása is megmarad: a front és a talajvíz kapcsolata
+        # így az ablak továbblépése után is visszakereshető.
+        if e.get("kutak"):
+            uj["kutak"] = e["kutak"]
+        elif (archiv.get(kulcs) or {}).get("kutak"):
+            uj["kutak"] = archiv[kulcs]["kutak"]
+        archiv[kulcs] = uj
     ESEMENY_JSON.write_text(json.dumps(dict(sorted(archiv.items())), ensure_ascii=False,
                                        indent=1), encoding="utf-8")
+
+
+def utolso_olvas():
+    try:
+        return json.loads(UTOLSO_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def utolso_ir(tar):
+    UTOLSO_JSON.write_text(json.dumps(dict(sorted(tar.items())), ensure_ascii=False,
+                                      indent=1), encoding="utf-8")
 
 
 # ── előzetes rögzítés ────────────────────────────────────────────────────
@@ -603,14 +630,18 @@ def main():
             return
 
     ma = (most + dt.timedelta(hours=1)).date()        # helyi nap, közelítőleg
-    kezd = ma - dt.timedelta(days=ABLAK_NAP)
+    kezd = ma - dt.timedelta(days=ABLAK_NAP)           # a lap ablaka
+    letolt_nap = ABLAK_NAP
+    if "--letolt" in sys.argv:
+        letolt_nap = max(ABLAK_NAP, int(sys.argv[sys.argv.index("--letolt") + 1]))
+    letolt_kezd = ma - dt.timedelta(days=letolt_nap)
     allomasok = API.allomasok()
     nevek = {x["statid"]: x["name"].strip() for x in allomasok}
     nev2sid = {v: k for k, v in nevek.items()}
     eov = {x["statid"]: (float(x["eovx"]), float(x["eovy"])) for x in allomasok
            if x.get("eovx") and x.get("eovy")}
 
-    P, T = letolt(kezd, ma)
+    P, T = letolt(letolt_kezd, ma)
     ARCHIV.mkdir(exist_ok=True)
     uj_nap = napi_archiv(P, T, nevek, ma)
     archiv = esemeny_archiv_olvas()
@@ -618,21 +649,43 @@ def main():
     minden = []
     for sid, nev in sorted(nevek.items(), key=lambda z: z[1]):
         minden += allomas_esemenyei(nev, sid, P.get(sid, {}), T, archiv, nev in HATSAG)
-    esemeny_archiv_ir(archiv, minden)
 
-    # állomásonként a legutóbbi esemény, ha a kezdete az ablakon belül van
+    # Állomásonként a legutóbbi esemény. Ha az ablakban nincs új eső, a tárolt
+    # legutóbbi (lezárt) esemény marad a lapon, a kezdete dátumával; így a front
+    # útja és a közeli kutak mozgása az ablak továbblépése után is látszik.
+    tarolt = utolso_olvas()
     utolso = {}
     for e in minden:
         if e["nev"] not in utolso or e["kezd"] > utolso[e["nev"]]["kezd"]:
             utolso[e["nev"]] = e
-    friss = list(utolso.values())
-    hatsag = sorted((e for e in friss if e["hatsag"]), key=lambda e: e["nev"])
+    for nev, e in tarolt.items():
+        if nev in nev2sid and (nev not in utolso or e["kezd"] > utolso[nev]["kezd"]):
+            utolso[nev] = e
+    hatar = kezd.isoformat()
+    friss, korabbi = [], []
+    for e in utolso.values():
+        if e["kezd"][:10] >= hatar:
+            e.pop("korabbi", None)
+            friss.append(e)
+        else:
+            e["korabbi"] = True
+            korabbi.append(e)
+    valasztott = friss + korabbi
+    hatsag = sorted((e for e in valasztott if e["hatsag"]), key=lambda e: e["nev"])
 
     kutak_ki, kut_hiba = ({}, None)
     if hatsag:
         kutak_ki, kut_hiba = kutak(hatsag, eov)
     for e in hatsag:
-        e["kutak"] = kutak_ki.get(e["nev"], [])
+        if kut_hiba:
+            e["kutak"] = e.get("kutak") or []          # a legutóbbi sikeres leolvasás marad
+        else:
+            e["kutak"] = kutak_ki.get(e["nev"], [])
+
+    esemeny_archiv_ir(archiv, minden + korabbi)
+    for e in valasztott:
+        tarolt[e["nev"]] = {k: v for k, v in e.items() if k != "korabbi"}
+    utolso_ir(tarolt)
 
     utolso_adat = max((h for lv in SZINTEK for s in T[lv].values() for h in s), default=None)
     rogz = rogzitesek(P, T, nev2sid)
@@ -674,7 +727,7 @@ def main():
 
     LAPRA = ("nev", "kezd", "eso_veg", "ig", "allapot", "P_mm", "dS_mm", "arany", "osztaly",
              "dtheta", "reteg_mm", "erkezes", "front_cm", "kovetkezo_cm", "legmelyebb_reagalo",
-             "sebesseg", "kutak")
+             "sebesseg", "kutak", "korabbi")
     hatsag_lap = []
     for e in hatsag:
         d = {k: e.get(k) for k in LAPRA}
@@ -687,7 +740,7 @@ def main():
         "|".join(_s(v) for v in (e["nev"], e["kezd"], e["P_mm"], e["dS_mm"], e["arany"],
                                  e["osztaly"], e["legmelyebb_reagalo"], int(e["hatsag"]),
                                  *(xy.get(e["nev"]) or (None, None))))
-        for e in sorted(friss, key=lambda z: (z["arany"] is None, -(z["arany"] or 0)))]
+        for e in sorted(valasztott, key=lambda z: (z["arany"] is None, -(z["arany"] or 0)))]
 
     p = json.loads(PARAMS.read_text(encoding="utf-8"))
     p["beszivargas"] = {
@@ -696,10 +749,13 @@ def main():
         "ablak": [kezd.isoformat(), ma.isoformat()],
         "allomas_db": len(nevek),
         "esemenyes_db": len(friss),
+        # ennyi állomáson a legutóbbi esemény az ablak előtt kezdődött (a lapon dátummal)
+        "korabbi_db": len(korabbi),
+        "legutobbi_kezd": max((e["kezd"] for e in valasztott), default=None),
         "kiemelt": KIEMELT,
         "hatsag": hatsag_lap,
         "hatsag_osszeg": osszegez(hatsag),
-        "orszagos": osszegez(friss),
+        "orszagos": osszegez(valasztott),
         # nev|kezd|P|dS|arany|osztaly|legmelyebb|hatsag(0/1)|x|y
         "orszagos_lista": orszagos_lista,
         "rogzitesek": rogz,
@@ -725,7 +781,7 @@ def main():
     o = p["beszivargas"]["orszagos"] or {}
     h = p["beszivargas"]["hatsag_osszeg"] or {}
     print(f"  adat eddig: {utolso_adat}; {len(friss)} állomáson esemény az ablakban, "
-          f"napi archív +{uj_nap} sor")
+          f"{len(korabbi)} állomáson a legutóbbi korábbi esemény; napi archív +{uj_nap} sor")
     if h:
         print(f"  hátság: {h['allomas_db']} állomás, eső átl. {h['P_atlag']} mm, "
               f"talajban átl. {h['dS_atlag']} mm, maradt hányad medián {h['arany_median']}")

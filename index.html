@@ -688,6 +688,7 @@ p.elojel{font-size:11.5px;color:var(--halvany);margin:14px 0 0;padding-top:10px;
 .bsz-allit .ideig{color:var(--halvany)}
 .bsz-rogz code{font-family:var(--mono);font-size:11.5px}
 .bsz-ures{color:var(--halvany);font-size:13px}
+.bsz-korabbi{font-size:13.5px;line-height:1.5;margin:0 0 14px;padding:9px 12px;border-left:3px solid var(--viz);background:var(--papir)}
 .bsz-forras{font-size:12px;color:var(--halvany);margin-top:16px;line-height:1.55}
 .olv{margin:8px 0 28px}
 .olv h3{margin:0 0 8px;font-size:17px}
@@ -3309,7 +3310,12 @@ a{color:var(--viz)}
       const kezdetek = H.map(e=>e.kezd).sort();
       const idoszak = kezdetek.length ? (napja(kezdetek[0]) === napja(kezdetek[kezdetek.length-1])
         ? napja(kezdetek[0]) : `${napja(kezdetek[0])}–${napja(kezdetek[kezdetek.length-1])}`) : "";
-      const fej = `<div class="bsz-fej">
+      // Ha az ablakban nincs új eső, az állomás legutóbbi lezárt eseménye látszik (korabbi).
+      const hKor = H.filter(e=>e.korabbi);
+      const korSz = !hKor.length ? "" : hKor.length === H.length
+        ? `<p class="bsz-korabbi">A hátság legutóbbi, legalább ${dec(B.modszer.esemeny_min_mm,0)} mm-es esőjének kezdete: <b>${idoszak}</b> Az új esőig ennek az útja látszik: meddig jutott le a víz, mennyi maradt a talajban, és mennyit mozdult azóta a közeli kutak vízszintje.</p>`
+        : `<p class="bsz-korabbi">${hKor.length} hátsági állomáson a legutóbbi esemény tíz napnál régebben kezdődött; a kezdete az állomás adatlapján áll.</p>`;
+      const fej = korSz + `<div class="bsz-fej">
         <div class="tblokk"><div class="u">A hátság, legutóbbi eső</div>
           <div class="nagy">${dec(HS.dS_atlag,0)}<span class="egys">&nbsp;mm</span></div>
           <div class="m">ennyi víz került átlagosan a talaj felső 75 cm-ébe ${HS.allomas_db} hátsági állomáson,
@@ -3407,7 +3413,8 @@ a{color:var(--viz)}
           return `<line x1="${x}" y1="${fel}" x2="${x}" y2="${gy0+gH}" stroke="var(--vonal)" stroke-width="1" stroke-dasharray="2 3"/>
                   <text x="${x}" y="${gy0+gH+14}" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--halvany)">${napja(h)}</text>`; }).join("");
         const yt = [0, maxY/2/1.08, maxY/1.08].map(v=>`<text x="${bal-7}" y="${(gy0+gH-v/maxY*gH+3).toFixed(1)}" text-anchor="end" font-size="10" font-family="var(--mono)" fill="var(--halvany)">${dec(v,0)}</text>`).join("");
-        const diag = `<div class="bsz-diag"><svg viewBox="0 0 ${W} ${gy0+gH+20}" role="img" aria-label="Nedvesedési front és a tárolt víz ${e.nev} állomáson">
+        // Az archívumból pótolt korábbi eseménynél az órás idősor hiányozhat: ilyenkor az ábra elmarad.
+        const diag = !n ? "" : `<div class="bsz-diag"><svg viewBox="0 0 ${W} ${gy0+gH+20}" role="img" aria-label="Nedvesedési front és a tárolt víz ${e.nev} állomáson">
           ${cellak}${sorcimke}${jelek}${tengely}${yt}
           <line x1="${bal}" y1="${gy0+gH}" x2="${bal+RW}" y2="${gy0+gH}" stroke="var(--vonal)"/>
           <polyline points="${vonal(1)}" fill="none" stroke="var(--halvany)" stroke-width="1.8" stroke-dasharray="5 4"/>
@@ -3421,20 +3428,21 @@ a{color:var(--viz)}
         const kutak = (e.kutak||[]);
         const kutSz = kutak.length ? `<div class="bsz-kutak"><div class="u">Talajvíz a közelben</div>` +
           kutak.map(k=>`<div class="bsz-kut"><b>${k.nev}</b> · ${dec(k.tav_km,1)} km · a víz ${dec(k.melyseg_m,2)} m mélyen
-            <span>az eső kezdete óta ${elojel(k.emelkedes_cm)} cm, a megelőző tíz nap trendjéhez képest ${elojel(k.trendtol_cm)} cm (pozitív: feljebb jött)</span></div>`).join("") +
-          `<p class="m">A front most ${e.legmelyebb_reagalo || "—"} cm-nél jár, a talajvíz ${dec(Math.min(...kutak.map(k=>k.melyseg_m)),1)}–${dec(Math.max(...kutak.map(k=>k.melyseg_m)),1)} m mélyen. A kutak mostani mozgását ezért a légnyomás, a térség felszín alatti áramlása és az évszakos trend is alakítja; ennek az esőnek a jele akkor várható, amikor a víz a gyökérzóna alá jut.</p></div>` : "";
+            <span>az eső kezdete óta${e.korabbi && k.utolso ? ` (${napja(k.utolso).replace(/\.$/,"")}-i leolvasásig)` : ""} ${elojel(k.emelkedes_cm)} cm, a megelőző tíz nap trendjéhez képest ${elojel(k.trendtol_cm)} cm (pozitív: feljebb jött)</span></div>`).join("") +
+          `<p class="m">${e.korabbi ? `A front ${e.front_cm || e.legmelyebb_reagalo || "—"} cm-ig jutott le` : `A front most ${e.legmelyebb_reagalo || "—"} cm-nél jár`}, a talajvíz ${dec(Math.min(...kutak.map(k=>k.melyseg_m)),1)}–${dec(Math.max(...kutak.map(k=>k.melyseg_m)),1)} m mélyen. A kutak mostani mozgását ezért a légnyomás, a térség felszín alatti áramlása és az évszakos trend is alakítja; ennek az esőnek a jele akkor várható, amikor a víz a gyökérzóna alá jut.</p></div>` : "";
         const ta = TPn[e.nev], hk = THK[e.nev];
         const tanBlokk = (ta || hk) ? `<div class="bsz-tan">` +
           (hk ? `<div><b>Hőmérséklet-korrekcióval:</b> ${dec(hk.dS_korr_mm,1)} mm a talajban (talajban maradt hányad: ${szaz(hk.arany_korr)}). A szondák a talaj hűlésével és melegedésével is mozdulnak; az érzékenységüket szondánként és szintenként a napi ciklusból tanuljuk.</div>` : "") +
           (ta ? `<div><b>Párolgási állapot (${napja(TP.nap + " 00")}):</b> ${ALLN[ta.allapot]}. A növényzet a lehetséges párolgás ${dec(ta.r_mert*100,0)}%-át adja${ta.vizhatas != null ? `; a tanult összefüggés szerint nedves talajjal ${dec(ta.r_nedves*100,0)}% volna, a víz hiánya tehát ${dec(Math.max(0, 1 - ta.vizhatas)*100,0)}%-ot vesz el` : ""}.</div>` : "") +
           `</div>` : "";
-        const allapot = e.allapot === "folyik" ? "az eső folyamatban" : "az eső véget ért, a víz tovább mozog";
+        const allapot = e.korabbi ? `lezárt esemény (követés vége: ${napja(e.ig)})`
+          : e.allapot === "folyik" ? "az eső folyamatban" : "az eső véget ért, a víz tovább mozog";
         return `<div class="u">${e.nev} · eső ${ido(e.kezd)}-tól · ${allapot}</div>
           <div class="bsz-szamok"><span><b>${dec(e.P_mm,1)}</b> mm eső</span><span><b>${dec(e.dS_mm,1)}</b> mm a talajban</span><span><b>${szaz(e.arany)}</b> maradt a talajban</span>
           <span><b>${e.legmelyebb_reagalo ? e.legmelyebb_reagalo+" cm" : "—"}</b> legmélyebb reagáló szint</span></div>
           ${tanBlokk}
           ${diag}
-          <p class="m">A sávok színe a nedvességtartalom változása az eső előttihez képest (sötétebb = nagyobb, 12 pontnál telített szín); a piros jel a ${fog("nedvesedési front")} érkezése az adott mélységbe.</p>
+          ${n ? `<p class="m">A sávok színe a nedvességtartalom változása az eső előttihez képest (sötétebb = nagyobb, 12 pontnál telített szín); a piros jel a ${fog("nedvesedési front")} érkezése az adott mélységbe.</p>` : ""}
           <div class="bsz-erk">${erk}</div>
           ${seb ? `<p class="m">A front sebessége: ${seb}.</p>` : ""}
           <div class="u" style="margin-top:14px">Rétegenként a talajba került víz</div>
@@ -3506,7 +3514,9 @@ a{color:var(--viz)}
       hova.innerHTML = fej +
         `<div class="bsz-racs"><div class="tblokk">${terkep}${tabla}</div><div class="tblokk" id="bsz-reszlet"></div></div>` +
         gorbeBlokk + rogzBlokk +
-        `<p class="bsz-forras">${pr(B.provenance)} Adat ${ido(B.adat_eddig)}-ig (helyi idő) · ${B.allomas_db} állomás, ebből ${B.esemenyes_db} állomáson volt legalább ${dec(B.modszer.esemeny_min_mm,0)} mm-es eső az elmúlt tíz napban.
+        `<p class="bsz-forras">${pr(B.provenance)} Adat ${ido(B.adat_eddig)}-ig (helyi idő) · ${B.allomas_db} állomás${B.esemenyes_db
+          ? `, ebből ${B.esemenyes_db} állomáson volt legalább ${dec(B.modszer.esemeny_min_mm,0)} mm-es eső az elmúlt tíz napban${B.korabbi_db ? `; ${B.korabbi_db} állomásnál a legutóbbi, korábbi esemény látszik` : ""}.`
+          : `; a legutóbbi legalább ${dec(B.modszer.esemeny_min_mm,0)} mm-es eső kezdete: ${B.legutobbi_kezd ? napja(B.legutobbi_kezd) : "—"}, az állomásoknál a legutóbbi lezárt esemény látszik.`}
         ${B.figyelmeztetes}<br>Forrás: ${B.forras}.</p>`;
 
       const valaszt = nev => { const r = $("#bsz-reszlet"); if(r) r.innerHTML = reszlet(nev); };

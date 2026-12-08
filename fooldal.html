@@ -414,12 +414,17 @@ const RETEG = {
   },
   eso: () => {
     const p = szondak.filter(s=>s.P>=5); if(p.length < 5) return null;
+    // Az esők kezdőnapjai: az állomásonként utolsó esemény lehet a tíznapos ablaknál régebbi is.
+    const esoKezd = pp => { const k = [...new Set(pp.map(s=>String(s.kezd||"").slice(0,10)).filter(Boolean))].sort();
+      if(!k.length) return (B.ablak||[]).map(nap).join("–");
+      const sz = k.length === 1 ? nap(k[0]) : [k[0], k[k.length-1]].map(nap).join("–");
+      return "az eső kezdete: " + sz.replace(/^(\S+) (\d+)\.–\1 /,"$1 $2–"); };
     const mx = Math.max(...p.map(s=>s.P));
     const SZ = {zaro:"#2B5C77", tobblet:"#2E7D4F", hiany:"#C8A032"};
     return {pontok: p.sort((a,b)=>b.P-a.P).map(s => ({x:s.ll ? X(s.ll[1]) : 0, y:s.ll ? Y(s.ll[0]) : 0,
         r:5+Math.sqrt(s.P/mx)*13, szin:SZ[s.osztaly]||"#7A8A8E", nev:s.nev,
         cimke:`${s.nev}: ${num(s.P)} liter esett, ${num(s.dS)} maradt a talajban${s.mely?` · ${s.mely} cm-ig jutott`:""}`})),
-      jel:`<span class="mit">A legutóbbi eső útja a talajban (${(B.ablak||[]).map(nap).join("–").replace(/^(\S+) (\d+)\.–\1 /,"$1 $2–")}) · nagyobb kör: több eső</span>
+      jel:`<span class="mit">A legutóbbi eső útja a talajban (${esoKezd(p)}) · nagyobb kör: több eső</span>
            <span><i style="background:#2B5C77"></i>nagy része a talajban maradt</span>
            <span><i style="background:#C8A032"></i>nagyobb része továbbment</span>
            <span><i style="background:#2E7D4F"></i>a szonda többet mutat, mint amennyi esett</span>`};
