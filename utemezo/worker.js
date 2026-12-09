@@ -13,7 +13,7 @@
  * maga hármat használ). Az erdőfigyelő NÉBIH-ütemezőjének mintájára egyetlen
  * Durable Object riasztása (alarm) lépteti a láncot: minden óra 4. és 34.
  * percében (UTC) indít, és ugyanabban a lépésben beállítja a következőt. A lánc
- * első szemét bármelyik kérés berakja (/allapot vagy /inditas); utána magától fut.
+ * első szemét bármelyik kérés berakja (például az /allapot); utána magától fut.
  *
  * MIÉRT FÉLÓRÁNKÉNT (2026-11-01)
  * A repó nyilvános, nyilvános repón a GitHub Actions szabványos futtatói
@@ -28,9 +28,16 @@
  * régebbi, újrapróbál, és ha ez is elakad, a tárolt értéket adja a korával
  * (kor_perc) együtt, legfeljebb 6 óráig. Forrás: holadelej.hu /api/data, CC BY 4.0.
  *
+ * /inditas — KULCSOS KÉZI INDÍTÁS (2026-12-09)
+ * A kézi indítás a hívótól kulcsot kér: `Authorization: Bearer <INDITAS_KULCS>`.
+ * Korábban a végpont nyílt volt, így a futások ütemét bárki sűríthette (óránként
+ * kettő helyett akár hat), és ezzel az adatforrások felé menő lekéréseket is.
+ * Az /allapot és a /paks olvasó végpont, mindkettő nyílt marad.
+ *
  * TITKOK
- *   GITHUB_TOKEN — finomhangolt PAT, csak erre a repóra, Actions: read+write
- * A tokent a wrangler secret kezeli; a kódban sosem szerepel.
+ *   GITHUB_TOKEN  — finomhangolt PAT, csak erre a repóra, Actions: read+write
+ *   INDITAS_KULCS — a kézi indítás kulcsa (legalább 32 karakter)
+ * A titkokat a wrangler secret kezeli; a kódban sosem szerepelnek.
  */
 
 import { DurableObject } from "cloudflare:workers";
@@ -39,8 +46,8 @@ const TULAJ = "lpapp68";
 const REPO = "basin";
 const MUNKAFOLYAMAT = "basin.yml";
 const PERCEK = [4, 34];
-// A kézi indítás nyilvános. Hogy egy ismételt hívás ne pörgesse a futásokat,
-// tíz percen belül legfeljebb egy kézi indítás megy ki.
+// A kézi indítás kulcsos (lásd lent: kulcsos). Második védvonalként tíz percen
+// belül legfeljebb egy kézi indítás megy ki.
 const KEZI_SZUNET = 10 * 60 * 1000;
 const DELEJ = "https://holadelej.hu/api/data";
 const PAKS_FRISS = 15 * 60 * 1000;
@@ -189,17 +196,40 @@ export class BasinUtemezo extends DurableObject {
 
 const peldany = (env) => env.UTEMEZO.get(env.UTEMEZO.idFromName("basin"));
 
+// A kulcsot kivonatként vetjük össze a titokkal: a válaszidő így az egyezés
+// helyéről semmit sem árul el. Beállított titok híján minden kérés elutasítva.
+async function kivonat(s) {
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function kulcsos(keres, env) {
+  const titok = String(env.INDITAS_KULCS || "");
+  const m = /^Bearer\s+(\S{32,200})$/.exec(keres.headers.get("Authorization") || "");
+  if (titok.length < 32 || !m) return false;
+  const [a, b] = await Promise.all([kivonat(m[1]), kivonat(titok)]);
+  return a === b;
+}
+
 export default {
-  // /inditas — kézi próba: azonnal indít (tízpercenként legfeljebb egyszer).
+  // /inditas — kézi indítás, kulccsal: azonnal indít (tízpercenként legfeljebb egyszer).
   // /allapot — a következő indítás ideje, az utolsó eredmény és a paksi érték frissessége.
   // /paks    — a paksi blokkteljesítmény a holadelej.hu-ról, a botnak.
   async fetch(keres, env) {
     const ut = new URL(keres.url).pathname;
-    if (ut === "/inditas") return peldany(env).fetch("https://utemezo/most");
+    if (ut === "/inditas") {
+      if (!(await kulcsos(keres, env))) {
+        return Response.json(
+          { hiba: "a kézi indításhoz kulcs kell", fejlec: "Authorization: Bearer <kulcs>" },
+          { status: 401, headers: { "WWW-Authenticate": "Bearer", "Cache-Control": "no-store" } }
+        );
+      }
+      return peldany(env).fetch("https://utemezo/most");
+    }
     if (ut === "/allapot") return peldany(env).fetch("https://utemezo/allapot");
     if (ut === "/paks") return peldany(env).fetch("https://utemezo/paks");
     return new Response(
-      "basin ütemező — /allapot: a lánc állapota, /inditas: azonnali indítás, /paks: paksi üzemállapot.\n",
+      "basin ütemező — /allapot: a lánc állapota, /inditas: azonnali indítás (kulccsal), /paks: paksi üzemállapot.\n",
       { headers: { "Content-Type": "text/plain; charset=utf-8" } }
     );
   },
