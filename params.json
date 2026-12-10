@@ -5018,7 +5018,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-10T18:04:32Z",
+    "keszult": "2026-12-10T18:34:35Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5026,16 +5026,16 @@
     "hibak": []
   },
   "beszivargas": {
-    "futas_utc": "2026-12-10T12:34:31+00:00",
-    "adat_eddig": "2026-12-10 13",
+    "futas_utc": "2026-12-10T18:34:36+00:00",
+    "adat_eddig": "2026-12-10 19",
     "ablak": [
       "2026-11-30",
       "2026-12-10"
     ],
     "allomas_db": 137,
-    "esemenyes_db": 1,
-    "korabbi_db": 132,
-    "legutobbi_kezd": "2026-12-08 13",
+    "esemenyes_db": 2,
+    "korabbi_db": 131,
+    "legutobbi_kezd": "2026-12-09 20",
     "kiemelt": "Csólyospálos",
     "hatsag": [
       {
@@ -8224,25 +8224,26 @@
     "orszagos": {
       "allomas_db": 133,
       "P_atlag": 15.8,
-      "dS_atlag": 2.8,
-      "arany_median": 0.068,
+      "dS_atlag": 3.0,
+      "arany_median": 0.08,
       "zaro_db": 27,
-      "tobblet_db": 9,
-      "hiany_db": 97,
+      "tobblet_db": 10,
+      "hiany_db": 96,
       "legmelyebb_eloszlas": {
+        "45": 11,
         "30": 5,
         "75": 67,
         "60": 18,
         "None": 30,
-        "45": 10,
-        "20": 2,
+        "20": 1,
         "10": 1
       }
     },
     "orszagos_lista": [
-      "Várbalog|2026-12-08 13|11.8|36.3|3.076|tobblet|30|0|151.6|163.9",
+      "Várbalog|2026-12-08 13|11.8|34.4|2.915|tobblet|30|0|151.6|163.9",
       "Szentistván|2026-11-25 23|14.7|30.9|2.102|tobblet|45|0|672.4|180.6",
       "Katymár|2026-11-26 04|15.9|27.6|1.736|tobblet|75|0|459.6|565.4",
+      "Békés|2026-12-09 20|10|14|1.4|tobblet|45|0|749.9|388.5",
       "Visznek|2026-11-26 08|13.7|19.1|1.394|tobblet|60|0|580.1|210.7",
       "Kétsoprony|2026-11-26 10|17.5|23.9|1.366|tobblet|75|0|707.9|407.6",
       "Battonya|2026-11-26 09|15|17.9|1.193|tobblet|75|0|725.1|499.3",
@@ -8347,7 +8348,6 @@
       "Nagykőrös|2026-11-26 08|19.5|-6.6|-0.338|hiany||1|550.1|341.5",
       "Nádudvar|2026-11-25 17|16.6|-6|-0.361|hiany||0|748.3|262.7",
       "Gödre|2026-11-26 03|12.7|-4.6|-0.362|hiany||0|278.7|506.2",
-      "Békés|2026-11-26 07|16.4|-6|-0.366|hiany|20|0|749.9|388.5",
       "Magyaregregy|2026-11-26 04|15|-5.5|-0.367|hiany||0|325|515.2",
       "Solt|2026-11-26 06|13.6|-5|-0.368|hiany|30|0|438.1|393.7",
       "Kálmáncsa|2026-11-26 02|14.1|-5.2|-0.369|hiany||0|222.3|548.1",
