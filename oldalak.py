@@ -12,6 +12,7 @@ egy helyen él, a tesztlap.js ugyanazt ellenőrzi, és két aloldal nem tud szé
 
 Futtatás:  python3 oldalak.py _publish
 """
+import html
 import pathlib
 import re
 import sys
@@ -112,6 +113,16 @@ ALLAB = ('<div class="allab">Kutatási felület · EQUORA Institute · <a href="
          '<a href="/data.json">nyers adat</a> · <a href="/impresszum">Impresszum</a> · <a href="/adatkezeles">Adatkezelés</a></div>')
 
 
+def rovid(s: str, n: int = 158) -> str:
+    """A bevezető a keresők leírásához: legfeljebb n karakter, lehetőleg mondathatáron."""
+    s = " ".join(s.split())
+    if len(s) <= n:
+        return s
+    v = s[:n]
+    p = max(v.rfind(". "), v.rfind("? "))
+    return v[:p + 1] if p > 60 else v.rsplit(" ", 1)[0] + "…"
+
+
 def aloldal(src: str, nev: str, o: dict) -> str:
     mutat = ",".join(o["mutat"])
     fej = ""
@@ -131,6 +142,22 @@ def aloldal(src: str, nev: str, o: dict) -> str:
               f'<nav class="alnav" aria-label="Aloldalak">{nav}</nav></div>')
 
     out = src
+    # Az aloldal címsora a saját címe (az .alfej <h1>-e). A teljes lap főcíme itt rejtve marad, ezért címsor helyett
+    # sima blokk: egy oldalon egy <h1> áll (2026-12-10).
+    out, n = re.subn(r"<h1>(.*?)</h1>", r'<div class="focim-rejtett">\1</div>', out, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"oldalak.py: a teljes lap <h1> címe hiányzik ({nev})")
+    # Saját leírás és megosztási cím az aloldal bevezetőjéből (addig mind a nyolc aloldal a teljes lap leírását vitte).
+    leiras = html.escape(rovid(o["lead"]), quote=True)
+    cim = html.escape(o["cim"], quote=True)
+    for minta, ertek in ((r'(<meta name="description" content=")[^"]*(")', leiras),
+                         (r'(<meta property="og:description" content=")[^"]*(")', leiras),
+                         (r'(<meta name="twitter:description"\s+content=")[^"]*(")', leiras),
+                         (r'(<meta property="og:title" content=")[^"]*(")', cim + " — Mennyi víz van Magyarországon?"),
+                         (r'(<meta name="twitter:title" content=")[^"]*(")', cim + " — Mennyi víz van Magyarországon?")):
+        out, n = re.subn(minta, lambda m, e=ertek: m.group(1) + e + m.group(2), out, count=1)
+        if n != 1 and "description\" content" in minta:
+            raise SystemExit(f"oldalak.py: a leírás helye hiányzik ({nev}): {minta}")
     out = out.replace("</style>", css + "</style>", 1)
     out, n = re.subn(r'(<div class="wrap">\s*)', lambda m: m.group(1) + fejlec + "\n", out, count=1)
     if n != 1:

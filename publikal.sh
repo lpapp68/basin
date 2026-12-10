@@ -86,6 +86,10 @@ for f in data.json data.js duna.json; do
   fi
 done
 
+# A főoldal JavaScript nélkül is olvasható változata (2026-12-10): a kiemelt megfigyelés, a négy kártya és a
+# frissességi tábla a kiadott HTML-be kerül, az imént letöltött élő adatból. Hiba esetén a lap változatlan marad.
+node statikus.js _publish || true
+
 # ── Lapteszt ─────────────────────────────────────────────────────────────
 # A node --check csak szintaxist néz. Egy nem létező változó vagy elrontott
 # blokkhatár szintaktikailag tökéletes, futáskor viszont megállítja az egész

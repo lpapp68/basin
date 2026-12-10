@@ -23,6 +23,15 @@
 <meta property="og:locale" content="hu_HU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://basin.equora.institute/og.png">
+<!-- Strukturált adat: a lap, a kiadó és a mögötte álló nyílt adatkészlet. A dateModified mezőt publikáláskor a statikus.js írja át
+     az adat előállításának idejére. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://basin.equora.institute/#site","name":"Mennyi víz van Magyarországon, és hol?","alternateName":"A Középső-Duna-medence vízmérlege","url":"https://basin.equora.institute/","inLanguage":"hu","isPartOf":{"@type":"WebSite","name":"EQUORA Természetfigyelő","url":"https://nature.equora.institute/"},"publisher":{"@id":"https://equora.institute/#org"}},
+{"@type":"WebPage","@id":"https://basin.equora.institute/#lap","url":"https://basin.equora.institute/","name":"Mennyi víz van Magyarországon, és hol?","inLanguage":"hu","isPartOf":{"@id":"https://basin.equora.institute/#site"},"dateModified": "2026-12-10","about":{"@type":"Dataset","name":"Középső-Duna-medence vízmérlege","url":"https://basin.equora.institute/","identifier":"https://doi.org/10.5281/zenodo.21852060","license":"https://creativecommons.org/licenses/by/4.0/"}},
+{"@type":"ResearchOrganization","@id":"https://equora.institute/#org","name":"EQUORA Institute","url":"https://equora.institute/"}
+]}
+</script>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <!-- Régi horgonyok (például /#talaj-sec) a megfelelő aloldalra visznek. A lap 2026-11-25 óta
      hierarchikus: ez a főoldal a kizoomolt nézet, a részletek az aloldalakon vannak. -->
@@ -157,6 +166,7 @@ footer a{color:var(--halvany)}
   megmutatja, hol mennyi víz van a felszínen, a talajban és a mélyben.</p>
 </header>
 
+<main>
 <h2>Ma</h2>
 <div class="ma" id="ma"><p class="nincs">Az adatok betöltése…</p></div>
 
@@ -196,6 +206,7 @@ footer a{color:var(--halvany)}
 
 <h2>Mikor frissültek az adatok?</h2>
 <div class="frisseg" id="frisseg"></div>
+</main>
 
 <footer id="lab">
   Kutatási felület · EQUORA Institute · a módszertan hivatkozható:

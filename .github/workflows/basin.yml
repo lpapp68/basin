@@ -116,6 +116,9 @@ jobs:
             fi
           done
           grep -q 'data.js?v=' _publish/index.html || { echo "HIBA: a data.js változatjele hiányzik"; exit 1; }
+          # A főoldal JavaScript nélkül is olvasható változata (2026-12-10): a kiemelt megfigyelés, a négy kártya és a
+          # frissességi tábla a kiadott HTML-be kerül (statikus.js). Hiba esetén a lap változatlanul megy ki.
+          node statikus.js _publish
           node tesztfooldal.js _publish/data.json
           npx --yes wrangler pages deploy _publish \
             --project-name basin --commit-dirty=true
