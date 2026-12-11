@@ -3574,7 +3574,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-11T00:06:42+00:00",
+    "lekerve": "2026-12-11T00:36:27+00:00",
     "datum": "2026-12-10",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -5030,7 +5030,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-11T00:06:47Z",
+    "keszult": "2026-12-11T00:36:31Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5038,11 +5038,11 @@
     "hibak": []
   },
   "beszivargas": {
-    "futas_utc": "2026-12-10T18:34:36+00:00",
-    "adat_eddig": "2026-12-10 19",
+    "futas_utc": "2026-12-11T00:36:32+00:00",
+    "adat_eddig": "2026-12-11 01",
     "ablak": [
-      "2026-11-30",
-      "2026-12-10"
+      "2026-12-01",
+      "2026-12-11"
     ],
     "allomas_db": 137,
     "esemenyes_db": 2,
@@ -8242,20 +8242,20 @@
       "tobblet_db": 10,
       "hiany_db": 96,
       "legmelyebb_eloszlas": {
-        "45": 11,
+        "60": 19,
         "30": 5,
         "75": 67,
-        "60": 18,
         "None": 30,
+        "45": 10,
         "20": 1,
         "10": 1
       }
     },
     "orszagos_lista": [
-      "Várbalog|2026-12-08 13|11.8|34.4|2.915|tobblet|30|0|151.6|163.9",
+      "Várbalog|2026-12-08 13|12.4|33.2|2.677|tobblet|30|0|151.6|163.9",
       "Szentistván|2026-11-25 23|14.7|30.9|2.102|tobblet|45|0|672.4|180.6",
       "Katymár|2026-11-26 04|15.9|27.6|1.736|tobblet|75|0|459.6|565.4",
-      "Békés|2026-12-09 20|10|14|1.4|tobblet|45|0|749.9|388.5",
+      "Békés|2026-12-09 20|10|14.7|1.47|tobblet|60|0|749.9|388.5",
       "Visznek|2026-11-26 08|13.7|19.1|1.394|tobblet|60|0|580.1|210.7",
       "Kétsoprony|2026-11-26 10|17.5|23.9|1.366|tobblet|75|0|707.9|407.6",
       "Battonya|2026-11-26 09|15|17.9|1.193|tobblet|75|0|725.1|499.3",
