@@ -768,6 +768,58 @@
    }
   ]
  },
+ "Bakonypéterd|2026-12-08 15": {
+  "nev": "Bakonypéterd",
+  "statid": "989D6012-FD56-4259-B77B-278D856DC2A9",
+  "hatsag": false,
+  "kezd": "2026-12-08 15",
+  "eso_veg": "2026-12-11 05",
+  "ig": "2026-12-11 07",
+  "allapot": "folyik",
+  "P_mm": 10.5,
+  "dS_mm": 6.7,
+  "arany": 0.638,
+  "osztaly": "zaro",
+  "alap": {
+   "10": 26.2,
+   "20": 25.63,
+   "30": 25.9,
+   "45": 23.8,
+   "60": 23.53,
+   "75": 16.8
+  },
+  "dtheta": {
+   "10": 3.2,
+   "20": 1.87,
+   "30": 0.2,
+   "45": -0.1,
+   "60": -0.13,
+   "75": 0.1
+  },
+  "erkezes": {
+   "10": "2026-12-10 05",
+   "20": "2026-12-11 04",
+   "30": null,
+   "45": null,
+   "60": null,
+   "75": null
+  },
+  "front_cm": 20,
+  "kovetkezo_cm": 30,
+  "reagalt": [
+   10,
+   20
+  ],
+  "legmelyebb_reagalo": 20,
+  "sebesseg": [
+   {
+    "tol": 10,
+    "ig": 20,
+    "ora": 23,
+    "cm_nap": 10.4
+   }
+  ]
+ },
  "Battonya|2026-11-09 15": {
   "nev": "Battonya",
   "statid": "A585F8CA-4103-49C2-876E-922769DF5A0D",
@@ -1158,6 +1210,71 @@
     "ig": 75,
     "ora": 68,
     "cm_nap": 5.3
+   }
+  ]
+ },
+ "Battonya|2026-12-09 20": {
+  "nev": "Battonya",
+  "statid": "A585F8CA-4103-49C2-876E-922769DF5A0D",
+  "hatsag": false,
+  "kezd": "2026-12-09 20",
+  "eso_veg": "2026-12-11 12",
+  "ig": "2026-12-11 13",
+  "allapot": "folyik",
+  "P_mm": 15.3,
+  "dS_mm": 18.2,
+  "arany": 1.19,
+  "osztaly": "tobblet",
+  "alap": {
+   "10": 20.53,
+   "20": 26.07,
+   "30": 34.9,
+   "45": 39.8,
+   "60": 27.2,
+   "75": 35.0
+  },
+  "dtheta": {
+   "10": 6.07,
+   "20": 3.53,
+   "30": 3.9,
+   "45": 0.4,
+   "60": 0.0,
+   "75": 0.1
+  },
+  "erkezes": {
+   "10": "2026-12-10 04",
+   "20": "2026-12-10 13",
+   "30": "2026-12-11 06",
+   "45": "2026-12-11 13",
+   "60": null,
+   "75": null
+  },
+  "front_cm": 45,
+  "kovetkezo_cm": 60,
+  "reagalt": [
+   10,
+   20,
+   30
+  ],
+  "legmelyebb_reagalo": 30,
+  "sebesseg": [
+   {
+    "tol": 10,
+    "ig": 20,
+    "ora": 9,
+    "cm_nap": 26.7
+   },
+   {
+    "tol": 20,
+    "ig": 30,
+    "ora": 17,
+    "cm_nap": 14.1
+   },
+   {
+    "tol": 30,
+    "ig": 45,
+    "ora": 7,
+    "cm_nap": 51.4
    }
   ]
  },
@@ -3128,12 +3245,12 @@
   "statid": "15C311BE-ABE3-45F1-8E8E-3A51487D4F8C",
   "hatsag": false,
   "kezd": "2026-12-09 20",
-  "eso_veg": "2026-12-10 08",
-  "ig": "2026-12-11 01",
+  "eso_veg": "2026-12-11 07",
+  "ig": "2026-12-11 07",
   "allapot": "folyik",
-  "P_mm": 10.0,
-  "dS_mm": 14.3,
-  "arany": 1.43,
+  "P_mm": 12.9,
+  "dS_mm": 14.4,
+  "arany": 1.116,
   "osztaly": "tobblet",
   "alap": {
    "10": 27.6,
@@ -3144,12 +3261,12 @@
    "75": 28.3
   },
   "dtheta": {
-   "10": 2.8,
-   "20": 3.4,
-   "30": 1.7,
+   "10": 3.0,
+   "20": 3.1,
+   "30": 1.5,
    "45": 1.8,
-   "60": 1.28,
-   "75": 0.0
+   "60": 1.38,
+   "75": 0.2
   },
   "erkezes": {
    "10": "2026-12-10 02",
@@ -5426,18 +5543,18 @@
     "nev": "Pálmonostora",
     "tsz": 2371,
     "tav_km": 3.3,
-    "melyseg_m": 3.84,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 7.0,
+    "melyseg_m": 3.82,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 9.0,
     "trend_cm_nap": -0.74,
-    "trendtol_cm": 17.1
+    "trendtol_cm": 19.8
    },
    {
     "nev": "Csengele",
     "tsz": 2372,
     "tav_km": 4.8,
     "melyseg_m": 5.73,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 3.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 3.0
@@ -5447,7 +5564,7 @@
     "tsz": 2455,
     "tav_km": 5.0,
     "melyseg_m": 4.38,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": -3.0,
     "trend_cm_nap": 0,
     "trendtol_cm": -3.0
@@ -6993,28 +7110,28 @@
     "nev": "Csólyospálos",
     "tsz": 4184,
     "tav_km": 1.9,
-    "melyseg_m": 7.46,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 4.0,
+    "melyseg_m": 7.45,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 5.0,
     "trend_cm_nap": 0.25,
-    "trendtol_cm": 0.6
+    "trendtol_cm": 1.3
    },
    {
     "nev": "Csólyospálos",
     "tsz": 2448,
     "tav_km": 2.3,
     "melyseg_m": 4.7,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": -1.5,
     "trend_cm_nap": 1.53,
-    "trendtol_cm": -22.4
+    "trendtol_cm": -24.0
    },
    {
     "nev": "Kiskunmajsa",
     "tsz": 2396,
     "tav_km": 2.9,
     "melyseg_m": 6.03,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 0.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 0.0
@@ -11383,7 +11500,7 @@
     "tsz": 1387,
     "tav_km": 2.4,
     "melyseg_m": 6.33,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": 0.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 0.0
@@ -11393,10 +11510,10 @@
     "tsz": 3833,
     "tav_km": 6.7,
     "melyseg_m": 10.67,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -3.0,
     "trend_cm_nap": -0.15,
-    "trendtol_cm": -0.8
+    "trendtol_cm": -0.7
    }
   ]
  },
@@ -15968,31 +16085,31 @@
     "nev": "Öregcsertő",
     "tsz": 1410,
     "tav_km": 4.6,
-    "melyseg_m": 5.06,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": 13.0,
+    "melyseg_m": 5.05,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 14.0,
     "trend_cm_nap": 1.64,
-    "trendtol_cm": -9.9
+    "trendtol_cm": -10.5
    },
    {
     "nev": "Kalocsa",
     "tsz": 7015,
     "tav_km": 7.0,
     "melyseg_m": 4.26,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -2.0,
     "trend_cm_nap": 0.8,
-    "trendtol_cm": -13.2
+    "trendtol_cm": -14.0
    },
    {
     "nev": "Kalocsa",
     "tsz": 2988,
     "tav_km": 7.5,
-    "melyseg_m": 3.01,
-    "utolso": "2026-12-07 19",
-    "emelkedes_cm": 19.0,
+    "melyseg_m": 2.9,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 30.0,
     "trend_cm_nap": 0.86,
-    "trendtol_cm": 9.1
+    "trendtol_cm": 17.1
    }
   ]
  },
@@ -16730,17 +16847,17 @@
     "tsz": 1383,
     "tav_km": 5.4,
     "melyseg_m": 4.16,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": 12.0,
     "trend_cm_nap": 1.54,
-    "trendtol_cm": -9.6
+    "trendtol_cm": -11.1
    },
    {
     "nev": "Fülöpszállás",
     "tsz": 3743,
     "tav_km": 5.5,
     "melyseg_m": 4.23,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": 3.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 3.0
@@ -17197,7 +17314,7 @@
     "tsz": 1390,
     "tav_km": 1.5,
     "melyseg_m": 3.98,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": 0.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 0.0
@@ -17206,21 +17323,21 @@
     "nev": "Kecskemét",
     "tsz": 1391,
     "tav_km": 5.0,
-    "melyseg_m": 5.1,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": -2.0,
+    "melyseg_m": 5.11,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": -3.0,
     "trend_cm_nap": 0,
-    "trendtol_cm": -2.0
+    "trendtol_cm": -3.0
    },
    {
     "nev": "Bugac",
     "tsz": 2364,
     "tav_km": 7.1,
-    "melyseg_m": 7.61,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 6.0,
+    "melyseg_m": 7.59,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 8.0,
     "trend_cm_nap": 0,
-    "trendtol_cm": 6.0
+    "trendtol_cm": 8.0
    }
   ]
  },
@@ -20123,20 +20240,20 @@
     "tsz": 1403,
     "tav_km": 1.0,
     "melyseg_m": 3.14,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -5.0,
     "trend_cm_nap": -0.26,
-    "trendtol_cm": -1.3
+    "trendtol_cm": -1.1
    },
    {
     "nev": "Öregcsertő",
     "tsz": 1401,
     "tav_km": 6.9,
-    "melyseg_m": 3.35,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": 26.0,
+    "melyseg_m": 3.33,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 28.0,
     "trend_cm_nap": 2.18,
-    "trendtol_cm": -4.6
+    "trendtol_cm": -4.8
    }
   ]
  },
@@ -21188,20 +21305,20 @@
     "tsz": 4508,
     "tav_km": 2.7,
     "melyseg_m": 4.25,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 10.5,
     "trend_cm_nap": 0.8,
-    "trendtol_cm": -5.7
+    "trendtol_cm": -6.5
    },
    {
     "nev": "Kiskunfélegyháza",
     "tsz": 4557,
     "tav_km": 4.9,
     "melyseg_m": 4.06,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 6.0,
     "trend_cm_nap": 0.77,
-    "trendtol_cm": -9.7
+    "trendtol_cm": -10.5
    }
   ]
  },
@@ -21658,10 +21775,10 @@
     "tsz": 2386,
     "tav_km": 1.2,
     "melyseg_m": 7.01,
-    "utolso": "2026-12-07 23",
+    "utolso": "2026-12-09 11",
     "emelkedes_cm": -1.0,
     "trend_cm_nap": -0.18,
-    "trendtol_cm": 1.1
+    "trendtol_cm": 1.4
    },
    {
     "nev": "Kiskunhalas",
@@ -22125,28 +22242,28 @@
     "nev": "Kisszállás",
     "tsz": 2388,
     "tav_km": 2.5,
-    "melyseg_m": 4.94,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 5.0,
+    "melyseg_m": 4.92,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 7.0,
     "trend_cm_nap": 0.35,
-    "trendtol_cm": 0.1
+    "trendtol_cm": 1.8
    },
    {
     "nev": "Tompa",
     "tsz": 2415,
     "tav_km": 7.5,
     "melyseg_m": 7.42,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 4.0,
     "trend_cm_nap": 0.4,
-    "trendtol_cm": -1.5
+    "trendtol_cm": -1.9
    },
    {
     "nev": "Öttömös",
     "tsz": 3507,
     "tav_km": 7.7,
     "melyseg_m": 7.21,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 1.0,
     "trend_cm_nap": 0,
     "trendtol_cm": 1.0
@@ -23079,21 +23196,21 @@
     "nev": "Kunpeszér",
     "tsz": 1359,
     "tav_km": 1.3,
-    "melyseg_m": 3.83,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": 17.0,
+    "melyseg_m": 3.82,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 18.0,
     "trend_cm_nap": 0.9,
-    "trendtol_cm": 4.3
+    "trendtol_cm": 4.4
    },
    {
     "nev": "Kunpeszér",
     "tsz": 1301,
     "tav_km": 6.4,
     "melyseg_m": 3.12,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": 9.0,
     "trend_cm_nap": 0.5,
-    "trendtol_cm": 2.0
+    "trendtol_cm": 1.5
    }
   ]
  },
@@ -25156,18 +25273,18 @@
     "nev": "Lajosmizse",
     "tsz": 6960,
     "tav_km": 1.6,
-    "melyseg_m": 12.26,
-    "utolso": "2026-12-08 07",
-    "emelkedes_cm": 0.0,
+    "melyseg_m": 12.27,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": -1.0,
     "trend_cm_nap": 0,
-    "trendtol_cm": 0.0
+    "trendtol_cm": -1.0
    },
    {
     "nev": "Kecskemét-Méntelek",
     "tsz": 1300,
     "tav_km": 3.7,
     "melyseg_m": 10.47,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -1.0,
     "trend_cm_nap": 0,
     "trendtol_cm": -1.0
@@ -25177,7 +25294,7 @@
     "tsz": 3744,
     "tav_km": 4.9,
     "melyseg_m": 9.1,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -2.0,
     "trend_cm_nap": 0,
     "trendtol_cm": -2.0
@@ -29603,31 +29720,31 @@
     "nev": "Kisszállás",
     "tsz": 2388,
     "tav_km": 5.5,
-    "melyseg_m": 4.94,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 5.0,
+    "melyseg_m": 4.92,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 7.0,
     "trend_cm_nap": 0.35,
-    "trendtol_cm": 0.1
+    "trendtol_cm": 1.8
    },
    {
     "nev": "Tompa",
     "tsz": 2415,
     "tav_km": 6.4,
     "melyseg_m": 7.42,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 4.0,
     "trend_cm_nap": 0.4,
-    "trendtol_cm": -1.5
+    "trendtol_cm": -1.9
    },
    {
     "nev": "Csikéria",
     "tsz": 1449,
     "tav_km": 9.4,
-    "melyseg_m": 9.83,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": 1.0,
+    "melyseg_m": 9.81,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 3.0,
     "trend_cm_nap": -0.23,
-    "trendtol_cm": 4.2
+    "trendtol_cm": 6.5
    }
   ]
  },
@@ -30994,11 +31111,11 @@
     "nev": "Kocsér 3PE",
     "tsz": 7089,
     "tav_km": 8.6,
-    "melyseg_m": 7.84,
-    "utolso": "2026-12-10 07",
-    "emelkedes_cm": 20.5,
+    "melyseg_m": 7.83,
+    "utolso": "2026-12-11 07",
+    "emelkedes_cm": 21.5,
     "trend_cm_nap": 1.5,
-    "trendtol_cm": -0.4
+    "trendtol_cm": -0.9
    }
   ]
  },
@@ -33533,6 +33650,74 @@
    }
   ]
  },
+ "Osli|2026-12-08 15": {
+  "nev": "Osli",
+  "statid": "1855C2E1-8DCC-48B5-9685-B4D226C2F8ED",
+  "hatsag": false,
+  "kezd": "2026-12-08 15",
+  "eso_veg": "2026-12-11 04",
+  "ig": "2026-12-11 13",
+  "allapot": "folyik",
+  "P_mm": 12.2,
+  "dS_mm": 28.4,
+  "arany": 2.328,
+  "osztaly": "tobblet",
+  "alap": {
+   "10": 38.72,
+   "20": 36.1,
+   "30": 40.12,
+   "45": 40.15,
+   "60": 29.98,
+   "75": 28.62
+  },
+  "dtheta": {
+   "10": 3.38,
+   "20": 2.5,
+   "30": 2.48,
+   "45": 4.85,
+   "60": 4.82,
+   "75": 4.28
+  },
+  "erkezes": {
+   "10": "2026-12-08 22",
+   "20": "2026-12-08 21",
+   "30": "2026-12-08 21",
+   "45": "2026-12-08 22",
+   "60": "2026-12-09 00",
+   "75": "2026-12-09 19"
+  },
+  "front_cm": 75,
+  "kovetkezo_cm": null,
+  "reagalt": [
+   10,
+   20,
+   30,
+   45,
+   60,
+   75
+  ],
+  "legmelyebb_reagalo": 75,
+  "sebesseg": [
+   {
+    "tol": 30,
+    "ig": 45,
+    "ora": 1,
+    "cm_nap": 360.0
+   },
+   {
+    "tol": 45,
+    "ig": 60,
+    "ora": 2,
+    "cm_nap": 180.0
+   },
+   {
+    "tol": 60,
+    "ig": 75,
+    "ora": 19,
+    "cm_nap": 18.9
+   }
+  ]
+ },
  "Oszkó|2026-11-12 17": {
   "nev": "Oszkó",
   "statid": "859FD483-2ABD-422E-95EF-5C96CCA23C64",
@@ -34885,11 +35070,11 @@
     "nev": "Pálmonostora",
     "tsz": 2371,
     "tav_km": 7.1,
-    "melyseg_m": 3.84,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 7.0,
+    "melyseg_m": 3.82,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 9.0,
     "trend_cm_nap": -0.74,
-    "trendtol_cm": 17.1
+    "trendtol_cm": 19.8
    },
    {
     "nev": "Kiskunfélegyháza",
@@ -34906,10 +35091,10 @@
     "tsz": 4558,
     "tav_km": 9.9,
     "melyseg_m": 3.18,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 7.5,
     "trend_cm_nap": 0.67,
-    "trendtol_cm": -1.6
+    "trendtol_cm": -2.3
    }
   ]
  },
@@ -35043,11 +35228,11 @@
   "hatsag": false,
   "kezd": "2026-12-08 14",
   "eso_veg": "2026-12-11 01",
-  "ig": "2026-12-11 01",
+  "ig": "2026-12-11 13",
   "allapot": "folyik",
   "P_mm": 11.4,
-  "dS_mm": 22.6,
-  "arany": 1.982,
+  "dS_mm": 26.8,
+  "arany": 2.351,
   "osztaly": "tobblet",
   "alap": {
    "10": 23.7,
@@ -35058,10 +35243,10 @@
    "75": 23.2
   },
   "dtheta": {
-   "10": 4.3,
-   "20": 7.15,
-   "30": 4.3,
-   "45": 2.4,
+   "10": 3.3,
+   "20": 6.65,
+   "30": 4.2,
+   "45": 6.6,
    "60": 0.0,
    "75": 0.0
   },
@@ -35673,7 +35858,7 @@
     "tsz": 4559,
     "tav_km": 5.6,
     "melyseg_m": 6.65,
-    "utolso": "2026-12-08 23",
+    "utolso": "2026-12-09 11",
     "emelkedes_cm": 0.0,
     "trend_cm_nap": 0.12,
     "trendtol_cm": -1.5
@@ -35683,7 +35868,7 @@
     "tsz": 2418,
     "tav_km": 6.3,
     "melyseg_m": 5.29,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": -2.0,
     "trend_cm_nap": 0,
     "trendtol_cm": -2.0
@@ -35693,10 +35878,10 @@
     "tsz": 4510,
     "tav_km": 6.5,
     "melyseg_m": 6.13,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 9.0,
     "trend_cm_nap": 0.44,
-    "trendtol_cm": 3.0
+    "trendtol_cm": 2.5
    }
   ]
  },
@@ -36771,6 +36956,86 @@
     "ig": 75,
     "ora": 1,
     "cm_nap": 360.0
+   }
+  ]
+ },
+ "Sarkad|2026-12-09 20": {
+  "nev": "Sarkad",
+  "statid": "F09FF55D-6FFC-40EE-9ED3-B34B69EE16EB",
+  "hatsag": false,
+  "kezd": "2026-12-09 20",
+  "eso_veg": "2026-12-11 07",
+  "ig": "2026-12-11 07",
+  "allapot": "folyik",
+  "P_mm": 12.4,
+  "dS_mm": 12.6,
+  "arany": 1.016,
+  "osztaly": "zaro",
+  "alap": {
+   "10": 31.38,
+   "20": 28.1,
+   "30": 37.0,
+   "45": 34.0,
+   "60": 38.2,
+   "75": 34.7
+  },
+  "dtheta": {
+   "10": 2.42,
+   "20": 1.2,
+   "30": 2.1,
+   "45": 1.3,
+   "60": 1.4,
+   "75": 1.5
+  },
+  "erkezes": {
+   "10": "2026-12-10 05",
+   "20": "2026-12-10 07",
+   "30": "2026-12-10 10",
+   "45": "2026-12-10 16",
+   "60": "2026-12-10 19",
+   "75": "2026-12-11 01"
+  },
+  "front_cm": 75,
+  "kovetkezo_cm": null,
+  "reagalt": [
+   10,
+   20,
+   30,
+   45,
+   60,
+   75
+  ],
+  "legmelyebb_reagalo": 75,
+  "sebesseg": [
+   {
+    "tol": 10,
+    "ig": 20,
+    "ora": 2,
+    "cm_nap": 120.0
+   },
+   {
+    "tol": 20,
+    "ig": 30,
+    "ora": 3,
+    "cm_nap": 80.0
+   },
+   {
+    "tol": 30,
+    "ig": 45,
+    "ora": 6,
+    "cm_nap": 60.0
+   },
+   {
+    "tol": 45,
+    "ig": 60,
+    "ora": 3,
+    "cm_nap": 120.0
+   },
+   {
+    "tol": 60,
+    "ig": 75,
+    "ora": 6,
+    "cm_nap": 60.0
    }
   ]
  },
@@ -43194,6 +43459,58 @@
    }
   ]
  },
+ "Tata|2026-12-08 15": {
+  "nev": "Tata",
+  "statid": "A51171FB-1F58-42E3-9FF2-5AEB51D55B0A",
+  "hatsag": false,
+  "kezd": "2026-12-08 15",
+  "eso_veg": "2026-12-11 06",
+  "ig": "2026-12-11 06",
+  "allapot": "folyik",
+  "P_mm": 10.3,
+  "dS_mm": 11.2,
+  "arany": 1.087,
+  "osztaly": "zaro",
+  "alap": {
+   "10": 22.22,
+   "20": 23.3,
+   "30": 20.47,
+   "45": 27.1,
+   "60": 23.95,
+   "75": 13.5
+  },
+  "dtheta": {
+   "10": 6.68,
+   "20": 1.5,
+   "30": -0.17,
+   "45": 0.0,
+   "60": -0.05,
+   "75": 0.0
+  },
+  "erkezes": {
+   "10": "2026-12-09 03",
+   "20": "2026-12-11 01",
+   "30": null,
+   "45": null,
+   "60": null,
+   "75": null
+  },
+  "front_cm": 20,
+  "kovetkezo_cm": 30,
+  "reagalt": [
+   10,
+   20
+  ],
+  "legmelyebb_reagalo": 20,
+  "sebesseg": [
+   {
+    "tol": 10,
+    "ig": 20,
+    "ora": 46,
+    "cm_nap": 5.2
+   }
+  ]
+ },
  "Tiszaeszlár|2026-11-10 14": {
   "nev": "Tiszaeszlár",
   "statid": "5779D413-41F9-456F-8028-770F2CCEAB37",
@@ -44837,7 +45154,7 @@
     "tsz": 3868,
     "tav_km": 2.9,
     "melyseg_m": 8.09,
-    "utolso": "2026-12-10 07",
+    "utolso": "2026-12-11 07",
     "emelkedes_cm": -1.0,
     "trend_cm_nap": 0,
     "trendtol_cm": -1.0
@@ -45184,12 +45501,12 @@
   "statid": "634DDD1C-F0D3-4D80-A39E-4ABB41FBEF43",
   "hatsag": false,
   "kezd": "2026-12-09 20",
-  "eso_veg": "2026-12-11 07",
-  "ig": "2026-12-11 07",
+  "eso_veg": "2026-12-11 09",
+  "ig": "2026-12-11 13",
   "allapot": "folyik",
-  "P_mm": 11.3,
-  "dS_mm": 8.7,
-  "arany": 0.77,
+  "P_mm": 14.6,
+  "dS_mm": 15.0,
+  "arany": 1.027,
   "osztaly": "zaro",
   "alap": {
    "10": 32.6,
@@ -45200,18 +45517,18 @@
    "75": 18.45
   },
   "dtheta": {
-   "10": 2.6,
-   "20": 2.62,
-   "30": 0.67,
-   "45": 0.37,
+   "10": 4.0,
+   "20": 5.02,
+   "30": 1.87,
+   "45": 0.47,
    "60": 0.02,
-   "75": 1.05
+   "75": 1.15
   },
   "erkezes": {
    "10": "2026-12-10 02",
    "20": "2026-12-10 07",
    "30": "2026-12-10 22",
-   "45": null,
+   "45": "2026-12-11 11",
    "60": null,
    "75": "2026-12-10 06"
   },
@@ -45236,6 +45553,12 @@
     "ig": 30,
     "ora": 15,
     "cm_nap": 16.0
+   },
+   {
+    "tol": 30,
+    "ig": 45,
+    "ora": 13,
+    "cm_nap": 27.7
    }
   ]
  },
@@ -46497,12 +46820,12 @@
   "statid": "3526FD76-CAFA-43B5-8C34-1B020CEE40D6",
   "hatsag": false,
   "kezd": "2026-12-08 13",
-  "eso_veg": "2026-12-11 01",
-  "ig": "2026-12-11 01",
+  "eso_veg": "2026-12-11 03",
+  "ig": "2026-12-11 07",
   "allapot": "folyik",
-  "P_mm": 17.9,
-  "dS_mm": 39.0,
-  "arany": 2.179,
+  "P_mm": 19.1,
+  "dS_mm": 41.3,
+  "arany": 2.162,
   "osztaly": "tobblet",
   "alap": {
    "10": 20.7,
@@ -46513,9 +46836,9 @@
    "75": 15.6
   },
   "dtheta": {
-   "10": 8.7,
-   "20": 7.1,
-   "30": 15.1,
+   "10": 8.1,
+   "20": 7.9,
+   "30": 17.0,
    "45": 0.05,
    "60": 0.0,
    "75": -0.1
@@ -46985,30 +47308,30 @@
     "tsz": 4560,
     "tav_km": 0.0,
     "melyseg_m": 4.22,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": -3.0,
     "trend_cm_nap": 0.11,
-    "trendtol_cm": -4.5
+    "trendtol_cm": -4.6
    },
    {
     "nev": "Kecskemét",
     "tsz": 2355,
     "tav_km": 4.2,
-    "melyseg_m": 6.26,
-    "utolso": "2026-12-09 23",
-    "emelkedes_cm": 9.5,
+    "melyseg_m": 6.25,
+    "utolso": "2026-12-10 23",
+    "emelkedes_cm": 10.5,
     "trend_cm_nap": 0.69,
-    "trendtol_cm": 0.1
+    "trendtol_cm": 0.5
    },
    {
     "nev": "Városföld",
     "tsz": 4319,
     "tav_km": 4.6,
     "melyseg_m": 6.47,
-    "utolso": "2026-12-09 23",
+    "utolso": "2026-12-10 23",
     "emelkedes_cm": 4.5,
     "trend_cm_nap": 0.18,
-    "trendtol_cm": 2.0
+    "trendtol_cm": 1.8
    }
   ]
  },
@@ -47567,6 +47890,65 @@
     "ig": 45,
     "ora": 121,
     "cm_nap": 3.0
+   }
+  ]
+ },
+ "Zsebeháza|2026-12-08 19": {
+  "nev": "Zsebeháza",
+  "statid": "DBF527B1-647A-45C3-8A4A-406B30FEBBD2",
+  "hatsag": false,
+  "kezd": "2026-12-08 19",
+  "eso_veg": "2026-12-11 05",
+  "ig": "2026-12-11 07",
+  "allapot": "folyik",
+  "P_mm": 10.6,
+  "dS_mm": 17.7,
+  "arany": 1.67,
+  "osztaly": "tobblet",
+  "alap": {
+   "10": 30.62,
+   "20": 34.27,
+   "30": 33.28,
+   "45": 33.4,
+   "60": 31.08,
+   "75": 18.55
+  },
+  "dtheta": {
+   "10": 6.38,
+   "20": 3.83,
+   "30": 3.32,
+   "45": 0.0,
+   "60": 0.02,
+   "75": 0.15
+  },
+  "erkezes": {
+   "10": "2026-12-09 22",
+   "20": "2026-12-10 22",
+   "30": "2026-12-11 04",
+   "45": null,
+   "60": null,
+   "75": null
+  },
+  "front_cm": 30,
+  "kovetkezo_cm": 45,
+  "reagalt": [
+   10,
+   20,
+   30
+  ],
+  "legmelyebb_reagalo": 30,
+  "sebesseg": [
+   {
+    "tol": 10,
+    "ig": 20,
+    "ora": 24,
+    "cm_nap": 10.0
+   },
+   {
+    "tol": 20,
+    "ig": 30,
+    "ora": 6,
+    "cm_nap": 40.0
    }
   ]
  },
