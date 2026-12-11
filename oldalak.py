@@ -75,6 +75,71 @@ OLDALAK = {
         mutat=["#kutatas-sec"]),
 }
 
+# Mit feltételezünk az egyes oldalakon? (2026-12-11) Laikusnak szóló, konkrét lista a MODSZERTAN.md alapján:
+# minden pont egy feltevés vagy egy még egyeztetésre váró kérdés, és azt is megmondja, merre tolhatja el a számot.
+# Az oldal alján, nyitható dobozban (<details>), a lábléc előtt.
+FELTEVESEK = {
+    "folyok": [
+        "A vízállás a helyi mérce nullpontjához mért érték, ezért két mérce centimétere közvetlenül nem vethető össze. "
+        "Az összevetéshez a mércén belüli változás és a valaha mért szélsőérték a jó viszonyítás.",
+        "A „valaha mért legalacsonyabb szint” az Országos Vízügyi Főigazgatóság táblázatából jön. Hogy mikor frissítették "
+        "utoljára, azt megkérdeztük; addig a „legalacsonyabb szint alatt” jelzés ennek a táblázatnak a dátumáig érvényes.",
+        "A vízhozamot a szolgálat számolja a vízállásból. A meder idővel mélyül, ezért ugyanahhoz a vízálláshoz "
+        "évről évre kissé más hozam tartozik.",
+        "A hatnapos előrejelzés az Országos Vízjelző Szolgálaté. Minden mércén összevetjük azzal, mintha a mai szint "
+        "maradna; az eredmény a „Mennyit ér az előrejelzés?” táblázatban áll.",
+    ],
+    "talaj": [
+        "A vízhiány a felső 80 cm-re szól, az aszálymonitoring állomásainak átlaga. Egy adott tábla a talajától és a "
+        "növényzetétől függően ettől eltérhet.",
+        "A szondák a talaj hőmérsékletére is reagálnak. Ahol ez a hatás egyértelmű (a napi hőingással való együttmozgás "
+        "legalább 0,3-as korrelációjú), ott a hőmérséklet hatását levonjuk.",
+        "A talajvíz-süllyedés kutanként a mai szint és a tíz évvel korábbi, ugyanarra a naptári időszakra (±15 nap) eső "
+        "szint különbsége; az országos szám ezek mediánja, így néhány szélsőséges kút a számot alig mozdítja.",
+    ],
+    "beszivargas": [
+        "A talajban tárolt vizet hat mélységben mérő szondák adják; egy szonda értéke a körülötte lévő rétegre érvényes "
+        "(összesen 0–75 cm). Amíg a nedvesség-front két szonda között jár, a becslés kissé felfelé tér el.",
+        "Eseménynek a legalább 10 mm-es esőt számítjuk, amelyben a szünetek 24 óránál rövidebbek.",
+        "Ha a talajban maradt víz a lehullott eső 50–110%-a, a szonda és az esőmérő összhangban van. A sávon kívül "
+        "felsoroljuk a lehetséges okokat (oldalról befolyó víz, 75 cm alá szivárgás, széltől kevesebbet fogó esőmérő), "
+        "és a további események döntik el, melyik a valószínű.",
+        "A 75 cm alá jutó vizet a 10 km-en belüli talajvízkutak emelkedése jelzi.",
+    ],
+    "keszlet": [
+        "A két GRACE-műhold kb. 300 km-es foltokat lát: az ország egészére megbízható, egy megyére már kevésbé.",
+        "Az adat 40–60 nap késéssel érkezik, és havi átlag. Az évek közötti irányt jól mutatja, egyetlen hónapot kevésbé.",
+        "A Balaton-egység: egy Balaton kb. 1,9 km³ víz.",
+    ],
+    "merleg": [
+        "A mérleg doboza Magyarország területe az országhatár mentén. A vízgyűjtők határa szerinti doboz a következő lépés.",
+        "A kilépő Duna-szelvény Baziás; a Baziás és a Vaskapu közti szakasz hozzáfolyása a mérlegen kívül esik.",
+        "A vízkivétel éves statisztikákból számolt. A havi eloszlás és a veszteség aránya feltevés.",
+        "A határon átnyúló felszín alatti áramlás a mérlegen kívül marad; ez az elszámolatlan különbségben jelenik meg.",
+        "A párolgásra két független becslés van. A kettő különbségét külön számként mutatjuk: ez a mérés "
+        "bizonytalanságának egyik legjobb jelzője.",
+    ],
+    "mi-lenne-ha": [
+        "A Duna-melegedés számítása teljes elkeveredést feltételez, ezért alsó becslés: a hatósági mérőpont "
+        "(500 m-re a torkolattól) még a meleg csóván belül van.",
+        "Az erőmű hatásfoka 33%, a névleges villamos teljesítmény 2000 MW (feltevés).",
+        "Az öntözési igény alapértéke 700 millió m³ évente (350 000 ha × 200 mm); mindkét tényező feltevés, a csúszkával "
+        "állítható.",
+        "A tárolós változat párolgási és szivárgási veszteség nélkül számol, tehát a szükséges tároló valójában nagyobb.",
+    ],
+}
+FELTEV_CIM = "Mit feltételezünk ezen az oldalon?"
+
+
+def feltev_doboz(nev: str) -> str:
+    lista = FELTEVESEK.get(nev)
+    if not lista:
+        return ""
+    li = "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in lista)
+    return (f'<details class="feltev" id="feltevesek"><summary>{FELTEV_CIM}</summary><ul>{li}</ul>'
+            f'<p class="feltev-lab">A teljes lista a <a href="/modszertan">módszertanban</a> áll.</p></details>')
+
+
 NAV = [("folyok", "Folyók"), ("talaj", "Talaj"), ("beszivargas", "Az eső útja"),
        ("keszlet", "Vízkészlet"), ("mi-lenne-ha", "Mi lenne, ha…?"),
        ("merleg", "Vízmérleg (szakmai)"), ("modszertan", "Módszertan")]
@@ -104,6 +169,12 @@ STILUS = """
 .alnav a[aria-current]{color:var(--tinta);font-weight:600}
 .alfej+section .sz,.alfej+header+section .sz{margin-top:30px}
 %(laikus)s
+.feltev{margin-top:36px;border:1px solid var(--vonal);background:var(--papir-2,transparent);padding:10px 16px}
+.feltev summary{cursor:pointer;font-weight:600;font-size:15px}
+.feltev ul{margin:10px 0 4px;padding-left:20px;font-size:14.5px;max-width:78ch}
+.feltev li{margin:0 0 7px}
+.feltev-lab{font-size:13px;color:var(--halvany);margin:6px 0 2px}
+.feltev-lab a{color:var(--halvany)}
 .allab{margin-top:40px;padding-top:12px;border-top:1px solid var(--vonal);font-size:13px;color:var(--halvany)}
 .allab a{color:var(--halvany)}
 """
@@ -166,6 +237,11 @@ def aloldal(src: str, nev: str, o: dict) -> str:
     out = out.replace('href="https://basin.equora.institute/"', f'href="https://basin.equora.institute/{nev}"')
     out = out.replace('content="https://basin.equora.institute/"', f'content="https://basin.equora.institute/{nev}"')
     out = out.replace('<body>', f'<body data-nezet="{nev}">', 1)
+    doboz = feltev_doboz(nev)
+    if doboz:
+        out, n = re.subn(r'(<footer id="lab"></footer>)', lambda m: doboz + m.group(1), out, count=1)
+        if n != 1:
+            raise SystemExit("oldalak.py: a lábléc (#lab) hiányzik a feltevésdoboz előtt")
     if nev not in SZAKMAI:
         out, n = re.subn(r'(<footer id="lab"></footer>)', lambda m: m.group(1) + ALLAB, out, count=1)
         if n != 1:

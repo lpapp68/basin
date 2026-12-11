@@ -904,6 +904,10 @@ a{color:var(--viz)}
 .sz-kartya.ell{border-left-color:var(--rekord)}
 .sz-kartya b{font-family:var(--serif)}
 .sz-kartya span{display:block;color:var(--halvany);font-size:12px;margin-top:2px}
+.viszony{margin-top:22px}.viszony h3{font-size:16px;margin:0 0 .3em}
+.vtab{border-collapse:collapse;font-size:13.5px;margin-top:8px;width:100%;max-width:720px}
+.vtab th,.vtab td{border-bottom:1px solid var(--vonal);padding:5px 8px;text-align:left;vertical-align:top}
+.vtab th{font-weight:600;font-size:12.5px;color:var(--halvany)}.vtab td.szam{font-family:var(--mono);text-align:right}
 </style>
 </head>
 <body>
@@ -1319,6 +1323,12 @@ a{color:var(--viz)}
           : `a szolgálati előrejelzés pontosabb a javításnál (középhiba ${dec(T.rmse_ovsz_cm,1)} cm)`;
         if(T.ovsz_sav_lefedettseg != null)
           tanSz += ` · a szolgálati sávba esett: ${dec(T.ovsz_sav_lefedettseg*100,0)}%`;
+        // Viszonyítási teszt (2026-12-11): a „marad a mai szint” becslés középhibája ugyanazon a tesztszakaszon.
+        const V = T.viszonyitas;
+        if(V && V.rmse_perz_cm != null)
+          tanSz += V.rmse_perz_cm < V.rmse_lap_cm
+            ? ` · itt a „marad a mai szint” becslés a pontosabb (${dec(V.rmse_perz_cm,1)} cm)`
+            : ` · a „marad a mai szint” becslés középhibája: ${dec(V.rmse_perz_cm,1)} cm`;
       }
 
       const d = el("div","elosor");
@@ -1339,6 +1349,26 @@ a{color:var(--viz)}
       racs.appendChild(d);
     });
     cel.appendChild(racs);
+    // Mennyit ér az előrejelzés? (2026-12-11) Mércénként a lapon mutatott előrejelzés átlagos tévedése a
+    // legegyszerűbb becsléshez mérve: a kiadás pillanatában mért vízállás hat napig változatlan marad.
+    // Mindkettő ugyanazon a tanításból kihagyott, legutóbbi szakaszon tesztelve (tanulo.json → viszonyitas).
+    const VS = Object.entries(TE).filter(([,t]) => t.viszonyitas && t.viszonyitas.rmse_perz_cm != null);
+    if(VS.length){
+      const jobb = VS.filter(([,t]) => t.viszonyitas.rmse_lap_cm < t.viszonyitas.rmse_perz_cm).length;
+      const sor = VS.map(([nev,t]) => { const v = t.viszonyitas, ny = v.rmse_lap_cm < v.rmse_perz_cm;
+        return `<tr><td>${nev}</td><td class="szam">${dec(v.rmse_lap_cm,1)}</td><td class="szam">${dec(v.rmse_perz_cm,1)}</td>` +
+               `<td>${ny ? "az előrejelzés" : "a mai szint"}</td><td class="szam">${num(v.n)}</td></tr>`; }).join("");
+      const w = el("div","viszony");
+      w.id = "elore-visz";
+      w.innerHTML = `<h3>Mennyit ér az előrejelzés?</h3>` +
+        `<p class="emegj">A legegyszerűbb becslés az, hogy a folyó szintje hat napig a mai marad. Egy előrejelzés ` +
+        `akkor hasznos, ha ennél pontosabb. ${VS.length} mércéből ${jobb}-n a lapon mutatott előrejelzés pontosabb ennél. ` +
+        `Az összevetés a legutóbbi időszak kiadásain történt, amelyeket a tanulásból kihagytunk.</p>` +
+        `<table class="vtab"><thead><tr><th>Mérce</th><th>Előrejelzés, átlagos tévedés (cm)</th>` +
+        `<th>„Marad a mai szint”, átlagos tévedés (cm)</th><th>Pontosabb</th><th>Összevetés</th></tr></thead>` +
+        `<tbody>${sor}</tbody></table>`;
+      cel.appendChild(w);
+    }
     if(Object.keys(TE).length){
       const ED = D.tanulo.elorejelzes;
       cel.appendChild(el("p","emegj",

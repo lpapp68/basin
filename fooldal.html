@@ -87,7 +87,9 @@ h2{font-family:var(--serif);font-size:21px;margin:44px 0 12px;padding-bottom:6px
 .kartya{display:flex;flex-direction:column;background:var(--papir-2);border:1px solid var(--vonal);
   padding:18px 18px 14px;text-decoration:none;color:inherit;transition:border-color .15s}
 .kartya:hover,.kartya:focus-visible{border-color:var(--tinta)}
-.kartya .u{margin-bottom:8px}
+.kartya .u{margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.kartya .biztos{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--halvany);white-space:nowrap;text-transform:none}
+.biztos-jel{font-size:12.5px;color:var(--halvany);margin:8px 0 0}
 .kartya .nagy{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.05;color:var(--viz)}
 .kartya .nagy small{font-size:16px;font-weight:600;margin-left:4px}
 .kartya .hol{font-size:13.5px;color:var(--halvany);margin-top:2px}
@@ -183,6 +185,7 @@ footer a{color:var(--halvany)}
 </div>
 <div class="idoskala" aria-hidden="true"><span>gyors →</span><span>folyó: napok</span>·<span>talaj: hetek</span>·<span>talajvíz: évtizedek</span>·<span>az ország egésze: évek</span></div>
 <div class="kartyak" id="kartyak"></div>
+<p class="biztos-jel" id="biztos-jel">A pöttyök azt mutatják, milyen közvetlenül tudjuk az adatot: ●●● mérőműszer mutatja · ●●○ mérésekből számoljuk · ●○○ műholdas becslés.</p>
 
 <h2>A te környéked</h2>
 <div class="kornyek">
@@ -279,8 +282,13 @@ if(typeof localStorage !== "undefined") setTimeout(() => { try {
   localStorage.setItem(LATOTT, JSON.stringify(o)); } catch(e){} }, 10000);
 
 /* ── 2. Négy kártya: folyó, talaj, talajvíz, az ország vízkészlete ──── */
+// Mennyire közvetlen az adat? (2026-12-11) Három fokozat, a kártya sarkában: 3 = mérőműszer mutatja,
+// 2 = mérésekből számoljuk, 1 = műholdas becslés. A jelmagyarázat a kártyák alatt áll (#biztos-jel).
+const BIZ = {3:["●●●","mért","Mérőműszer mutatja ezt az értéket."],
+             2:["●●○","mérésből számolt","Több mérésből számoljuk; a számítás módja a Részletek oldalon."],
+             1:["●○○","műholdas becslés","Műholdas becslés: a nagyságrend megbízható, a pontos érték kevésbé."]};
 const kartya = o => `<a class="kartya" href="${o.link}">
-  <div class="u">${o.cim}</div>
+  <div class="u">${o.cim}${o.biz ? `<span class="biztos" title="${BIZ[o.biz][2]}">${BIZ[o.biz][0]} ${BIZ[o.biz][1]}</span>` : ""}</div>
   <div class="nagy">${o.nagy}</div>
   ${o.hol ? `<div class="hol">${o.hol}</div>` : ""}
   ${o.irany ? `<div class="irany ${o.iranyOsztaly||""}">${o.irany}</div>` : ""}
@@ -292,7 +300,7 @@ const bp = mercek.find(m => m.nev === "Budapest") || mercek.find(m => m.folyo ==
 if(bp){
   const v = bp.valtozas_24h_cm;
   const ir = v==null ? "" : Math.abs(v) < 2 ? "Egy nap alatt alig változott." : `Egy nap alatt ${num(Math.abs(v))} cm-t ${v>0?"emelkedett":"apadt"}.`;
-  K.push({cim:"Folyó", link:"/folyok",
+  K.push({cim:"Folyó", link:"/folyok", biz:3,
     nagy:`${num(bp.utolso_cm)}<small>cm</small>`, hol:`${esc(bp.folyo)}, ${esc(bp.nev)} · a helyi mérce nullpontjához képest`,
     irany:ir, iranyOsztaly:"",
     szoveg: rekord.length
@@ -310,7 +318,7 @@ if(TV && TV.atlag_mm!=null){
     else if(d < 0){ ir = `Egy hét alatt kb. ${num(-d)} literrel csökkent a hiány.`; io = "fel"; }
     else { ir = `Egy hét alatt kb. ${num(d)} literrel nőtt a hiány.`; io = "le"; }
   }
-  K.push({cim:"Talaj", link:"/talaj",
+  K.push({cim:"Talaj", link:"/talaj", biz:2,
     nagy:`${dec(TV.atlag_mm,1)}<small>liter/m²</small>`, hol:"ennyi víz hiányzik a felső 80 cm-ből",
     irany:ir, iranyOsztaly:io,
     szoveg:"Ennyi beszivárgó eső kell, hogy a növények gyökérzónája megteljen. Az aszálynak itt van jelentősége, nem a folyók vízállásában.",
@@ -318,7 +326,7 @@ if(TV && TV.atlag_mm!=null){
 }
 const TW = D.talajviz;
 if(TW && TW.sullyedes_cm!=null){
-  K.push({cim:"Talajvíz", link:"/talaj",
+  K.push({cim:"Talajvíz", link:"/talaj", biz:2,
     nagy:`−${dec(TW.sullyedes_cm/100,2)}<small>m</small>`, hol:`ennyivel mélyebben van, mint ${TW.evek} éve`,
     irany:`${num(TW.kut_db)} kút közül ${num(TW.melyult)} helyen lejjebb van.`, iranyOsztaly:"le",
     szoveg:"A talajvíz évtizedek alatt pótlódik. Amit itt elveszítünk, azt egy csapadékos év nem hozza vissza.",
@@ -333,7 +341,7 @@ if(KS && Array.isArray(KS.sorozat) && KS.sorozat.length){
   const E21 = D.egyenleg && D.egyenleg.provenance === "muholdas" ? D.egyenleg.kumulalt_km3 : null;
   if(EA){
     const bal = EA.valtozas_km3/BALATON;
-    K.push({cim:"Az ország vízkészlete", link:"/keszlet",
+    K.push({cim:"Az ország vízkészlete", link:"/keszlet", biz:1,
       nagy:`≈ ${num(Math.abs(bal))}<small>Balaton</small>`,
       hol: `ennyivel ${bal<0?"kevesebb":"több"} víz van az országban, mint egy éve`,
       irany: E21!=null ? `2021 óta összesen kb. ${num(Math.abs(E21)/BALATON)} Balatonnyival ${E21<0?"kevesebb":"több"}.` : "",
