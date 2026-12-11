@@ -112,5 +112,12 @@ if [ -f tesztlap.js ]; then
   fi
 fi
 
+# A zárt vízszámla (vizszamla.nosync) fájljai ide nem kerülhetnek ki (2026-12-11): a _publish mappa nem ürül
+# futások között, és 2026-12-05-ről négy vizszamla* fájl maradt benne; egy kézi publikálás nyilvánossá tette volna.
+if ls _publish/vizszamla* >/dev/null 2>&1; then
+  echo "!! A _publish mappában vízszámla-fájl van (zárt anyag) — a publikálás megállítva:"; ls _publish/vizszamla*
+  exit 1
+fi
+
 wrangler_futtat pages deploy _publish \
     --project-name "${BASIN_PAGES_PROJECT:-basin}" --commit-dirty=true ${BASIN_AG:+--branch "$BASIN_AG"}
