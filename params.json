@@ -5018,7 +5018,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-12T21:04:24Z",
+    "keszult": "2026-12-12T21:34:27Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8495,7 +8495,7 @@
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
   },
   "hodtavak": {
-    "futas_utc": "2026-12-11T21:04:32+00:00",
+    "futas_utc": "2026-12-12T21:34:36+00:00",
     "forras": "https://forest.equora.institute/adat/hodtavak.json",
     "modszer": "https://forest.equora.institute/modszer/#hodtavak",
     "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
@@ -8629,41 +8629,41 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-12T18:04:34+00:00",
-    "adat_ido": "2026-12-12 15",
+    "futas_utc": "2026-12-12T21:34:29+00:00",
+    "adat_ido": "2026-12-12 19",
     "allomas": 135,
     "fagyott_10cm": 0,
-    "fagyott_10cm_24h": 1,
+    "fagyott_10cm_24h": 0,
     "arany_10cm": 0.0,
     "legmelyebb": null,
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-12 13",
+        "ido": "2026-12-12 19",
         "t10": 0.1,
         "t20": 0.5,
-        "fagy_cm": null,
-        "min10_24h": 0.0
-      },
-      {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-12 13",
-        "t10": 0.1,
-        "t20": 0.7,
         "fagy_cm": null,
         "min10_24h": 0.1
       },
       {
         "nev": "Nyíregyháza",
-        "ido": "2026-12-12 13",
+        "ido": "2026-12-12 19",
         "t10": 0.2,
         "t20": 1.0,
         "fagy_cm": null,
         "min10_24h": 0.2
       },
       {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-12 19",
+        "t10": 0.2,
+        "t20": 0.7,
+        "fagy_cm": null,
+        "min10_24h": 0.1
+      },
+      {
         "nev": "Cigánd",
-        "ido": "2026-12-12 09",
+        "ido": "2026-12-12 19",
         "t10": 0.2,
         "t20": 1.4,
         "fagy_cm": null,
@@ -8671,23 +8671,23 @@
       },
       {
         "nev": "Tiszaeszlár",
-        "ido": "2026-12-12 13",
+        "ido": "2026-12-12 19",
         "t10": 0.3,
         "t20": 0.7,
         "fagy_cm": null,
-        "min10_24h": 0.2
+        "min10_24h": 0.3
       },
       {
         "nev": "Sárospatak",
-        "ido": "2026-12-12 13",
-        "t10": 0.3,
+        "ido": "2026-12-12 19",
+        "t10": 0.4,
         "t20": 1.9,
         "fagy_cm": null,
         "min10_24h": 0.1
       },
       {
         "nev": "Nyírmártonfalva",
-        "ido": "2026-12-12 13",
+        "ido": "2026-12-12 19",
         "t10": 0.5,
         "t20": 1.1,
         "fagy_cm": null,
@@ -8695,7 +8695,7 @@
       },
       {
         "nev": "Létavértes",
-        "ido": "2026-12-12 13",
+        "ido": "2026-12-12 19",
         "t10": 0.5,
         "t20": 1.3,
         "fagy_cm": null,
@@ -8709,8 +8709,8 @@
         "arany_median": null
       },
       "fagymentes": {
-        "esemeny": 667,
-        "arany_median": 0.767
+        "esemeny": 673,
+        "arany_median": 0.768
       },
       "szabaly": {
         "rogzites": "2026-12-05",
