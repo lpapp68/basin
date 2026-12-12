@@ -3574,7 +3574,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-12T06:36:09+00:00",
+    "lekerve": "2026-12-12T07:06:30+00:00",
     "datum": "2026-12-11",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3762,8 +3762,8 @@
     "sullyedes_cm": 139.0,
     "evek": 10,
     "datum": "2026-12-12",
-    "kut_db": 609,
-    "melyult": 575,
+    "kut_db": 607,
+    "melyult": 573,
     "emelkedett": 22,
     "also_kvartilis": 82.0,
     "felso_kvartilis": 208.0,
@@ -4086,7 +4086,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 609 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 607 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -4108,10 +4108,14 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": null,
-    "hiba": "A(z) Ždaňa - Hornád állomás nincs a táblában — megszűnt vagy átnevezték.",
-    "provenance": "hianyzik",
-    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
+    "ertek": 5.88,
+    "vizallas_cm": 63.0,
+    "vizho_c": 2.7,
+    "provenance": "helyszini",
+    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
+    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
+    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
+    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -5026,7 +5030,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-12T06:36:14Z",
+    "keszult": "2026-12-12T07:06:36Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5034,8 +5038,8 @@
     "hibak": []
   },
   "beszivargas": {
-    "futas_utc": "2026-12-12T01:06:32+00:00",
-    "adat_eddig": "2026-12-12 01",
+    "futas_utc": "2026-12-12T07:06:37+00:00",
+    "adat_eddig": "2026-12-12 07",
     "ablak": [
       "2026-12-02",
       "2026-12-12"
@@ -8232,14 +8236,14 @@
     "orszagos": {
       "allomas_db": 133,
       "P_atlag": 15.6,
-      "dS_atlag": 3.8,
+      "dS_atlag": 3.7,
       "arany_median": 0.107,
-      "zaro_db": 28,
-      "tobblet_db": 16,
+      "zaro_db": 29,
+      "tobblet_db": 15,
       "hiany_db": 89,
       "legmelyebb_eloszlas": {
-        "45": 10,
-        "60": 19,
+        "45": 9,
+        "60": 20,
         "75": 67,
         "30": 6,
         "None": 29,
@@ -8248,45 +8252,45 @@
       }
     },
     "orszagos_lista": [
-      "Osli|2026-12-08 15|12.4|26.1|2.105|tobblet|75|0|147.8|205.3",
       "Szentistván|2026-11-25 23|14.7|30.9|2.102|tobblet|45|0|672.4|180.6",
-      "Püski|2026-12-08 14|13.4|26.9|2.007|tobblet|45|0|196.2|153.8",
-      "Várbalog|2026-12-08 13|19.1|36.8|1.927|tobblet|30|0|151.6|163.9",
+      "Püski|2026-12-08 14|13.4|26.9|2.007|tobblet|60|0|196.2|153.8",
+      "Osli|2026-12-08 15|12.4|23.8|1.919|tobblet|75|0|147.8|205.3",
+      "Várbalog|2026-12-08 13|19.1|35.2|1.843|tobblet|30|0|151.6|163.9",
       "Katymár|2026-11-26 04|15.9|27.6|1.736|tobblet|75|0|459.6|565.4",
       "Visznek|2026-11-26 08|13.7|19.1|1.394|tobblet|60|0|580.1|210.7",
       "Kétsoprony|2026-11-26 10|17.5|23.9|1.366|tobblet|75|0|707.9|407.6",
-      "Zsadány|2026-12-09 20|12.1|16.3|1.347|tobblet|75|0|790|361",
-      "Békés|2026-12-09 20|16.7|22.3|1.335|tobblet|75|0|749.9|388.5",
-      "Tata|2026-12-08 15|10.4|12.7|1.221|tobblet|30|0|330.5|215.8",
-      "Zsebeháza|2026-12-08 19|11.3|13.8|1.221|tobblet|30|0|164.6|236",
+      "Tata|2026-12-08 15|10.4|13.2|1.269|tobblet|30|0|330.5|215.8",
+      "Békés|2026-12-09 20|16.7|20.8|1.246|tobblet|75|0|749.9|388.5",
       "Kiskunfélegyháza|2026-11-19 16|42.9|49.5|1.154|tobblet|60|1|559.5|411.4",
       "Tótkomlós|2026-12-09 20|15|17.3|1.153|tobblet|75|0|682.8|477.5",
-      "Battonya|2026-12-09 20|15.9|18.2|1.145|tobblet|60|0|725.1|499.3",
+      "Zsadány|2026-12-09 20|12.1|13.9|1.149|tobblet|75|0|790|361",
       "Csókakő|2026-11-26 04|11.3|12.7|1.124|tobblet|60|0|320.1|274.9",
       "Cigánd|2026-11-26 14|13.3|14.9|1.12|tobblet|75|0|841.3|71.6",
-      "Szolnok|2026-12-09 18|10.2|10.8|1.059|zaro|45|0|595.8|305.2",
+      "Battonya|2026-12-09 20|15.9|17.6|1.107|tobblet|60|0|725.1|499.3",
+      "Zsebeháza|2026-12-08 19|11.3|12.2|1.08|zaro|30|0|164.6|236",
       "Jászladány|2026-11-25 14|27.9|29.5|1.057|zaro|75|0|603|269.6",
       "Sarkad|2026-12-09 20|17.3|18.2|1.052|zaro|75|0|781.7|398.7",
       "Királyhegyes|2026-11-26 09|17.2|18|1.047|zaro|60|0|669.8|506.2",
       "Ádánd|2026-11-26 03|19.9|20.4|1.025|zaro|75|0|309.1|376.8",
+      "Szolnok|2026-12-09 18|10.2|10.3|1.01|zaro|45|0|595.8|305.2",
       "Gádoros|2026-11-26 07|18.5|18.1|0.978|zaro|75|0|668.7|418.7",
       "Nagybánhegyes|2026-11-26 11|13.6|13.2|0.971|zaro|60|0|714.2|456.9",
       "Kartal|2026-11-25 16|17.3|16.6|0.96|zaro|60|0|509.1|200.2",
       "Borota|2026-11-26 06|16.1|15.4|0.957|zaro|75|0|462.9|511.9",
-      "Kunmadaras|2026-12-09 19|11|10.3|0.936|zaro|75|0|686.6|263.5",
       "Előszállás|2026-11-26 04|14.2|13.2|0.93|zaro|75|0|401.2|383.8",
       "Kunszentmiklós|2026-11-26 00|18.1|16.7|0.923|zaro|75|0|449.4|337.9",
+      "Kunmadaras|2026-12-09 19|11|9.6|0.873|zaro|75|0|686.6|263.5",
       "Enying|2026-11-26 03|19.1|15.5|0.812|zaro|60|0|317.8|368.4",
       "Lickóvadamos|2026-11-11 10|36.4|29.4|0.808|zaro|60|0|98.2|397.9",
-      "Szeghalom|2026-12-09 20|10.8|8.7|0.806|zaro|60|0|737.5|326.3",
       "Egyek|2026-11-25 23|14.9|11.8|0.792|zaro|45|0|698.5|209.5",
       "Csolnok|2026-11-25 19|11.3|8.5|0.752|zaro|60|0|388.5|203.4",
       "Szakcs|2026-11-26 07|17.1|12.6|0.737|zaro|60|0|301.6|449",
+      "Szeghalom|2026-12-09 20|10.8|7.8|0.722|zaro|60|0|737.5|326.3",
       "Bodony|2026-11-25 20|23.3|16.6|0.712|zaro|45|0|577|143.5",
       "Röszke|2026-11-26 08|17.8|12.4|0.697|zaro|75|0|589|524.1",
-      "Mindszent|2026-12-08 16|10.2|6.9|0.676|zaro|60|0|608.1|458.6",
+      "Mindszent|2026-12-08 16|10.2|6.7|0.657|zaro|60|0|608.1|458.6",
       "Jászberény|2026-11-25 14|19.7|12.5|0.635|zaro|60|0|567.2|240.1",
-      "Bakonypéterd|2026-12-08 15|10.9|6.8|0.624|zaro|45|0|250.9|243.5",
+      "Bakonypéterd|2026-12-08 15|10.9|6.6|0.606|zaro|45|0|250.9|243.5",
       "Sopronkövesd|2026-11-26 02|19|10.5|0.553|zaro|30|0|95.4|225",
       "Bőny|2026-11-26 04|13|7.1|0.546|zaro|60|0|266.9|201.6",
       "Szentmártonkáta|2026-11-25 15|18.2|9.5|0.522|zaro|75|0|528.2|249.4",
