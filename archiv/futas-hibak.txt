@@ -1,3 +1,3 @@
 talaj vízhiány:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ TimeoutError: The read operation timed out 
 talajvíz, tízéves összevetés:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ TimeoutError: The read operation timed out 
-Duna-idősor (öntözővíz):     raise RuntimeError(f"OVF API, adatfajta {kod}: {e}") RuntimeError: OVF API, adatfajta 87: The read operation timed out 
+teljes medence falai:     raise URLError(err) urllib.error.URLError: <urlopen error [Errno 101] Network is unreachable> 
