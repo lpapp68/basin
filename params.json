@@ -3572,7 +3572,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-14T07:36:33+00:00",
+    "lekerve": "2026-12-14T08:05:55+00:00",
     "datum": "2026-12-13",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3757,18 +3757,18 @@
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 138.0,
+    "sullyedes_cm": 137.5,
     "evek": 10,
     "datum": "2026-12-14",
-    "kut_db": 618,
-    "melyult": 585,
+    "kut_db": 632,
+    "melyult": 598,
     "emelkedett": 24,
     "also_kvartilis": 81.0,
-    "felso_kvartilis": 205.0,
+    "felso_kvartilis": 203.0,
     "leginkabb": [
       {
         "nev": "Tiszadorogma",
-        "cm": 671.5
+        "cm": 671.0
       },
       {
         "nev": "Tiszajenő Cs 56/2",
@@ -3780,7 +3780,7 @@
       },
       {
         "nev": "Hajdúbagos",
-        "cm": 459.5
+        "cm": 459.0
       },
       {
         "nev": "Bugac",
@@ -3788,7 +3788,7 @@
       },
       {
         "nev": "Tázlár",
-        "cm": 447.0
+        "cm": 446.0
       },
       {
         "nev": "Bugac",
@@ -3802,7 +3802,7 @@
     "terkep": [
       {
         "nev": "Tiszadorogma",
-        "cm": 671.5,
+        "cm": 671.0,
         "lat": 47.7018744217886,
         "lon": 20.9011199737025,
         "terkep_xy": [
@@ -3822,7 +3822,7 @@
       },
       {
         "nev": "Hajdúbagos",
-        "cm": 459.5,
+        "cm": 459.0,
         "lat": 47.3985527789362,
         "lon": 21.6637463006382,
         "terkep_xy": [
@@ -3842,7 +3842,7 @@
       },
       {
         "nev": "Tázlár",
-        "cm": 447.0,
+        "cm": 446.0,
         "lat": 46.5606028482933,
         "lon": 19.517643147905,
         "terkep_xy": [
@@ -3852,7 +3852,7 @@
       },
       {
         "nev": "Biharnagybajom",
-        "cm": 398.0,
+        "cm": 398.5,
         "lat": 47.2094952204129,
         "lon": 21.2346374356346,
         "terkep_xy": [
@@ -3952,7 +3952,7 @@
       },
       {
         "nev": "Alsóújlak",
-        "cm": 242.0,
+        "cm": 240.0,
         "lat": 47.0558566629553,
         "lon": 16.8547349054333,
         "terkep_xy": [
@@ -3962,7 +3962,7 @@
       },
       {
         "nev": "Magyarmecske",
-        "cm": 224.0,
+        "cm": 224.5,
         "lat": 45.9492298418416,
         "lon": 17.9643214901695,
         "terkep_xy": [
@@ -4032,7 +4032,7 @@
       },
       {
         "nev": "Nógrádszakál",
-        "cm": 83.0,
+        "cm": 82.5,
         "lat": 48.1780365359433,
         "lon": 19.5146681121403,
         "terkep_xy": [
@@ -4063,7 +4063,7 @@
       },
       {
         "nev": "Soroksár",
-        "cm": 16.5,
+        "cm": 16.0,
         "lat": 47.3950562146411,
         "lon": 19.1115752826102,
         "referencia": "Budapest",
@@ -4074,7 +4074,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 618 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 632 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -5018,7 +5018,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-14T07:36:38Z",
+    "keszult": "2026-12-14T08:05:59Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
