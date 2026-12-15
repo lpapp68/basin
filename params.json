@@ -3571,7 +3571,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-15T06:36:03+00:00",
+    "lekerve": "2026-12-15T07:05:53+00:00",
     "datum": "2026-12-14",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3611,6 +3611,14 @@
         "vizallas_cm": 119.0,
         "hozam_m3s": 1626.0,
         "vizho_c": 3.0
+      },
+      {
+        "nev": "Ipoly, Ipolyszalka",
+        "szerep": "profil",
+        "forras_nev": "Salka - Ipeľ",
+        "vizallas_cm": 68.0,
+        "hozam_m3s": 3.02,
+        "vizho_c": 6.2
       }
     ],
     "provenance": "mert",
@@ -3748,26 +3756,18 @@
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 137.0,
+    "sullyedes_cm": 138.8,
     "evek": 10,
     "datum": "2026-12-15",
-    "kut_db": 641,
-    "melyult": 607,
-    "emelkedett": 24,
-    "also_kvartilis": 81.0,
-    "felso_kvartilis": 201.0,
+    "kut_db": 532,
+    "melyult": 509,
+    "emelkedett": 17,
+    "also_kvartilis": 83.0,
+    "felso_kvartilis": 207.0,
     "leginkabb": [
       {
         "nev": "Tiszadorogma",
         "cm": 671.0
-      },
-      {
-        "nev": "Tiszajenő Cs 56/2",
-        "cm": 550.5
-      },
-      {
-        "nev": "Tiszajenő Cs 56/3",
-        "cm": 493.0
       },
       {
         "nev": "Hajdúbagos",
@@ -3788,6 +3788,14 @@
       {
         "nev": "Lajosmizse",
         "cm": 407.0
+      },
+      {
+        "nev": "Kiskunhalas",
+        "cm": 399.0
+      },
+      {
+        "nev": "Biharnagybajom",
+        "cm": 398.0
       }
     ],
     "terkep": [
@@ -3799,16 +3807,6 @@
         "terkep_xy": [
           708.6,
           188.0
-        ]
-      },
-      {
-        "nev": "Tiszajenő Cs 56/2",
-        "cm": 550.5,
-        "lat": 47.0065736259553,
-        "lon": 20.1617199709414,
-        "terkep_xy": [
-          599.6,
-          338.8
         ]
       },
       {
@@ -3839,6 +3837,16 @@
         "terkep_xy": [
           504.7,
           435.4
+        ]
+      },
+      {
+        "nev": "Lajosmizse",
+        "cm": 407.0,
+        "lat": 47.0000030067525,
+        "lon": 19.6444978743117,
+        "terkep_xy": [
+          523.4,
+          340.2
         ]
       },
       {
@@ -3922,16 +3930,6 @@
         ]
       },
       {
-        "nev": "Fertőrákos",
-        "cm": 255.0,
-        "lat": 47.7100936633579,
-        "lon": 16.6608281220053,
-        "terkep_xy": [
-          83.6,
-          186.2
-        ]
-      },
-      {
         "nev": "Medgyesbodzás",
         "cm": 253.0,
         "lat": 46.5168292837038,
@@ -4012,6 +4010,16 @@
         ]
       },
       {
+        "nev": "Fertőd",
+        "cm": 138.0,
+        "lat": 47.6127903966546,
+        "lon": 16.8631295080806,
+        "terkep_xy": [
+          113.4,
+          207.3
+        ]
+      },
+      {
         "nev": "Nagybajom",
         "cm": 97.0,
         "lat": 46.3929606680216,
@@ -4065,7 +4073,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 641 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 532 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -5009,7 +5017,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-15T06:36:08Z",
+    "keszult": "2026-12-15T07:05:58Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
