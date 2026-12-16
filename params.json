@@ -5020,7 +5020,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-16T12:34:37Z",
+    "keszult": "2026-12-16T13:04:37Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8726,111 +8726,111 @@
     "forras": "OVF aszálymonitoring (aszalymonitoring.vizugy.hu), talajhőmérséklet 10–45 cm, órás"
   },
   "hokeszlet": {
-    "futas_utc": "2026-12-15T16:37:34+00:00",
-    "eszleles": "2026-12-15",
-    "elozo_eszleles": "2026-12-14",
+    "futas_utc": "2026-12-16T13:04:39+00:00",
+    "eszleles": "2026-12-16",
+    "elozo_eszleles": "2026-12-15",
     "forras": "https://www.hydroinfo.hu/tables/hvktab.html",
     "forras_nev": "OVF Országos Vízjelző Szolgálat",
     "vizgyujtok": {
       "Duna-Nagymaros": {
         "terulet_km2": 183250,
-        "km3": 2.65,
-        "also_1000_km3": 0.614,
-        "felso_2000_km3": 0.703,
+        "km3": 2.57,
+        "also_1000_km3": 0.563,
+        "felso_2000_km3": 0.686,
         "savok": [
           {
             "sav": "0–500",
             "terulet_km2": 97323,
             "hovastagsag_cm": 0.3,
-            "mm": 0.6,
-            "km3": 0.061
+            "mm": 0.5,
+            "km3": 0.052
           },
           {
             "sav": "500–1000",
             "terulet_km2": 60312,
-            "hovastagsag_cm": 4.2,
-            "mm": 9.2,
-            "km3": 0.553
+            "hovastagsag_cm": 4.0,
+            "mm": 8.5,
+            "km3": 0.511
           },
           {
             "sav": "1000–1500",
             "terulet_km2": 11849,
-            "hovastagsag_cm": 28.6,
-            "mm": 54.7,
-            "km3": 0.648
+            "hovastagsag_cm": 27.6,
+            "mm": 53.8,
+            "km3": 0.638
           },
           {
             "sav": "1500–2000",
             "terulet_km2": 7468,
-            "hovastagsag_cm": 56.3,
-            "mm": 91.8,
-            "km3": 0.685
+            "hovastagsag_cm": 54.5,
+            "mm": 91.4,
+            "km3": 0.683
           },
           {
             "sav": "2000–4000",
             "terulet_km2": 6708,
-            "hovastagsag_cm": 64.4,
-            "mm": 104.8,
-            "km3": 0.703
+            "hovastagsag_cm": 61.5,
+            "mm": 102.3,
+            "km3": 0.686
           }
         ],
-        "atlag_mm": 14.5
+        "atlag_mm": 14.0
       },
       "Tisza-Szeged": {
         "terulet_km2": 138420,
-        "km3": 0.903,
-        "also_1000_km3": 0.698,
+        "km3": 0.91,
+        "also_1000_km3": 0.708,
         "felso_2000_km3": 0.005,
         "savok": [
           {
             "sav": "0–200",
             "terulet_km2": 58422,
-            "hovastagsag_cm": 0.9,
-            "mm": 1.8,
-            "km3": 0.104
+            "hovastagsag_cm": 1.2,
+            "mm": 1.9,
+            "km3": 0.109
           },
           {
             "sav": "200–500",
             "terulet_km2": 43041,
             "hovastagsag_cm": 3.3,
-            "mm": 5.3,
-            "km3": 0.23
+            "mm": 5.4,
+            "km3": 0.234
           },
           {
             "sav": "500–1000",
             "terulet_km2": 27429,
-            "hovastagsag_cm": 8.6,
+            "hovastagsag_cm": 8.5,
             "mm": 13.3,
-            "km3": 0.364
+            "km3": 0.365
           },
           {
             "sav": "1000–1500",
             "terulet_km2": 8228,
-            "hovastagsag_cm": 12.7,
-            "mm": 19.3,
-            "km3": 0.159
+            "hovastagsag_cm": 12.3,
+            "mm": 19.1,
+            "km3": 0.157
           },
           {
             "sav": "1500–2000",
             "terulet_km2": 1181,
-            "hovastagsag_cm": 22.3,
+            "hovastagsag_cm": 21.7,
             "mm": 35.2,
             "km3": 0.042
           },
           {
             "sav": "2000–3000",
             "terulet_km2": 79,
-            "hovastagsag_cm": 28.5,
-            "mm": 60.3,
+            "hovastagsag_cm": 27.8,
+            "mm": 60.1,
             "km3": 0.005
           }
         ],
-        "atlag_mm": 6.5
+        "atlag_mm": 6.6
       }
     },
     "valtozas_km3": {
-      "Duna-Nagymaros": 0.205,
-      "Tisza-Szeged": 0.018
+      "Duna-Nagymaros": -0.08,
+      "Tisza-Szeged": 0.006
     },
     "idosor": {
       "Duna-Nagymaros": [
@@ -8877,6 +8877,10 @@
         [
           "2026-12-15",
           2.65
+        ],
+        [
+          "2026-12-16",
+          2.57
         ]
       ],
       "Tisza-Szeged": [
@@ -8923,14 +8927,18 @@
         [
           "2026-12-15",
           0.904
+        ],
+        [
+          "2026-12-16",
+          0.912
         ]
       ]
     },
     "ablak": {
-      "allapot": "keszenlet",
+      "allapot": "nyitva",
       "fagy_arany_10cm": 0.0,
-      "duna_valtozas_km3": 0.205,
-      "duna_also_1000_km3": 0.614,
+      "duna_valtozas_km3": -0.08,
+      "duna_also_1000_km3": 0.563,
       "kuszobok": {
         "fagy_zar": 0.5,
         "olvad_km3": 0.05,
