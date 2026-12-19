@@ -5016,7 +5016,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-19T20:34:42Z",
+    "keszult": "2026-12-19T21:04:43Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8627,8 +8627,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-19T17:34:45+00:00",
-    "adat_ido": "2026-12-19 17",
+    "futas_utc": "2026-12-19T21:04:44+00:00",
+    "adat_ido": "2026-12-19 19",
     "allomas": 133,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8637,70 +8637,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-19 13",
-        "t10": 0.3,
+        "ido": "2026-12-19 19",
+        "t10": 0.4,
         "t20": 0.8,
         "fagy_cm": null,
         "min10_24h": 0.3
       },
       {
         "nev": "Cigánd",
-        "ido": "2026-12-19 13",
+        "ido": "2026-12-19 19",
         "t10": 0.6,
         "t20": 1.6,
         "fagy_cm": null,
         "min10_24h": 0.5
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-19 13",
-        "t10": 0.8,
-        "t20": 1.3,
-        "fagy_cm": null,
-        "min10_24h": 0.5
-      },
-      {
         "nev": "Nyírvasvári",
-        "ido": "2026-12-19 13",
-        "t10": 0.9,
-        "t20": 1.6,
+        "ido": "2026-12-19 19",
+        "t10": 1.0,
+        "t20": 1.7,
         "fagy_cm": null,
         "min10_24h": 0.8
       },
       {
         "nev": "Fényeslitke",
-        "ido": "2026-12-19 13",
-        "t10": 0.9,
+        "ido": "2026-12-19 19",
+        "t10": 1.0,
         "t20": 1.2,
         "fagy_cm": null,
         "min10_24h": 0.9
       },
       {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-19 19",
+        "t10": 1.8,
+        "t20": 1.7,
+        "fagy_cm": null,
+        "min10_24h": 0.5
+      },
+      {
+        "nev": "Csaroda",
+        "ido": "2026-12-19 19",
+        "t10": 2.0,
+        "t20": 2.1,
+        "fagy_cm": null,
+        "min10_24h": 1.6
+      },
+      {
         "nev": "Nyíregyháza",
-        "ido": "2026-12-19 13",
-        "t10": 1.1,
-        "t20": 1.4,
+        "ido": "2026-12-19 19",
+        "t10": 2.2,
+        "t20": 2.0,
         "fagy_cm": null,
-        "min10_24h": 0.6
+        "min10_24h": 0.7
       },
       {
-        "nev": "Demecser",
-        "ido": "2026-12-19 13",
-        "t10": 1.5,
-        "t20": 1.8,
+        "nev": "Alsóvadász",
+        "ido": "2026-12-19 19",
+        "t10": 2.3,
+        "t20": 2.2,
         "fagy_cm": null,
-        "min10_24h": 1.0
-      },
-      {
-        "nev": "Hajdúböszörmény",
-        "ido": "2026-12-19 13",
-        "t10": 1.6,
-        "t20": 1.9,
-        "fagy_cm": null,
-        "min10_24h": 1.2
+        "min10_24h": 0.9
       }
     ],
-    "median_t10": 5.0,
+    "median_t10": 5.6,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
