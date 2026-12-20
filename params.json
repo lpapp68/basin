@@ -3572,7 +3572,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-20T06:36:27+00:00",
+    "lekerve": "2026-12-20T07:06:19+00:00",
     "datum": "2026-12-19",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3612,6 +3612,14 @@
         "vizallas_cm": 125.0,
         "hozam_m3s": 1671.0,
         "vizho_c": 4.5
+      },
+      {
+        "nev": "Ipoly, Ipolyszalka",
+        "szerep": "profil",
+        "forras_nev": "Salka - Ipeľ",
+        "vizallas_cm": 68.0,
+        "hozam_m3s": 3.02,
+        "vizho_c": 7.8
       }
     ],
     "provenance": "mert",
@@ -3864,7 +3872,7 @@
       },
       {
         "nev": "Tápé",
-        "cm": 350.0,
+        "cm": 350.5,
         "lat": 46.2662950268528,
         "lon": 20.2269137969653,
         "terkep_xy": [
@@ -5000,7 +5008,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-20T06:36:31Z",
+    "keszult": "2026-12-20T07:06:24Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8611,8 +8619,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-20T03:36:41+00:00",
-    "adat_ido": "2026-12-20 01",
+    "futas_utc": "2026-12-20T07:06:25+00:00",
+    "adat_ido": "2026-12-20 07",
     "allomas": 133,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8684,7 +8692,7 @@
         "min10_24h": 0.5
       }
     ],
-    "median_t10": 5.5,
+    "median_t10": 5.3,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
