@@ -3572,7 +3572,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-20T03:06:25+00:00",
+    "lekerve": "2026-12-20T03:36:35+00:00",
     "datum": "2026-12-19",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -5008,7 +5008,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-20T03:06:30Z",
+    "keszult": "2026-12-20T03:36:40Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8619,8 +8619,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-20T00:07:17+00:00",
-    "adat_ido": "2026-12-19 19",
+    "futas_utc": "2026-12-20T03:36:41+00:00",
+    "adat_ido": "2026-12-20 01",
     "allomas": 133,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8629,70 +8629,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-19 19",
-        "t10": 0.4,
-        "t20": 0.8,
+        "ido": "2026-12-20 01",
+        "t10": 0.7,
+        "t20": 1.0,
         "fagy_cm": null,
         "min10_24h": 0.3
       },
       {
         "nev": "Cigánd",
-        "ido": "2026-12-19 19",
-        "t10": 0.6,
+        "ido": "2026-12-20 01",
+        "t10": 0.7,
         "t20": 1.6,
         "fagy_cm": null,
         "min10_24h": 0.5
       },
       {
         "nev": "Nyírvasvári",
-        "ido": "2026-12-19 19",
-        "t10": 1.0,
-        "t20": 1.7,
+        "ido": "2026-12-20 01",
+        "t10": 1.2,
+        "t20": 1.9,
         "fagy_cm": null,
         "min10_24h": 0.8
       },
       {
         "nev": "Fényeslitke",
-        "ido": "2026-12-19 19",
-        "t10": 1.0,
-        "t20": 1.2,
+        "ido": "2026-12-20 01",
+        "t10": 1.2,
+        "t20": 1.4,
         "fagy_cm": null,
         "min10_24h": 0.9
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-19 19",
-        "t10": 1.8,
-        "t20": 1.7,
-        "fagy_cm": null,
-        "min10_24h": 0.5
-      },
-      {
         "nev": "Csaroda",
-        "ido": "2026-12-19 19",
-        "t10": 2.0,
-        "t20": 2.1,
+        "ido": "2026-12-20 01",
+        "t10": 2.1,
+        "t20": 2.3,
         "fagy_cm": null,
         "min10_24h": 1.6
       },
       {
-        "nev": "Nyíregyháza",
-        "ido": "2026-12-19 19",
-        "t10": 2.2,
-        "t20": 2.0,
+        "nev": "Tiszaeszlár",
+        "ido": "2026-12-20 01",
+        "t10": 2.3,
+        "t20": 2.5,
         "fagy_cm": null,
         "min10_24h": 0.7
       },
       {
         "nev": "Alsóvadász",
-        "ido": "2026-12-19 19",
-        "t10": 2.3,
+        "ido": "2026-12-20 01",
+        "t10": 2.4,
+        "t20": 2.4,
+        "fagy_cm": null,
+        "min10_24h": 1.0
+      },
+      {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-20 01",
+        "t10": 2.5,
         "t20": 2.2,
         "fagy_cm": null,
-        "min10_24h": 0.9
+        "min10_24h": 0.5
       }
     ],
-    "median_t10": 5.6,
+    "median_t10": 5.5,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
