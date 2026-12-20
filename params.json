@@ -8,20 +8,20 @@
     "havi": "NASA/JPL GRACE es GRACE-FO mascon"
   },
   "csapadek_mm_nap": {
-    "ertek": 0.15,
+    "ertek": 1.01,
     "provenance": "muholdas",
-    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-12-18, területsúlyozott átlag országhatár-maszkkal",
-    "kor_ora": 48,
-    "datum": "2026-12-18",
+    "forras": "GPM IMERG Early napi (GPM_3IMERGDE V07), 2026-12-19, területsúlyozott átlag országhatár-maszkkal",
+    "kor_ora": 24,
+    "datum": "2026-12-19",
     "figyelmeztetes": "Műholdas becslés, nem reanalízis. Az Early futás gyors, de kevésbé pontos, mint az ERA5-Land vagy az IMERG Final. Országhatár-maszkkal súlyozva.",
     "hivatkozas": "GPM IMERG, NASA GES DISC"
   },
   "parolgas_mm_nap": {
-    "ertek": 0.29,
+    "ertek": 0.28,
     "provenance": "muholdas",
-    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-12-18, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
-    "kor_ora": 48,
-    "datum": "2026-12-18",
+    "forras": "EUMETSAT LSA SAF DMETv3 (MSG), 2026-12-19, területsúlyozott átlag országhatár-maszkkal, minőségszűrve (missing_values_percent ≤ 20%)",
+    "kor_ora": 24,
+    "datum": "2026-12-19",
     "lefedettseg": 1.0,
     "figyelmeztetes": "Országhatár-maszkkal súlyozva. A minőségszűrés miatt a felhős cellák kimaradnak — erősen felhős napon a maradék minta torzíthat.",
     "hivatkozas": "Data provided by the EUMETSAT Satellite Application Facility on Land Surface Analysis (LSA SAF; Trigo et al., 2011), CC BY 4.0"
@@ -113,30 +113,30 @@
     "megjegyzes": "A kivétel a hőteljesítménnyel skálázódik. A hatvanszoros különbség a két üzemállapot között a lényeg."
   },
   "ontozesigeny": {
-    "datum": "2026-12-18",
-    "et_ref_mm": 0.48,
-    "et_act_mm": 0.29,
-    "vizstressz": 0.603,
+    "datum": "2026-12-19",
+    "et_ref_mm": 0.56,
+    "et_act_mm": 0.28,
+    "vizstressz": 0.5,
     "szanto_ha": 4300000,
     "tartomany": {
       "also": {
         "kc": 0.8,
-        "hiany_mm_nap": 0.1,
-        "m3s": 47
+        "hiany_mm_nap": 0.17,
+        "m3s": 83
       },
       "kozep": {
         "kc": 1.0,
-        "hiany_mm_nap": 0.19,
-        "m3s": 95
+        "hiany_mm_nap": 0.28,
+        "m3s": 139
       },
       "felso": {
         "kc": 1.2,
-        "hiany_mm_nap": 0.29,
-        "m3s": 144
+        "hiany_mm_nap": 0.39,
+        "m3s": 194
       }
     },
     "provenance": "modellezett",
-    "forras": "LSA SAF METREF és DMETv3, 2026-12-18, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
+    "forras": "LSA SAF METREF és DMETv3, 2026-12-19, országhatár-maszkkal; Kc 0.8–1.2; szántóterület 4,300,000 ha",
     "figyelmeztetes": "Nagyságrendi számítás, nem öntözési terv. A műholdas tényleges párolgás vegyes felszínborításra vonatkozik, nem tábla szintű növényállományra. A szántóterület helyőrző, KSH-adattal cserélendő."
   },
   "ontozesigeny_beallitas": {
@@ -146,7 +146,7 @@
     "megjegyzes": "Kc: FAO-56 táblázatos növénykoefficiens tartománya a nyári főnövényekre (kukorica, napraforgó, lucerna) a tenyészidőszakban."
   },
   "kivetel_modell": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-19",
     "honap": 12,
     "osszes_m3s": 23.1,
     "fogyaszto_m3s": 6.1,
@@ -1662,7 +1662,6 @@
         "lat": 46.3434,
         "lon": 19.4809,
         "sorozat": [
-          52.3,
           51.1,
           48.4,
           47.5,
@@ -3115,7 +3114,6 @@
         "lat": 45.9537,
         "lon": 18.4244,
         "sorozat": [
-          15.6,
           13.2,
           11.1,
           10.7,
@@ -3489,7 +3487,6 @@
         "lat": 46.3547,
         "lon": 17.5014,
         "sorozat": [
-          0.6,
           -5.2,
           -11.7,
           -4.5,
@@ -3572,7 +3569,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-20T09:36:39+00:00",
+    "lekerve": "2026-12-20T10:06:25+00:00",
     "datum": "2026-12-19",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -4068,18 +4065,18 @@
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
-    "ertek": 0.03,
-    "datum": "2026-12-18",
-    "allomas_db": 260,
+    "ertek": 0.36,
+    "datum": "2026-12-19",
+    "allomas_db": 261,
     "provenance": "helyszini",
-    "forras": "OMSZ (HungaroMet) nyílt adattár, 260 automata állomás órás csapadékösszege, rácsos területi súlyozással",
+    "forras": "OMSZ (HungaroMet) nyílt adattár, 261 automata állomás órás csapadékösszege, rácsos területi súlyozással",
     "figyelmeztetes": "Földi mérés, pontszerű: az állomások között interpolálni kell. A rácsos súlyozás azt kezeli, hogy a hálózat egyenetlen — cellánként átlagolunk, majd a cellák átlagát vesszük, így a sűrűn műszerezett térségek nem nyomják el a ritkábbakat.",
     "hivatkozas": "odp.met.hu"
   },
   "_helyorzo_takaritas": "2026-08-19: a hozam_be/ki és a keszletvaltozas mezők helyőrzőből tartalékká minősítve — a lap ezeket nem használja, a valódi értéket a mércékből és a mérleg zárásából számoljuk.",
   "et_ref_omsz_mm_nap": {
-    "ertek": 0.42,
-    "datum": "2026-12-18",
+    "ertek": 0.7,
+    "datum": "2026-12-19",
     "allomas_db": 248,
     "provenance": "helyszini",
     "forras": "OMSZ (HungaroMet) nyílt adattár, 248 automata állomás; FAO-56 Penman-Monteith referencia-párolgás hőmérsékletből, páratartalomból, szélsebességből és globálsugárzásból",
@@ -5008,7 +5005,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-20T09:36:43Z",
+    "keszult": "2026-12-20T10:06:31Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8619,7 +8616,7 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-20T07:06:25+00:00",
+    "futas_utc": "2026-12-20T10:06:32+00:00",
     "adat_ido": "2026-12-20 07",
     "allomas": 133,
     "fagyott_10cm": 0,
@@ -8628,71 +8625,71 @@
     "legmelyebb": null,
     "leghidegebb": [
       {
-        "nev": "Gemzse",
-        "ido": "2026-12-20 01",
-        "t10": 0.7,
-        "t20": 1.0,
-        "fagy_cm": null,
-        "min10_24h": 0.3
-      },
-      {
         "nev": "Cigánd",
-        "ido": "2026-12-20 01",
-        "t10": 0.7,
-        "t20": 1.6,
+        "ido": "2026-12-20 07",
+        "t10": 0.8,
+        "t20": 1.7,
         "fagy_cm": null,
         "min10_24h": 0.5
       },
       {
+        "nev": "Gemzse",
+        "ido": "2026-12-20 07",
+        "t10": 1.1,
+        "t20": 1.2,
+        "fagy_cm": null,
+        "min10_24h": 0.3
+      },
+      {
         "nev": "Nyírvasvári",
-        "ido": "2026-12-20 01",
-        "t10": 1.2,
-        "t20": 1.9,
+        "ido": "2026-12-20 07",
+        "t10": 1.3,
+        "t20": 2.0,
         "fagy_cm": null,
         "min10_24h": 0.8
       },
       {
         "nev": "Fényeslitke",
-        "ido": "2026-12-20 01",
-        "t10": 1.2,
-        "t20": 1.4,
+        "ido": "2026-12-20 07",
+        "t10": 1.3,
+        "t20": 1.5,
         "fagy_cm": null,
         "min10_24h": 0.9
       },
       {
-        "nev": "Csaroda",
-        "ido": "2026-12-20 01",
-        "t10": 2.1,
-        "t20": 2.3,
+        "nev": "Tiszaeszlár",
+        "ido": "2026-12-20 07",
+        "t10": 1.8,
+        "t20": 2.1,
         "fagy_cm": null,
-        "min10_24h": 1.6
+        "min10_24h": 0.9
       },
       {
-        "nev": "Tiszaeszlár",
-        "ido": "2026-12-20 01",
-        "t10": 2.3,
-        "t20": 2.5,
+        "nev": "Sárospatak",
+        "ido": "2026-12-20 07",
+        "t10": 2.0,
+        "t20": 3.1,
         "fagy_cm": null,
-        "min10_24h": 0.7
+        "min10_24h": 1.1
       },
       {
         "nev": "Alsóvadász",
-        "ido": "2026-12-20 01",
-        "t10": 2.4,
+        "ido": "2026-12-20 07",
+        "t10": 2.2,
         "t20": 2.4,
         "fagy_cm": null,
-        "min10_24h": 1.0
+        "min10_24h": 1.2
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-20 01",
-        "t10": 2.5,
-        "t20": 2.2,
+        "nev": "Csaroda",
+        "ido": "2026-12-20 07",
+        "t10": 2.4,
+        "t20": 2.5,
         "fagy_cm": null,
-        "min10_24h": 0.5
+        "min10_24h": 1.6
       }
     ],
-    "median_t10": 5.3,
+    "median_t10": 5.2,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
