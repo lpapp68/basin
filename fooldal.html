@@ -262,7 +262,7 @@ const maRajzol = rang => {
   if(!j){ $("#ma").innerHTML = `<p class="nincs">Most egyik forrásból sincs friss adat. A részletek az aloldalakon olvashatók.</p>`; return null; }
   const m = j.megjelenik, ido = idoSz(j.adat_ido);
   $("#ma").innerHTML = `<div class="u">Kiemelt megfigyelés${ido ? ` · ${esc(ido)}` : ""}</div><h3>${esc(m.cim)}</h3><p>${esc(m.szoveg)}</p>
-     <a class="tovabb" href="${j.link}">${j.linkSz}</a>${m.osszevetes ? `<div class="miert">${esc(m.osszevetes)}</div>` : ""}`;
+     <a class="tovabb" href=${JSON.stringify(String(j.link))}>${j.linkSz}</a>${m.osszevetes ? `<div class="miert">${esc(m.osszevetes)}</div>` : ""}`;
   return j;
 };
 let ma = maRajzol(KM ? KM.rangsor(kmLista, {latott}) : []);
@@ -287,7 +287,7 @@ if(typeof localStorage !== "undefined") setTimeout(() => { try {
 const BIZ = {3:["●●●","mért","Mérőműszer mutatja ezt az értéket."],
              2:["●●○","mérésből számolt","Több mérésből számoljuk; a számítás módja a Részletek oldalon."],
              1:["●○○","műholdas becslés","Műholdas becslés: a nagyságrend megbízható, a pontos érték kevésbé."]};
-const kartya = o => `<a class="kartya" href="${o.link}">
+const kartya = o => `<a class="kartya" href=${JSON.stringify(String(o.link))}>
   <div class="u">${o.cim}${o.biz ? `<span class="biztos" title="${BIZ[o.biz][2]}">${BIZ[o.biz][0]} ${BIZ[o.biz][1]}</span>` : ""}</div>
   <div class="nagy">${o.nagy}</div>
   ${o.hol ? `<div class="hol">${o.hol}</div>` : ""}

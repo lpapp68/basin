@@ -3601,7 +3601,7 @@ a{color:var(--viz)}
           </div>
         </div>
         ${T ? `<p class="bsz-forras"><b><span>A teszt:</span></b> <span>mennyi eső marad a fagyott talajban? Fagyott talajra eddig</span> ${T.fagyott.esemeny} <span>esemény</span>${T.fagyott.arany_median!=null ? ` (<span>medián</span> ${dec(100*T.fagyott.arany_median,0)}%)` : ""}, <span>fagymentesre</span> ${T.fagymentes.esemeny}${T.fagymentes.arany_median!=null ? ` (<span>medián</span> ${dec(100*T.fagymentes.arany_median,0)}%)` : ""}. <span>Kiértékelés 2027. március 31-én. A szabály lenyomata (SHA-256):</span> <code>${T.sha256.slice(0,16)}…</code></p>` : ""}
-        <p class="bsz-forras"><span>Forrás: OVF Országos Vízjelző Szolgálat, hóban tárolt vízkészlet</span> (<a href="${H.forras}">hydroinfo.hu</a>, <span>észlelés</span>: ${H.eszleles}); <span>OVF aszálymonitoring, talajhőmérséklet 10–45 cm, óránként</span>${F && F.adat_ido ? ` (${F.adat_ido} h)` : ""}. <span>Az ablak munkaszabálya: fagyott, ha az állomások legalább</span> ${dec(100*(K.fagy_zar||0.5),0)}%-<span>ánál fagyott a talaj 10 cm-en; nyitott, ha a dunai hókészlet az előző észlelés óta legalább</span> ${dec(K.olvad_km3||0.05,2)} km³-<span>rel fogyott; készenlét, ha 1000 m alatt legalább</span> ${dec(K.keszenlet_km3||0.3,1)} km³ <span>hó áll.</span></p>
+        <p class="bsz-forras"><span>Forrás: OVF Országos Vízjelző Szolgálat, hóban tárolt vízkészlet</span> (<a href=${JSON.stringify(String(H.forras))}>hydroinfo.hu</a>, <span>észlelés</span>: ${H.eszleles}); <span>OVF aszálymonitoring, talajhőmérséklet 10–45 cm, óránként</span>${F && F.adat_ido ? ` (${F.adat_ido} h)` : ""}. <span>Az ablak munkaszabálya: fagyott, ha az állomások legalább</span> ${dec(100*(K.fagy_zar||0.5),0)}%-<span>ánál fagyott a talaj 10 cm-en; nyitott, ha a dunai hókészlet az előző észlelés óta legalább</span> ${dec(K.olvad_km3||0.05,2)} km³-<span>rel fogyott; készenlét, ha 1000 m alatt legalább</span> ${dec(K.keszenlet_km3||0.3,1)} km³ <span>hó áll.</span></p>
       </div>`;
     }catch(err){
       hova.innerHTML = `<p class="bsz-ures">A hó- és fagyrész ebben a frissítésben nem rajzolható ki (${err.message}). A lap többi része érvényes.</p>`;
@@ -3623,7 +3623,7 @@ a{color:var(--viz)}
         ${(H.kozelito||[]).length ? `<p class="hod-hely"><b><span>Közelítő helyek</span></b> — ${H.kozelito.filter(c=>c.fajta==="ismert_hodhely").map(c=>`${esc(c.hely)} (${esc(c.megye)}${c.helyek>1?`, ${c.helyek} <span>hely</span>`:""})`).join(", ")}.${
           H.kozelito.some(c=>c.fajta==="hodgyanus") ? ` <span>Hódgyanús új tó, terepen ellenőrizendő:</span> ${H.kozelito.filter(c=>c.fajta==="hodgyanus").map(c=>`${esc(c.hely)} (${esc(c.megye)})`).join(", ")}.` : ""}</p>
         <p class="bsz-forras"><span>A hód védett faj; a pontos helyet környezetvédelmi okból csak kb. 10 km-es pontossággal közöljük. Térképen: Erdőfigyelő, Változások csoport, Hódtavak réteg.</span></p>` : ""}
-        <p class="bsz-forras"><span>Alsó becslés: a fák alatti és a 300 m²-nél kisebb tavak kimaradnak belőle. Mérés és számítás:</span> <a href="${H.modszer}">Erdőfigyelő</a> (Sentinel-2, GBIF).</p></div>`;
+        <p class="bsz-forras"><span>Alsó becslés: a fák alatti és a 300 m²-nél kisebb tavak kimaradnak belőle. Mérés és számítás:</span> <a href=${JSON.stringify(String(H.modszer))}>Erdőfigyelő</a> (Sentinel-2, GBIF).</p></div>`;
     }catch(err){ hova.innerHTML = ""; }
   })();
 
@@ -3675,7 +3675,7 @@ a{color:var(--viz)}
     const y0 = v.ay*r.eszak + v.by, y1 = v.ay*(r.eszak - r.ny*r.d) + v.by;
     const f = n => n.toFixed(1);
     return `<svg viewBox="${f(x0)} ${f(y0)} ${f(x1-x0)} ${f(y1-y0)}" role="img" aria-label="${felirat}">`+
-      (url ? `<image href="${url}" x="${f(x0)}" y="${f(y0)}" width="${f(x1-x0)}" height="${f(y1-y0)}" preserveAspectRatio="none"/>` : "")+
+      (url ? `<image href=${JSON.stringify(String(url))} x="${f(x0)}" y="${f(y0)}" width="${f(x1-x0)}" height="${f(y1-y0)}" preserveAspectRatio="none"/>` : "")+
       `<path d="${b.hatar}" fill="none" stroke="var(--tinta)" stroke-opacity=".5" stroke-width="2.4" stroke-linejoin="round"/></svg>`;
   }
   // A mintázat alakja: a 98. percentilisre normálva, az irány a mai súly előjelét követi.
