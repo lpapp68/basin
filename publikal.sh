@@ -59,6 +59,9 @@ cp index.html logo.png logo.svg terkep.json robots.txt sitemap.xml llms.txt goog
 cp -R fonts _publish/ && cp _headers _routes.json 404.html impresszum.html adatkezeles.html og.png _publish/
 # Egy mérce közelről (2026-11-19): a nézet szkriptje, stílusa és a lapok név → törzsszám táblája.
 cp merce.js merce.css mercek_tsz.json _publish/
+# A főoldal kiemelt megfigyelése (2026-12-05): a bot (basin.yml) kiteszi, a kézi publikálásból kimaradt (2026-12-21) —
+# egy kézi kitétel a kiemelt.js nélkül hagyta volna a főoldalt.
+cp kiemelt.js _publish/
 # Hierarchikus lap (2026-11-25): a főoldal a fooldal.html, az aloldalak a teljes index.html-ből készülnek.
 python3 oldalak.py _publish
 # A medence mintázatai (2026-11-22): a publikus bázis, a tanuló réteg teszi a repóba.
