@@ -3571,13 +3571,13 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-21T06:16:33+00:00",
+    "lekerve": "2026-12-21T06:36:30+00:00",
     "datum": "2026-12-20",
     "belepo": {
       "nev": "Duna, Dévény",
-      "hozam_m3s": 1383.0,
-      "vizallas_cm": 190.0,
-      "vizho_c": 4.8,
+      "hozam_m3s": 1363.0,
+      "vizallas_cm": 187.0,
+      "vizho_c": 4.9,
       "forras": "SHMÚ napi jelentés (shmu.sk), operatív, korrekció nélküli adat"
     },
     "kilepo": {
@@ -3586,39 +3586,31 @@
       "sokeves_atlag_m3s": 5100.0,
       "forras": "INHGA napi hidrológiai bulletin (hidro.ro), prózából kinyerve"
     },
-    "kulonbseg_m3s": 1917.0,
+    "kulonbseg_m3s": 1937.0,
     "duna_profil": [
       {
         "nev": "Duna, Medve",
         "szerep": "profil",
         "forras_nev": "Medveďov - Dunaj",
-        "vizallas_cm": 147.0,
-        "hozam_m3s": 1278.0,
-        "vizho_c": 5.1
+        "vizallas_cm": 150.0,
+        "hozam_m3s": 1293.0,
+        "vizho_c": 5.4
       },
       {
         "nev": "Duna, Komárom",
         "szerep": "profil",
         "forras_nev": "Komárno - Dunaj",
-        "vizallas_cm": 180.0,
-        "hozam_m3s": 1461.0,
-        "vizho_c": 5.2
+        "vizallas_cm": 179.0,
+        "hozam_m3s": 1455.0,
+        "vizho_c": 5.7
       },
       {
         "nev": "Duna, Párkány",
         "szerep": "profil",
         "forras_nev": "Štúrovo - Dunaj",
-        "vizallas_cm": 125.0,
-        "hozam_m3s": 1671.0,
-        "vizho_c": 4.5
-      },
-      {
-        "nev": "Ipoly, Ipolyszalka",
-        "szerep": "profil",
-        "forras_nev": "Salka - Ipeľ",
-        "vizallas_cm": 68.0,
-        "hozam_m3s": 3.02,
-        "vizho_c": 7.8
+        "vizallas_cm": 117.0,
+        "hozam_m3s": 1611.0,
+        "vizho_c": 5.2
       }
     ],
     "provenance": "mert",
@@ -4085,9 +4077,9 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": 7.52,
-    "vizallas_cm": 67.0,
-    "vizho_c": 3.8,
+    "ertek": 7.93,
+    "vizallas_cm": 68.0,
+    "vizho_c": 4.2,
     "provenance": "helyszini",
     "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
     "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
@@ -5007,7 +4999,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-21T06:16:37Z",
+    "keszult": "2026-12-21T06:36:35Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
