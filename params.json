@@ -3569,12 +3569,12 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-22T05:37:20+00:00",
+    "lekerve": "2026-12-22T06:36:39+00:00",
     "datum": "2026-12-21",
     "belepo": {
       "nev": "Duna, Dévény",
-      "hozam_m3s": 1363.0,
-      "vizallas_cm": 187.0,
+      "hozam_m3s": 1549.0,
+      "vizallas_cm": 214.0,
       "vizho_c": 4.9,
       "forras": "SHMÚ napi jelentés (shmu.sk), operatív, korrekció nélküli adat"
     },
@@ -3584,39 +3584,31 @@
       "sokeves_atlag_m3s": 5100.0,
       "forras": "INHGA napi hidrológiai bulletin (hidro.ro), prózából kinyerve"
     },
-    "kulonbseg_m3s": 2137.0,
+    "kulonbseg_m3s": 1951.0,
     "duna_profil": [
       {
         "nev": "Duna, Medve",
         "szerep": "profil",
         "forras_nev": "Medveďov - Dunaj",
-        "vizallas_cm": 150.0,
-        "hozam_m3s": 1293.0,
-        "vizho_c": 5.4
+        "vizallas_cm": 185.0,
+        "hozam_m3s": 1475.0,
+        "vizho_c": 5.3
       },
       {
         "nev": "Duna, Komárom",
         "szerep": "profil",
         "forras_nev": "Komárno - Dunaj",
-        "vizallas_cm": 179.0,
-        "hozam_m3s": 1455.0,
+        "vizallas_cm": 191.0,
+        "hozam_m3s": 1531.0,
         "vizho_c": 5.7
       },
       {
         "nev": "Duna, Párkány",
         "szerep": "profil",
         "forras_nev": "Štúrovo - Dunaj",
-        "vizallas_cm": 117.0,
-        "hozam_m3s": 1611.0,
-        "vizho_c": 5.2
-      },
-      {
-        "nev": "Ipoly, Ipolyszalka",
-        "szerep": "profil",
-        "forras_nev": "Salka - Ipeľ",
-        "vizallas_cm": 78.0,
-        "hozam_m3s": 5.01,
-        "vizho_c": 7.7
+        "vizallas_cm": 124.0,
+        "hozam_m3s": 1663.0,
+        "vizho_c": 5.1
       }
     ],
     "provenance": "mert",
@@ -3999,7 +3991,7 @@
       },
       {
         "nev": "Tiszadob",
-        "cm": 154.0,
+        "cm": 153.5,
         "lat": 48.0000248283835,
         "lon": 21.1621448622796,
         "terkep_xy": [
@@ -4084,7 +4076,7 @@
   },
   "hernad_hatarszelveny": {
     "ertek": null,
-    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
+    "hiba": "A(z) Ždaňa - Hornád állomás nincs a táblában — megszűnt vagy átnevezték.",
     "provenance": "hianyzik",
     "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
   },
@@ -5001,7 +4993,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-22T06:07:53Z",
+    "keszult": "2026-12-22T06:36:43Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
