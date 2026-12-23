@@ -16,6 +16,7 @@ concurrency:                  # ne fusson két példány egyszerre az archívumr
 
 permissions:
   contents: write             # az archiv/ visszaírásához
+  id-token: write             # a kódkapu OIDC-tokenje (2026-12-23)
 
 jobs:
   frissit:
@@ -28,6 +29,18 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+
+      # A FUTTATÓ KÓD PRIVÁT (2026-12-23): ebben a repóban az adat és a módszertan él; a kódot a
+      # basin-kod-kapu Worker adja, csak ennek a repónak a main ágáról kért GitHub OIDC-tokenre.
+      - name: Kód a kódkapuról
+        run: |
+          set -euo pipefail
+          T=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=basin-kod" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
+          curl -sSf -H "Authorization: Bearer $T" -o "$RUNNER_TEMP/kod.tgz" https://basin-kod-kapu.lpapp-14a.workers.dev/kod.tar.gz
+          tar -xzf "$RUNNER_TEMP/kod.tgz" --exclude='archiv' --exclude='params.json' --exclude='tanulo.json' \
+              --exclude='szerkezet.json' --exclude='.github' --exclude='.gitignore'
+          echo "kód: $(cat KOD-VALTOZAT 2>/dev/null || echo '?')"
 
       - uses: actions/setup-python@v7
         with:
@@ -61,9 +74,16 @@ jobs:
           # túléli a lépéshatárt — ez viszont környezeti változó, tehát itt is
           # meg kell adni, különben a hydroinfo.py csendben kimarad.
           HYDROINFO_TOKEN: ${{ secrets.HYDROINFO_TOKEN }}
+        # A napló nyilvános: csak a lépések neve és a kilépési kód kerül bele, a kimenet nem.
         run: |
           chmod +x frissit.sh
-          ./frissit.sh
+          set +e
+          ./frissit.sh > "$RUNNER_TEMP/futas.txt" 2>&1
+          kod=$?
+          set -e
+          grep -E '^-- ' "$RUNNER_TEMP/futas.txt" || true
+          echo "frissit.sh kilépési kód: $kod"
+          exit $kod
 
       - name: Archívum visszaírása
         run: |
@@ -105,7 +125,7 @@ jobs:
           # A medence mintázatai (2026-11-22): a publikus bázis, a tanuló réteg teszi a repóba.
           if [ -f szerkezet.json ]; then cp szerkezet.json _publish/; fi
           # Hierarchikus lap (2026-11-25): főoldal + aloldalak. Hibás főoldallal nem publikálunk.
-          python3 oldalak.py _publish
+          python3 oldalak.py _publish > "$RUNNER_TEMP/pub.txt" 2>&1 || { echo "oldalak.py hiba"; exit 1; }
           # Változatjel a szkriptekre (2026-12-05): a zóna a .js/.css fájlokat 4 órára a böngésző gyorsítótárában hagyja,
           # így a visszatérő látogató órákig régi data.js-t látott (és a frissességi tábla is régi kort mutatott).
           # A HTML mindig újraellenőrződik, ezért a ?v=<tartalom-hash> a friss fájlra mutat; a változatlan fájl gyorsítótárban marad.
@@ -118,7 +138,8 @@ jobs:
           grep -q 'data.js?v=' _publish/index.html || { echo "HIBA: a data.js változatjele hiányzik"; exit 1; }
           # A főoldal JavaScript nélkül is olvasható változata (2026-12-10): a kiemelt megfigyelés, a négy kártya és a
           # frissességi tábla a kiadott HTML-be kerül (statikus.js). Hiba esetén a lap változatlanul megy ki.
-          node statikus.js _publish
-          node tesztfooldal.js _publish/data.json
+          node statikus.js _publish >> "$RUNNER_TEMP/pub.txt" 2>&1 || true
+          node tesztfooldal.js _publish/data.json >> "$RUNNER_TEMP/pub.txt" 2>&1 || { echo "tesztfooldal hiba"; exit 1; }
           npx --yes wrangler pages deploy _publish \
-            --project-name basin --commit-dirty=true
+            --project-name basin --commit-dirty=true >> "$RUNNER_TEMP/pub.txt" 2>&1 || { echo "Pages-kitétel hiba"; exit 1; }
+          echo "publikálva"
