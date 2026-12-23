@@ -7,11 +7,30 @@
 // (nagyjából városi szintű helymeghatározás), az utolsó a teljes cím napi titkos sóval képzett kivonatából jön;
 // IPv6-nál az első 48 bit marad. A só a Pages-projekt titka (HASH_SALT); a nyilvános repóban nem szerepel.
 //
-// Kimarad: GPC- vagy DNT-jelzés, előtöltés, robotok és link-előnézetek. A _routes.json csak a HTML-lapokat
+// Kimarad: GPC- vagy DNT-jelzés, előtöltés, robotok és link-előnézetek, felhős adatközpontból jövő kérés és egy cím
+// 10 másodpercen belüli negyedik utáni oldalbetöltése (2026-12-23). A _routes.json csak a HTML-lapokat
 // engedi ide, így az adatfájlok, betűtípusok és képek kérése a függvényt el sem éri.
 const PL_EVENT = 'https://plausible.io/api/event';
 const PL_DOMAIN = 'basin.equora.institute';
 const ROBOT_UA = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|whatsapp|telegram|discord|slack|curl|wget|python|httpx|go-http|java\/|okhttp|node-fetch|undici|axios|monitor|uptime|playwright|puppeteer/i;
+
+// FELHŐS ADATKÖZPONT ÉS SŰRŰSÉG (2026-12-23, az Erdőfigyelő mintájára): a böngészőnek álcázott bejárók bérelt szerverről
+// jönnek (2026-12-20: egy Google Cloud-cím 4 másodperc alatt 35 kérést küldött asztali Edge-névvel). Az innen jövő
+// oldalbetöltés nem látogató. Kimarad szándékosan a Google fő hálózata (15169, 19527, 43515), a Cloudflare (13335, WARP),
+// az Akamai (20940, 36183) és a Fastly (54113): ezeken valódi felhasználó is jön (iCloud Privát továbbítás, WARP).
+const ADATKOZPONT_ASN = new Set([396982, 16509, 14618, 8075, 14061, 24940, 16276, 63949, 20473, 31898, 45102, 37963,
+  132203, 136907, 51167, 9009, 60068, 212238, 202425, 49981, 197540]);
+// Egy cím 10 másodperc alatt legfeljebb 4 oldalbetöltést küld. A Pages-függvénynek nincs adatbázisa: a számláló a futó
+// példány memóriájában él — egy gyors sorozat ugyanarra a példányra fut, ezt fogja meg.
+const SURU_DB = 4, SURU_ABLAK_MS = 10000, suru = new Map();
+function suruSzabad(ip) {
+  const most = Date.now();
+  if (suru.size > 5000) for (const [k, v] of suru) if (most - v.t > SURU_ABLAK_MS) suru.delete(k);
+  const v = suru.get(ip);
+  if (!v || most - v.t > SURU_ABLAK_MS) { suru.set(ip, { t: most, n: 1 }); return true; }
+  v.n += 1;
+  return v.n <= SURU_DB;
+}
 
 function expandV6(ip) {
   const [a, b = ''] = ip.split('::');
@@ -40,6 +59,8 @@ function kimarad(request) {
   if (!ua || ROBOT_UA.test(ua)) return 'robot';
   if (h.get('sec-gpc') === '1' || h.get('dnt') === '1') return 'jelzes';
   if (/prefetch|prerender/i.test(`${h.get('sec-purpose') || ''} ${h.get('purpose') || ''} ${h.get('x-moz') || ''}`)) return 'elotoltes';
+  if (ADATKOZPONT_ASN.has(Number(request.cf?.asn))) return 'adatkozpont';
+  if (!suruSzabad(h.get('cf-connecting-ip') || '')) return 'suru';
   return '';
 }
 
