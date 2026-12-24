@@ -3994,13 +3994,13 @@
         ]
       },
       {
-        "nev": "Tiszadob",
+        "nev": "Prügy",
         "cm": 152.0,
-        "lat": 48.0000248283835,
-        "lon": 21.1621448622796,
+        "lat": 48.0805033165927,
+        "lon": 21.2478269166859,
         "terkep_xy": [
-          747.1,
-          123.4
+          759.7,
+          105.9
         ]
       },
       {
@@ -4079,14 +4079,10 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": 17.0,
-    "vizallas_cm": 90.0,
-    "vizho_c": 5.6,
-    "provenance": "helyszini",
-    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
-    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
-    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
-    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
+    "ertek": null,
+    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
+    "provenance": "hianyzik",
+    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -5001,7 +4997,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T08:06:02Z",
+    "keszult": "2026-12-24T08:37:39Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7843,8 +7839,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T05:06:52+00:00",
-    "adat_ido": "2026-12-24 03",
+    "futas_utc": "2026-12-24T08:38:24+00:00",
+    "adat_ido": "2026-12-24 08",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -7852,78 +7848,78 @@
     "legmelyebb": null,
     "leghidegebb": [
       {
+        "nev": "Jakabszállás",
+        "ido": "2026-12-24 07",
+        "t10": 3.1,
+        "t20": 5.2,
+        "fagy_cm": null,
+        "min10_24h": 3.1
+      },
+      {
         "nev": "Kartal",
-        "ido": "2026-12-24 01",
+        "ido": "2026-12-24 07",
+        "t10": 3.2,
+        "t20": 4.8,
+        "fagy_cm": null,
+        "min10_24h": 3.2
+      },
+      {
+        "nev": "Csengele",
+        "ido": "2026-12-24 07",
+        "t10": 3.7,
+        "t20": 6.3,
+        "fagy_cm": null,
+        "min10_24h": 3.7
+      },
+      {
+        "nev": "Olaszfalu",
+        "ido": "2026-12-24 07",
+        "t10": 3.9,
+        "t20": 4.6,
+        "fagy_cm": null,
+        "min10_24h": 3.9
+      },
+      {
+        "nev": "Sződ",
+        "ido": "2026-12-24 07",
+        "t10": 4.0,
+        "t20": 4.9,
+        "fagy_cm": null,
+        "min10_24h": 4.0
+      },
+      {
+        "nev": "Csongrád",
+        "ido": "2026-12-24 07",
+        "t10": 4.1,
+        "t20": 5.7,
+        "fagy_cm": null,
+        "min10_24h": 4.1
+      },
+      {
+        "nev": "Hernád",
+        "ido": "2026-12-24 07",
         "t10": 4.2,
-        "t20": 5.6,
+        "t20": 5.5,
         "fagy_cm": null,
         "min10_24h": 4.2
       },
       {
-        "nev": "Jakabszállás",
-        "ido": "2026-12-24 01",
+        "nev": "Tázlár",
+        "ido": "2026-12-24 07",
         "t10": 4.3,
-        "t20": 6.3,
-        "fagy_cm": null,
-        "min10_24h": 4.3
-      },
-      {
-        "nev": "Olaszfalu",
-        "ido": "2026-12-24 01",
-        "t10": 4.4,
-        "t20": 4.8,
-        "fagy_cm": null,
-        "min10_24h": 4.3
-      },
-      {
-        "nev": "Tököl",
-        "ido": "2026-12-24 01",
-        "t10": 4.7,
-        "t20": 5.9,
-        "fagy_cm": null,
-        "min10_24h": 4.7
-      },
-      {
-        "nev": "Sződ",
-        "ido": "2026-12-24 01",
-        "t10": 4.8,
         "t20": 5.6,
         "fagy_cm": null,
-        "min10_24h": 4.8
-      },
-      {
-        "nev": "Tata",
-        "ido": "2026-12-24 01",
-        "t10": 4.8,
-        "t20": 5.6,
-        "fagy_cm": null,
-        "min10_24h": 4.8
-      },
-      {
-        "nev": "Mélykút",
-        "ido": "2026-12-24 01",
-        "t10": 4.9,
-        "t20": 6.1,
-        "fagy_cm": null,
-        "min10_24h": 4.9
-      },
-      {
-        "nev": "Enying",
-        "ido": "2026-12-24 01",
-        "t10": 4.9,
-        "t20": 5.7,
-        "fagy_cm": null,
-        "min10_24h": 4.9
+        "min10_24h": 4.3
       }
     ],
-    "median_t10": 6.0,
+    "median_t10": 5.4,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
         "arany_median": null
       },
       "fagymentes": {
-        "esemeny": 706,
+        "esemeny": 722,
         "arany_median": 0.762
       },
       "szabaly": {
