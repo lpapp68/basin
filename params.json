@@ -4998,7 +4998,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T11:34:38Z",
+    "keszult": "2026-12-24T12:04:39Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7840,8 +7840,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T08:38:24+00:00",
-    "adat_ido": "2026-12-24 08",
+    "futas_utc": "2026-12-24T12:04:40+00:00",
+    "adat_ido": "2026-12-24 10",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -7889,6 +7889,14 @@
         "min10_24h": 4.0
       },
       {
+        "nev": "Nagybajom",
+        "ido": "2026-12-24 10",
+        "t10": 4.0,
+        "t20": 5.0,
+        "fagy_cm": null,
+        "min10_24h": 4.0
+      },
+      {
         "nev": "Csongrád",
         "ido": "2026-12-24 07",
         "t10": 4.1,
@@ -7903,14 +7911,6 @@
         "t20": 5.5,
         "fagy_cm": null,
         "min10_24h": 4.2
-      },
-      {
-        "nev": "Tázlár",
-        "ido": "2026-12-24 07",
-        "t10": 4.3,
-        "t20": 5.6,
-        "fagy_cm": null,
-        "min10_24h": 4.3
       }
     ],
     "median_t10": 5.4,
