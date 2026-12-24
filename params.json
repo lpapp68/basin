@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-24T08:05:59+00:00",
+    "lekerve": "2026-12-24T09:06:32+00:00",
     "datum": "2026-12-23",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3994,13 +3994,13 @@
         ]
       },
       {
-        "nev": "Prügy",
+        "nev": "Tiszadob",
         "cm": 152.0,
-        "lat": 48.0805033165927,
-        "lon": 21.2478269166859,
+        "lat": 48.0000248283835,
+        "lon": 21.1621448622796,
         "terkep_xy": [
-          759.7,
-          105.9
+          747.1,
+          123.4
         ]
       },
       {
@@ -4079,10 +4079,14 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": null,
-    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
-    "provenance": "hianyzik",
-    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
+    "ertek": 17.0,
+    "vizallas_cm": 90.0,
+    "vizho_c": 5.6,
+    "provenance": "helyszini",
+    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
+    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
+    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
+    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -4997,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T08:37:39Z",
+    "keszult": "2026-12-24T09:06:51Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
