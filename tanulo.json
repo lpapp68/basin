@@ -1,5 +1,5 @@
 {
- "futas_utc": "2026-12-24T06:41:49+00:00",
+ "futas_utc": "2026-12-24T12:42:57+00:00",
  "jelleg": "az EQUORA Institute saját fejlesztésű tanuló algoritmusa; a lapra csak az eredmény kerül",
  "parolgas": {
   "nap": "2026-12-23",
@@ -1617,86 +1617,106 @@
   "minta_db": 24620
  },
  "homerseklet": {
-  "szonda_db": 79,
+  "szonda_db": 80,
   "hatsag": {
    "Csólyospálos|10": {
-    "beta": 0.0453,
-    "r": 0.54,
-    "n": 45
+    "beta": 0.053,
+    "r": 0.55,
+    "n": 44
    },
    "Csólyospálos|20": {
-    "beta": 0.0586,
-    "r": 0.36,
-    "n": 45
+    "beta": 0.0566,
+    "r": 0.39,
+    "n": 44
+   },
+   "Csólyospálos|30": {
+    "beta": 0.0709,
+    "r": 0.31,
+    "n": 44
    },
    "Homokmégy|10": {
     "beta": 0.0,
-    "r": -0.18,
+    "r": -0.14,
     "n": 41
    },
    "Kecel|10": {
-    "beta": 0.0685,
-    "r": 0.55,
-    "n": 46
+    "beta": 0.073,
+    "r": 0.42,
+    "n": 45
    },
    "Kecel|20": {
     "beta": 0.0,
-    "r": 0.08,
-    "n": 46
+    "r": 0.0,
+    "n": 45
+   },
+   "Kecel|30": {
+    "beta": 0.0,
+    "r": 0.13,
+    "n": 45
    },
    "Kiskunfélegyháza|10": {
-    "beta": -0.1586,
-    "r": -0.63,
-    "n": 45
+    "beta": -0.1843,
+    "r": -0.61,
+    "n": 43
    },
    "Kisszállás|10": {
     "beta": 0.0,
-    "r": 0.08,
-    "n": 44
+    "r": -0.04,
+    "n": 42
    },
    "Kisszállás|20": {
     "beta": 0.0,
-    "r": 0.03,
-    "n": 44
+    "r": -0.07,
+    "n": 42
+   },
+   "Mélykút|10": {
+    "beta": -0.0318,
+    "r": -0.33,
+    "n": 45
+   },
+   "Mélykút|20": {
+    "beta": -0.057,
+    "r": -0.38,
+    "n": 45
    },
    "Pálmonostora|10": {
-    "beta": 0.0636,
-    "r": 0.59,
-    "n": 47
+    "beta": 0.0605,
+    "r": 0.52,
+    "n": 44
    },
    "Pálmonostora|20": {
     "beta": 0.0,
-    "r": 0.1,
-    "n": 47
+    "r": 0.07,
+    "n": 44
    },
    "Ruzsa|10": {
     "beta": 0.0,
-    "r": 0.04,
-    "n": 45
+    "r": -0.01,
+    "n": 43
    },
    "Tázlár|10": {
-    "beta": 0.031,
-    "r": 0.41,
-    "n": 44
+    "beta": 0.0277,
+    "r": 0.37,
+    "n": 43
    },
    "Tázlár|20": {
     "beta": 0.0,
-    "r": 0.18,
-    "n": 44
+    "r": 0.15,
+    "n": 43
    },
    "Tázlár|30": {
     "beta": 0.0,
-    "r": 0.08,
-    "n": 44
+    "r": -0.05,
+    "n": 43
    },
    "Városföld|10": {
-    "beta": -0.0487,
-    "r": -0.4,
+    "beta": -0.0526,
+    "r": -0.34,
     "n": 41
    },
    "Városföld|20": {
-    "beta": 0.0,
-    "r": -0.28,
+    "beta": -0.088,
+    "r": -0.34,
     "n": 41
    }
   },
@@ -1776,145 +1796,145 @@
     }
    },
    "Fülöpháza": {
-    "dS_mm": 18.0,
-    "dS_korr_mm": 18.0,
-    "arany_korr": 1.106,
+    "dS_mm": 18.1,
+    "dS_korr_mm": 18.1,
+    "arany_korr": 1.109,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.9,
-      "dtheta_korr": 3.87
+      "dT": -2.8,
+      "dtheta_korr": 3.77
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.13,
-      "dtheta_korr": 2.98
+      "dT": -1.03,
+      "dtheta_korr": 2.88
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.85,
+      "dT": 0.35,
       "dtheta_korr": 1.7
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.32,
+      "dT": 1.12,
       "dtheta_korr": 1.98
      },
      "60": {
       "beta": 0.0,
-      "dT": 1.37,
-      "dtheta_korr": 1.18
+      "dT": 1.27,
+      "dtheta_korr": 1.28
      },
      "75": {
       "beta": 0.0,
       "dT": 1.25,
-      "dtheta_korr": 3.17
+      "dtheta_korr": 3.37
      }
     }
    },
    "Homokmégy": {
-    "dS_mm": 12.4,
-    "dS_korr_mm": 12.4,
-    "arany_korr": 0.82,
+    "dS_mm": 11.8,
+    "dS_korr_mm": 11.8,
+    "arany_korr": 0.784,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": 0.42,
-      "dtheta_korr": 1.1
+      "dT": -0.08,
+      "dtheta_korr": 0.9
      },
      "20": {
       "beta": 0.0,
-      "dT": 1.27,
-      "dtheta_korr": 1.47
+      "dT": 0.97,
+      "dtheta_korr": 1.27
      },
      "30": {
       "beta": 0.0,
-      "dT": 1.35,
-      "dtheta_korr": 1.82
+      "dT": 1.25,
+      "dtheta_korr": 1.72
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.08,
+      "dT": 1.18,
       "dtheta_korr": 2.38
      },
      "60": {
       "beta": 0.0,
-      "dT": 0.8,
+      "dT": 0.9,
       "dtheta_korr": 1.88
      },
      "75": {
       "beta": 0.0,
       "dT": 0.6,
-      "dtheta_korr": 0.8
+      "dtheta_korr": 0.9
      }
     }
    },
    "Izsák": {
     "dS_mm": 8.7,
     "dS_korr_mm": 8.7,
-    "arany_korr": 0.435,
+    "arany_korr": 0.439,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.4,
-      "dtheta_korr": 2.8
+      "dT": -2.4,
+      "dtheta_korr": 2.5
      },
      "20": {
       "beta": 0.0,
-      "dT": 0.33,
+      "dT": -0.57,
       "dtheta_korr": 0.63
      },
      "30": {
       "beta": 0.0,
-      "dT": 1.05,
+      "dT": 0.55,
       "dtheta_korr": 1.2
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.45,
-      "dtheta_korr": 0.9
+      "dT": 1.35,
+      "dtheta_korr": 1.0
      },
      "60": {
       "beta": 0.0,
       "dT": 1.43,
-      "dtheta_korr": 0.6
+      "dtheta_korr": 0.8
      },
      "75": {
       "beta": 0.0,
       "dT": 1.27,
-      "dtheta_korr": 0.1
+      "dtheta_korr": 0.2
      }
     }
    },
    "Jakabszállás": {
-    "dS_mm": 10.7,
-    "dS_korr_mm": 10.7,
-    "arany_korr": 0.634,
+    "dS_mm": 11.1,
+    "dS_korr_mm": 11.1,
+    "arany_korr": 0.656,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -4.0,
-      "dtheta_korr": 2.9
+      "dT": -5.2,
+      "dtheta_korr": 2.7
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.98,
-      "dtheta_korr": 2.4
+      "dT": -2.08,
+      "dtheta_korr": 2.2
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.3,
-      "dtheta_korr": 1.0
+      "dT": -0.6,
+      "dtheta_korr": 1.1
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.05,
-      "dtheta_korr": 1.4
+      "dT": 0.65,
+      "dtheta_korr": 1.5
      },
      "60": {
       "beta": 0.0,
-      "dT": 1.28,
-      "dtheta_korr": 0.4
+      "dT": 1.18,
+      "dtheta_korr": 0.8
      },
      "75": {
       "beta": 0.0,
@@ -1924,75 +1944,75 @@
     }
    },
    "Kecel": {
-    "dS_mm": 19.8,
-    "dS_korr_mm": 20.1,
-    "arany_korr": 0.89,
+    "dS_mm": 18.9,
+    "dS_korr_mm": 19.3,
+    "arany_korr": 0.854,
     "szintek": {
      "10": {
-      "beta": 0.0685,
-      "dT": -2.65,
-      "dtheta_korr": 5.63
+      "beta": 0.073,
+      "dT": -3.25,
+      "dtheta_korr": 5.09
      },
      "20": {
       "beta": 0.0,
-      "dT": -1.33,
+      "dT": -2.03,
       "dtheta_korr": 1.7
      },
      "30": {
       "beta": 0.0,
-      "dT": -0.28,
+      "dT": -0.88,
       "dtheta_korr": 3.1
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.33,
-      "dtheta_korr": 2.3
+      "dT": 0.03,
+      "dtheta_korr": 2.2
      },
      "60": {
       "beta": 0.0,
-      "dT": 0.45,
+      "dT": 0.35,
       "dtheta_korr": 1.0
      },
      "75": {
       "beta": 0.0,
       "dT": 0.5,
-      "dtheta_korr": 1.53
+      "dtheta_korr": 1.73
      }
     }
    },
    "Kiskunfélegyháza": {
     "dS_mm": 15.8,
-    "dS_korr_mm": 15.7,
-    "arany_korr": 1.179,
+    "dS_korr_mm": 15.5,
+    "arany_korr": 1.167,
     "szintek": {
      "10": {
-      "beta": -0.1586,
-      "dT": -0.43,
-      "dtheta_korr": 4.33
+      "beta": -0.1843,
+      "dT": -1.13,
+      "dtheta_korr": 4.09
      },
      "20": {
       "beta": 0.0,
-      "dT": 0.32,
-      "dtheta_korr": 4.07
+      "dT": -0.18,
+      "dtheta_korr": 3.97
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.65,
+      "dT": 0.45,
       "dtheta_korr": 2.82
      },
      "45": {
       "beta": 0.0,
       "dT": 0.85,
-      "dtheta_korr": 0.6
+      "dtheta_korr": 0.7
      },
      "60": {
       "beta": 0.0,
       "dT": 0.85,
-      "dtheta_korr": 0.12
+      "dtheta_korr": 0.22
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.63,
+      "dT": 0.73,
       "dtheta_korr": 0.68
      }
     }
@@ -2035,66 +2055,66 @@
     }
    },
    "Kisszállás": {
-    "dS_mm": 16.4,
-    "dS_korr_mm": 16.4,
-    "arany_korr": 1.413,
+    "dS_mm": 15.9,
+    "dS_korr_mm": 15.9,
+    "arany_korr": 1.37,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.4,
-      "dtheta_korr": 2.82
+      "dT": -2.4,
+      "dtheta_korr": 2.62
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.25,
-      "dtheta_korr": 2.88
+      "dT": -0.95,
+      "dtheta_korr": 2.78
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.25,
-      "dtheta_korr": 3.42
+      "dT": -0.25,
+      "dtheta_korr": 3.22
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.65,
-      "dtheta_korr": 2.2
+      "dT": 0.55,
+      "dtheta_korr": 2.1
      },
      "60": {
       "beta": 0.0,
       "dT": 0.82,
-      "dtheta_korr": 1.0
+      "dtheta_korr": 1.2
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.77,
+      "dT": 0.87,
       "dtheta_korr": 0.27
      }
     }
    },
    "Kunpeszér": {
-    "dS_mm": 9.4,
-    "dS_korr_mm": 9.4,
-    "arany_korr": 0.546,
+    "dS_mm": 9.2,
+    "dS_korr_mm": 9.2,
+    "arany_korr": 0.537,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -0.75,
+      "dT": -1.55,
       "dtheta_korr": 1.5
      },
      "20": {
       "beta": 0.0,
-      "dT": 0.53,
+      "dT": -0.07,
       "dtheta_korr": 1.33
      },
      "30": {
       "beta": 0.0,
-      "dT": 1.03,
+      "dT": 0.83,
       "dtheta_korr": 0.95
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.07,
-      "dtheta_korr": 1.95
+      "dT": 0.97,
+      "dtheta_korr": 1.85
      },
      "60": {
       "beta": 0.0,
@@ -2109,56 +2129,56 @@
     }
    },
    "Lajosmizse": {
-    "dS_mm": 12.4,
-    "dS_korr_mm": 12.4,
-    "arany_korr": 0.816,
+    "dS_mm": 12.0,
+    "dS_korr_mm": 12.0,
+    "arany_korr": 0.79,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.37,
-      "dtheta_korr": 3.83
+      "dT": -2.47,
+      "dtheta_korr": 3.63
      },
      "20": {
       "beta": 0.0,
-      "dT": 0.22,
-      "dtheta_korr": 2.13
+      "dT": -0.68,
+      "dtheta_korr": 1.93
      },
      "30": {
       "beta": 0.0,
-      "dT": 1.08,
-      "dtheta_korr": 1.2
+      "dT": 0.48,
+      "dtheta_korr": 1.1
      },
      "45": {
       "beta": 0.0,
-      "dT": 1.45,
+      "dT": 1.35,
       "dtheta_korr": 1.12
      },
      "60": {
       "beta": 0.0,
       "dT": 1.45,
-      "dtheta_korr": 0.75
+      "dtheta_korr": 0.85
      },
      "75": {
       "beta": 0.0,
       "dT": 1.32,
-      "dtheta_korr": 0.3
+      "dtheta_korr": 0.4
      }
     }
    },
    "Mélykút": {
     "dS_mm": 9.9,
-    "dS_korr_mm": 9.9,
-    "arany_korr": 0.848,
+    "dS_korr_mm": 9.8,
+    "arany_korr": 0.834,
     "szintek": {
      "10": {
-      "beta": 0.0,
+      "beta": -0.0318,
       "dT": -2.6,
-      "dtheta_korr": 4.12
+      "dtheta_korr": 4.04
      },
      "20": {
-      "beta": 0.0,
+      "beta": -0.057,
       "dT": -0.67,
-      "dtheta_korr": 2.27
+      "dtheta_korr": 2.23
      },
      "30": {
       "beta": 0.0,
@@ -2220,34 +2240,34 @@
     }
    },
    "Pálmonostora": {
-    "dS_mm": 10.0,
-    "dS_korr_mm": 10.1,
-    "arany_korr": 0.872,
+    "dS_mm": 9.8,
+    "dS_korr_mm": 10.0,
+    "arany_korr": 0.859,
     "szintek": {
      "10": {
-      "beta": 0.0636,
-      "dT": -1.15,
-      "dtheta_korr": 2.34
+      "beta": 0.0605,
+      "dT": -2.05,
+      "dtheta_korr": 2.09
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.28,
-      "dtheta_korr": 2.33
+      "dT": -0.88,
+      "dtheta_korr": 2.23
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.35,
-      "dtheta_korr": 1.4
+      "dT": 0.05,
+      "dtheta_korr": 1.3
      },
      "45": {
       "beta": 0.0,
       "dT": 0.7,
-      "dtheta_korr": 1.0
+      "dtheta_korr": 1.1
      },
      "60": {
       "beta": 0.0,
       "dT": 0.67,
-      "dtheta_korr": 0.58
+      "dtheta_korr": 0.78
      },
      "75": {
       "beta": 0.0,
@@ -2294,75 +2314,75 @@
     }
    },
    "Tázlár": {
-    "dS_mm": 7.7,
-    "dS_korr_mm": 7.8,
-    "arany_korr": 0.48,
+    "dS_mm": 7.8,
+    "dS_korr_mm": 7.9,
+    "arany_korr": 0.49,
     "szintek": {
      "10": {
-      "beta": 0.031,
-      "dT": -2.42,
-      "dtheta_korr": 1.85
+      "beta": 0.0277,
+      "dT": -3.62,
+      "dtheta_korr": 1.68
      },
      "20": {
       "beta": 0.0,
-      "dT": -1.13,
-      "dtheta_korr": 1.0
+      "dT": -2.33,
+      "dtheta_korr": 0.9
      },
      "30": {
       "beta": 0.0,
-      "dT": -0.15,
+      "dT": -0.95,
       "dtheta_korr": 1.03
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.53,
-      "dtheta_korr": 1.2
+      "dT": 0.33,
+      "dtheta_korr": 1.3
      },
      "60": {
       "beta": 0.0,
       "dT": 0.65,
-      "dtheta_korr": 0.6
+      "dtheta_korr": 0.8
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.67,
-      "dtheta_korr": 0.0
+      "dT": 0.77,
+      "dtheta_korr": 0.1
      }
     }
    },
    "Városföld": {
-    "dS_mm": 15.3,
-    "dS_korr_mm": 15.2,
-    "arany_korr": 1.049,
+    "dS_mm": 15.2,
+    "dS_korr_mm": 15.1,
+    "arany_korr": 1.039,
     "szintek": {
      "10": {
-      "beta": -0.0487,
-      "dT": -0.67,
-      "dtheta_korr": 4.74
+      "beta": -0.0526,
+      "dT": -1.47,
+      "dtheta_korr": 4.49
      },
      "20": {
-      "beta": 0.0,
-      "dT": 0.75,
-      "dtheta_korr": 3.45
+      "beta": -0.088,
+      "dT": 0.25,
+      "dtheta_korr": 3.37
      },
      "30": {
       "beta": 0.0,
-      "dT": 1.25,
+      "dT": 0.95,
       "dtheta_korr": 2.05
      },
      "45": {
       "beta": 0.0,
       "dT": 1.27,
-      "dtheta_korr": 0.9
+      "dtheta_korr": 1.0
      },
      "60": {
       "beta": 0.0,
-      "dT": 1.0,
-      "dtheta_korr": 0.4
+      "dT": 1.1,
+      "dtheta_korr": 0.5
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.7,
+      "dT": 0.8,
       "dtheta_korr": 0.18
      }
     }
@@ -2373,40 +2393,40 @@
   "merok": {
    "Berettyóújfalu": {
     "allapot": "javit",
-    "kiadas_db": 100,
+    "kiadas_db": 101,
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 76,
+       "n": 77,
        "perz_cm": 3.0,
        "ovsz_cm": 3.2,
        "lap_cm": 4.0
       },
       "24-48": {
-       "n": 71,
-       "perz_cm": 9.0,
+       "n": 72,
+       "perz_cm": 8.9,
        "ovsz_cm": 8.1,
        "lap_cm": 8.1
       },
       "48-96": {
-       "n": 131,
+       "n": 133,
        "perz_cm": 12.6,
-       "ovsz_cm": 15.4,
-       "lap_cm": 14.1
+       "ovsz_cm": 15.7,
+       "lap_cm": 14.0
       },
       "96-200": {
-       "n": 116,
+       "n": 118,
        "perz_cm": 17.2,
-       "ovsz_cm": 26.8,
-       "lap_cm": 14.5
+       "ovsz_cm": 26.7,
+       "lap_cm": 14.7
       }
      },
-     "n": 394,
+     "n": 400,
      "rmse_perz_cm": 12.5,
-     "rmse_ovsz_cm": 17.4,
+     "rmse_ovsz_cm": 17.5,
      "rmse_lap_cm": 12.0
     },
-    "par_db": 2328,
+    "par_db": 2334,
     "teszt_tol": "2026-12-04 12:00:00",
     "rmse_ovsz_cm": 17.0,
     "rmse_javitott_cm": 11.7,
@@ -2414,15 +2434,15 @@
     "tanult_sav": {
      "0-24": [
       -4.6,
-      5.3
+      5.2
      ],
      "24-48": [
-      -4.5,
+      -4.8,
       10.4
      ],
      "48-96": [
-      -3.6,
-      21.3
+      -3.5,
+      21.2
      ],
      "96-200": [
       -1.6,
@@ -2431,235 +2451,235 @@
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 1.3,
-      "javitott_cm": -83.9,
-      "also": -88.5,
-      "felso": -78.6
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 2.6,
-      "javitott_cm": -82.0,
-      "also": -86.6,
-      "felso": -76.7
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 3.8,
-      "javitott_cm": -81.3,
-      "also": -85.9,
-      "felso": -76.0
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 5.1,
-      "javitott_cm": -80.7,
-      "also": -85.3,
-      "felso": -75.4
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 6.7,
-      "javitott_cm": -80.2,
-      "also": -84.7,
-      "felso": -69.8
+      "ovsz_cm": -89.0,
+      "sav_ovsz": 1.3,
+      "javitott_cm": -86.8,
+      "also": -91.4,
+      "felso": -81.6
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": -84.0,
-      "sav_ovsz": 8.3,
-      "javitott_cm": -80.0,
-      "also": -84.5,
-      "felso": -69.6
+      "ovsz_cm": -91.0,
+      "sav_ovsz": 2.6,
+      "javitott_cm": -88.9,
+      "also": -93.5,
+      "felso": -83.7
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": -85.0,
-      "sav_ovsz": 9.9,
-      "javitott_cm": -81.1,
-      "also": -85.6,
-      "felso": -70.7
+      "ovsz_cm": -93.0,
+      "sav_ovsz": 3.8,
+      "javitott_cm": -90.8,
+      "also": -95.4,
+      "felso": -85.6
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": -85.0,
-      "sav_ovsz": 11.5,
-      "javitott_cm": -81.1,
-      "also": -85.6,
-      "felso": -70.7
+      "ovsz_cm": -95.0,
+      "sav_ovsz": 5.1,
+      "javitott_cm": -92.8,
+      "also": -97.4,
+      "felso": -87.6
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": -86.0,
-      "sav_ovsz": 13.0,
-      "javitott_cm": -82.4,
-      "also": -86.0,
-      "felso": -61.1
+      "ovsz_cm": -98.0,
+      "sav_ovsz": 6.7,
+      "javitott_cm": -95.9,
+      "also": -100.7,
+      "felso": -85.5
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": -87.0,
-      "sav_ovsz": 14.5,
-      "javitott_cm": -84.2,
-      "also": -87.8,
-      "felso": -62.9
+      "ovsz_cm": -103.0,
+      "sav_ovsz": 8.3,
+      "javitott_cm": -99.2,
+      "also": -104.0,
+      "felso": -88.8
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": -89.0,
-      "sav_ovsz": 16.0,
-      "javitott_cm": -87.9,
-      "also": -91.5,
-      "felso": -66.6
+      "ovsz_cm": -106.0,
+      "sav_ovsz": 9.9,
+      "javitott_cm": -100.4,
+      "also": -105.2,
+      "felso": -90.0
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": -91.0,
-      "sav_ovsz": 17.5,
-      "javitott_cm": -91.7,
-      "also": -95.3,
-      "felso": -70.4
+      "ovsz_cm": -110.0,
+      "sav_ovsz": 11.5,
+      "javitott_cm": -101.9,
+      "also": -106.7,
+      "felso": -91.5
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": -92.0,
-      "sav_ovsz": 18.6,
-      "javitott_cm": -93.5,
-      "also": -97.1,
-      "felso": -72.2
+      "ovsz_cm": -112.0,
+      "sav_ovsz": 13.0,
+      "javitott_cm": -103.6,
+      "also": -107.1,
+      "felso": -82.4
      },
      {
       "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": -93.0,
-      "sav_ovsz": 19.8,
-      "javitott_cm": -96.3,
-      "also": -99.9,
-      "felso": -75.0
+      "ovsz_cm": -115.0,
+      "sav_ovsz": 14.5,
+      "javitott_cm": -106.8,
+      "also": -110.3,
+      "felso": -85.6
      },
      {
       "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": -93.0,
-      "sav_ovsz": 20.9,
-      "javitott_cm": -98.4,
-      "also": -102.0,
-      "felso": -77.1
+      "ovsz_cm": -116.0,
+      "sav_ovsz": 16.0,
+      "javitott_cm": -109.4,
+      "also": -112.9,
+      "felso": -88.2
      },
      {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": -93.0,
-      "sav_ovsz": 22.1,
-      "javitott_cm": -98.7,
-      "also": -102.3,
-      "felso": -77.4
+      "ovsz_cm": -116.0,
+      "sav_ovsz": 17.5,
+      "javitott_cm": -112.2,
+      "also": -115.7,
+      "felso": -91.0
      },
      {
       "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": -93.0,
-      "sav_ovsz": 22.8,
-      "javitott_cm": -97.1,
-      "also": -98.7,
-      "felso": -71.2
+      "ovsz_cm": -116.0,
+      "sav_ovsz": 18.6,
+      "javitott_cm": -115.8,
+      "also": -119.3,
+      "felso": -94.6
      },
      {
       "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": -92.0,
-      "sav_ovsz": 23.6,
-      "javitott_cm": -95.3,
-      "also": -96.9,
-      "felso": -69.4
+      "ovsz_cm": -115.0,
+      "sav_ovsz": 19.8,
+      "javitott_cm": -117.8,
+      "also": -121.3,
+      "felso": -96.6
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": -91.0,
-      "sav_ovsz": 24.3,
-      "javitott_cm": -93.5,
-      "also": -95.1,
-      "felso": -67.6
+      "ovsz_cm": -113.0,
+      "sav_ovsz": 20.9,
+      "javitott_cm": -114.9,
+      "also": -118.4,
+      "felso": -93.7
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": -90.0,
-      "sav_ovsz": 25.0,
-      "javitott_cm": -92.0,
-      "also": -93.6,
-      "felso": -66.1
+      "ovsz_cm": -112.0,
+      "sav_ovsz": 22.1,
+      "javitott_cm": -112.4,
+      "also": -115.9,
+      "felso": -91.2
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": -90.0,
-      "sav_ovsz": 25.9,
-      "javitott_cm": -91.6,
-      "also": -93.2,
-      "felso": -65.7
+      "ovsz_cm": -113.0,
+      "sav_ovsz": 22.8,
+      "javitott_cm": -115.5,
+      "also": -117.1,
+      "felso": -89.6
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": -90.0,
-      "sav_ovsz": 26.9,
-      "javitott_cm": -91.6,
-      "also": -93.2,
-      "felso": -65.7
+      "ovsz_cm": -114.0,
+      "sav_ovsz": 23.6,
+      "javitott_cm": -116.4,
+      "also": -118.0,
+      "felso": -90.5
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": -91.0,
-      "sav_ovsz": 27.8,
-      "javitott_cm": -92.3,
-      "also": -93.9,
-      "felso": -66.4
+      "ovsz_cm": -116.0,
+      "sav_ovsz": 24.3,
+      "javitott_cm": -116.7,
+      "also": -118.3,
+      "felso": -90.8
      },
      {
       "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": -91.0,
+      "ovsz_cm": -117.0,
+      "sav_ovsz": 25.0,
+      "javitott_cm": -116.1,
+      "also": -117.7,
+      "felso": -90.2
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": -119.0,
+      "sav_ovsz": 25.9,
+      "javitott_cm": -118.1,
+      "also": -119.7,
+      "felso": -92.2
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": -120.0,
+      "sav_ovsz": 26.9,
+      "javitott_cm": -120.0,
+      "also": -121.6,
+      "felso": -94.1
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": -122.0,
+      "sav_ovsz": 27.8,
+      "javitott_cm": -122.6,
+      "also": -124.2,
+      "felso": -96.7
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": -123.0,
       "sav_ovsz": 28.8,
-      "javitott_cm": -92.9,
-      "also": -94.5,
-      "felso": -67.0
+      "javitott_cm": -123.2,
+      "also": -124.8,
+      "felso": -97.3
      }
     ]
    },
    "Budapest": {
     "allapot": "ovsz_jobb",
-    "kiadas_db": 100,
+    "kiadas_db": 101,
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 75,
-       "perz_cm": 13.7,
+       "n": 76,
+       "perz_cm": 13.6,
        "ovsz_cm": 2.4,
        "lap_cm": 2.4
       },
       "24-48": {
-       "n": 70,
-       "perz_cm": 37.8,
-       "ovsz_cm": 7.8,
-       "lap_cm": 7.8
+       "n": 71,
+       "perz_cm": 37.6,
+       "ovsz_cm": 7.7,
+       "lap_cm": 7.7
       },
       "48-96": {
-       "n": 129,
-       "perz_cm": 61.8,
-       "ovsz_cm": 24.0,
-       "lap_cm": 24.0
+       "n": 131,
+       "perz_cm": 61.4,
+       "ovsz_cm": 23.8,
+       "lap_cm": 23.8
       },
       "96-200": {
-       "n": 114,
-       "perz_cm": 90.0,
-       "ovsz_cm": 27.9,
-       "lap_cm": 27.9
+       "n": 116,
+       "perz_cm": 89.3,
+       "ovsz_cm": 28.3,
+       "lap_cm": 28.3
       }
      },
-     "n": 388,
-     "rmse_perz_cm": 62.8,
-     "rmse_ovsz_cm": 20.8,
-     "rmse_lap_cm": 20.8
+     "n": 394,
+     "rmse_perz_cm": 62.4,
+     "rmse_ovsz_cm": 20.9,
+     "rmse_lap_cm": 20.9
     },
-    "par_db": 2178,
+    "par_db": 2184,
     "teszt_tol": "2026-12-04 12:00:00",
     "rmse_ovsz_cm": 20.3,
     "rmse_javitott_cm": 28.7,
@@ -2670,21 +2690,21 @@
       4.0
      ],
      "24-48": [
-      -2.7,
-      12.7
+      -2.6,
+      12.6
      ],
      "48-96": [
-      -21.0,
-      37.4
+      -20.0,
+      37.2
      ],
      "96-200": [
       -12.0,
-      48.6
+      49.0
      ]
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
+      "ido": "2026-12-24 12:00:00",
       "ovsz_cm": 203.0,
       "sav_ovsz": 0.6,
       "javitott_cm": 203.0,
@@ -2692,230 +2712,230 @@
       "felso": 207.0
      },
      {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": 205.0,
-      "sav_ovsz": 1.1,
-      "javitott_cm": 205.0,
-      "also": 203.0,
-      "felso": 209.0
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": 206.0,
-      "sav_ovsz": 1.7,
-      "javitott_cm": 206.0,
-      "also": 204.0,
-      "felso": 210.0
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": 205.0,
-      "sav_ovsz": 2.3,
-      "javitott_cm": 205.0,
-      "also": 203.0,
-      "felso": 209.0
-     },
-     {
-      "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": 204.0,
-      "sav_ovsz": 3.5,
-      "javitott_cm": 204.0,
-      "also": 201.3,
-      "felso": 216.7
-     },
-     {
       "ido": "2026-12-24 18:00:00",
       "ovsz_cm": 202.0,
-      "sav_ovsz": 4.8,
+      "sav_ovsz": 1.1,
       "javitott_cm": 202.0,
-      "also": 199.3,
-      "felso": 214.7
+      "also": 200.0,
+      "felso": 206.0
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": 199.0,
-      "sav_ovsz": 6.0,
-      "javitott_cm": 199.0,
-      "also": 196.3,
-      "felso": 211.7
+      "ovsz_cm": 200.0,
+      "sav_ovsz": 1.7,
+      "javitott_cm": 200.0,
+      "also": 198.0,
+      "felso": 204.0
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": 196.0,
-      "sav_ovsz": 7.2,
-      "javitott_cm": 196.0,
-      "also": 193.3,
-      "felso": 208.7
+      "ovsz_cm": 197.0,
+      "sav_ovsz": 2.3,
+      "javitott_cm": 197.0,
+      "also": 195.0,
+      "felso": 201.0
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": 194.0,
-      "sav_ovsz": 8.6,
-      "javitott_cm": 194.0,
-      "also": 173.0,
-      "felso": 231.4
+      "ovsz_cm": 195.0,
+      "sav_ovsz": 3.5,
+      "javitott_cm": 195.0,
+      "also": 192.4,
+      "felso": 207.6
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": 192.0,
-      "sav_ovsz": 10.0,
-      "javitott_cm": 192.0,
-      "also": 171.0,
-      "felso": 229.4
+      "ovsz_cm": 193.0,
+      "sav_ovsz": 4.8,
+      "javitott_cm": 193.0,
+      "also": 190.4,
+      "felso": 205.6
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": 191.0,
-      "sav_ovsz": 11.4,
-      "javitott_cm": 191.0,
-      "also": 170.0,
-      "felso": 228.4
+      "ovsz_cm": 192.0,
+      "sav_ovsz": 6.0,
+      "javitott_cm": 192.0,
+      "also": 189.4,
+      "felso": 204.6
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": 193.0,
-      "sav_ovsz": 12.7,
+      "sav_ovsz": 7.2,
       "javitott_cm": 193.0,
-      "also": 172.0,
-      "felso": 230.4
+      "also": 190.4,
+      "felso": 205.6
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": 199.0,
-      "sav_ovsz": 13.9,
-      "javitott_cm": 199.0,
-      "also": 178.0,
-      "felso": 236.4
+      "ovsz_cm": 197.0,
+      "sav_ovsz": 8.6,
+      "javitott_cm": 197.0,
+      "also": 177.0,
+      "felso": 234.2
      },
      {
       "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": 208.0,
-      "sav_ovsz": 15.0,
-      "javitott_cm": 208.0,
-      "also": 187.0,
-      "felso": 245.4
+      "ovsz_cm": 205.0,
+      "sav_ovsz": 10.0,
+      "javitott_cm": 205.0,
+      "also": 185.0,
+      "felso": 242.2
      },
      {
       "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": 222.0,
-      "sav_ovsz": 16.1,
-      "javitott_cm": 222.0,
-      "also": 201.0,
-      "felso": 259.4
+      "ovsz_cm": 216.0,
+      "sav_ovsz": 11.4,
+      "javitott_cm": 216.0,
+      "also": 196.0,
+      "felso": 253.2
      },
      {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": 237.0,
-      "sav_ovsz": 17.3,
-      "javitott_cm": 237.0,
-      "also": 216.0,
-      "felso": 274.4
+      "ovsz_cm": 230.0,
+      "sav_ovsz": 12.7,
+      "javitott_cm": 230.0,
+      "also": 210.0,
+      "felso": 267.2
      },
      {
       "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": 255.0,
-      "sav_ovsz": 18.4,
-      "javitott_cm": 255.0,
-      "also": 243.0,
-      "felso": 303.6
+      "ovsz_cm": 248.0,
+      "sav_ovsz": 13.9,
+      "javitott_cm": 248.0,
+      "also": 228.0,
+      "felso": 285.2
      },
      {
       "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": 273.0,
-      "sav_ovsz": 19.5,
-      "javitott_cm": 273.0,
-      "also": 261.0,
-      "felso": 321.6
+      "ovsz_cm": 265.0,
+      "sav_ovsz": 15.0,
+      "javitott_cm": 265.0,
+      "also": 245.0,
+      "felso": 302.2
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": 290.0,
-      "sav_ovsz": 20.6,
-      "javitott_cm": 290.0,
-      "also": 278.0,
-      "felso": 338.6
+      "ovsz_cm": 281.0,
+      "sav_ovsz": 16.1,
+      "javitott_cm": 281.0,
+      "also": 261.0,
+      "felso": 318.2
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": 305.0,
-      "sav_ovsz": 21.8,
-      "javitott_cm": 305.0,
-      "also": 293.0,
-      "felso": 353.6
+      "ovsz_cm": 295.0,
+      "sav_ovsz": 17.3,
+      "javitott_cm": 295.0,
+      "also": 275.0,
+      "felso": 332.2
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": 317.0,
-      "sav_ovsz": 22.7,
-      "javitott_cm": 317.0,
-      "also": 305.0,
-      "felso": 365.6
+      "ovsz_cm": 307.0,
+      "sav_ovsz": 18.4,
+      "javitott_cm": 307.0,
+      "also": 295.0,
+      "felso": 356.0
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": 325.0,
-      "sav_ovsz": 23.7,
-      "javitott_cm": 325.0,
-      "also": 313.0,
-      "felso": 373.6
+      "ovsz_cm": 315.0,
+      "sav_ovsz": 19.5,
+      "javitott_cm": 315.0,
+      "also": 303.0,
+      "felso": 364.0
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": 329.0,
-      "sav_ovsz": 24.6,
-      "javitott_cm": 329.0,
-      "also": 317.0,
-      "felso": 377.6
+      "ovsz_cm": 319.0,
+      "sav_ovsz": 20.6,
+      "javitott_cm": 319.0,
+      "also": 307.0,
+      "felso": 368.0
      },
      {
       "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": 329.0,
+      "ovsz_cm": 318.0,
+      "sav_ovsz": 21.8,
+      "javitott_cm": 318.0,
+      "also": 306.0,
+      "felso": 367.0
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": 316.0,
+      "sav_ovsz": 22.7,
+      "javitott_cm": 316.0,
+      "also": 304.0,
+      "felso": 365.0
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": 311.0,
+      "sav_ovsz": 23.7,
+      "javitott_cm": 311.0,
+      "also": 299.0,
+      "felso": 360.0
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": 304.0,
+      "sav_ovsz": 24.6,
+      "javitott_cm": 304.0,
+      "also": 292.0,
+      "felso": 353.0
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": 295.0,
       "sav_ovsz": 25.5,
-      "javitott_cm": 329.0,
-      "also": 317.0,
-      "felso": 377.6
+      "javitott_cm": 295.0,
+      "also": 283.0,
+      "felso": 344.0
      }
     ]
    },
    "Hidasnémeti": {
     "allapot": "javit",
-    "kiadas_db": 100,
+    "kiadas_db": 101,
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 76,
+       "n": 77,
        "perz_cm": 2.6,
        "ovsz_cm": 2.3,
        "lap_cm": 2.7
       },
       "24-48": {
-       "n": 71,
+       "n": 72,
        "perz_cm": 4.7,
-       "ovsz_cm": 4.5,
+       "ovsz_cm": 4.6,
        "lap_cm": 3.1
       },
       "48-96": {
-       "n": 130,
-       "perz_cm": 6.4,
-       "ovsz_cm": 7.1,
-       "lap_cm": 3.8
+       "n": 132,
+       "perz_cm": 6.8,
+       "ovsz_cm": 7.6,
+       "lap_cm": 4.0
       },
       "96-200": {
-       "n": 114,
-       "perz_cm": 6.8,
-       "ovsz_cm": 5.7,
-       "lap_cm": 5.1
+       "n": 116,
+       "perz_cm": 7.4,
+       "ovsz_cm": 6.1,
+       "lap_cm": 5.2
       }
      },
-     "n": 391,
-     "rmse_perz_cm": 5.7,
-     "rmse_ovsz_cm": 5.6,
-     "rmse_lap_cm": 4.0
+     "n": 397,
+     "rmse_perz_cm": 6.0,
+     "rmse_ovsz_cm": 5.9,
+     "rmse_lap_cm": 4.1
     },
-    "par_db": 2329,
+    "par_db": 2335,
     "teszt_tol": "2026-12-04 12:00:00",
-    "rmse_ovsz_cm": 6.2,
-    "rmse_javitott_cm": 4.1,
+    "rmse_ovsz_cm": 6.5,
+    "rmse_javitott_cm": 4.2,
     "ovsz_sav_lefedettseg": 0.95,
     "tanult_sav": {
      "0-24": [
@@ -2937,449 +2957,449 @@
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": -89.0,
-      "sav_ovsz": 2.2,
-      "javitott_cm": -89.6,
-      "also": -91.6,
-      "felso": -85.5
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": -87.0,
-      "sav_ovsz": 4.5,
-      "javitott_cm": -89.5,
-      "also": -91.5,
-      "felso": -85.4
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": -83.0,
-      "sav_ovsz": 6.7,
-      "javitott_cm": -86.8,
-      "also": -88.8,
-      "felso": -82.7
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": -80.0,
-      "sav_ovsz": 9.0,
-      "javitott_cm": -83.9,
-      "also": -85.9,
-      "felso": -79.8
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 10.3,
-      "javitott_cm": -81.3,
-      "also": -83.1,
-      "felso": -75.5
+      "ovsz_cm": -84.0,
+      "sav_ovsz": 2.2,
+      "javitott_cm": -82.0,
+      "also": -84.0,
+      "felso": -77.9
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 11.7,
-      "javitott_cm": -81.4,
-      "also": -83.2,
-      "felso": -75.6
+      "ovsz_cm": -83.0,
+      "sav_ovsz": 4.5,
+      "javitott_cm": -82.2,
+      "also": -84.2,
+      "felso": -78.1
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 13.0,
-      "javitott_cm": -82.3,
+      "ovsz_cm": -83.0,
+      "sav_ovsz": 6.7,
+      "javitott_cm": -82.1,
       "also": -84.1,
-      "felso": -76.5
-     },
-     {
-      "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 14.4,
-      "javitott_cm": -83.8,
-      "also": -85.6,
       "felso": -78.0
      },
      {
+      "ido": "2026-12-25 06:00:00",
+      "ovsz_cm": -85.0,
+      "sav_ovsz": 9.0,
+      "javitott_cm": -81.7,
+      "also": -83.7,
+      "felso": -77.6
+     },
+     {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 15.1,
-      "javitott_cm": -85.1,
-      "also": -87.1,
-      "felso": -79.1
+      "ovsz_cm": -86.0,
+      "sav_ovsz": 10.3,
+      "javitott_cm": -82.0,
+      "also": -83.8,
+      "felso": -76.2
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": -76.0,
-      "sav_ovsz": 15.8,
-      "javitott_cm": -85.4,
-      "also": -87.4,
-      "felso": -79.4
+      "ovsz_cm": -86.0,
+      "sav_ovsz": 11.7,
+      "javitott_cm": -82.6,
+      "also": -84.4,
+      "felso": -76.8
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": -75.0,
-      "sav_ovsz": 16.5,
-      "javitott_cm": -85.2,
-      "also": -87.2,
-      "felso": -79.2
+      "ovsz_cm": -86.0,
+      "sav_ovsz": 13.0,
+      "javitott_cm": -83.3,
+      "also": -85.1,
+      "felso": -77.5
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": -75.0,
-      "sav_ovsz": 17.2,
-      "javitott_cm": -84.9,
-      "also": -86.9,
-      "felso": -78.9
-     },
-     {
-      "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": -75.0,
-      "sav_ovsz": 17.6,
-      "javitott_cm": -84.7,
-      "also": -86.7,
-      "felso": -78.7
-     },
-     {
-      "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": -76.0,
-      "sav_ovsz": 18.0,
-      "javitott_cm": -84.2,
-      "also": -86.2,
+      "ovsz_cm": -86.0,
+      "sav_ovsz": 14.4,
+      "javitott_cm": -84.0,
+      "also": -85.8,
       "felso": -78.2
      },
      {
+      "ido": "2026-12-26 12:00:00",
+      "ovsz_cm": -87.0,
+      "sav_ovsz": 15.1,
+      "javitott_cm": -84.6,
+      "also": -86.6,
+      "felso": -78.6
+     },
+     {
+      "ido": "2026-12-26 18:00:00",
+      "ovsz_cm": -88.0,
+      "sav_ovsz": 15.8,
+      "javitott_cm": -85.3,
+      "also": -87.3,
+      "felso": -79.3
+     },
+     {
       "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": -77.0,
-      "sav_ovsz": 18.4,
-      "javitott_cm": -84.4,
-      "also": -86.4,
-      "felso": -78.4
+      "ovsz_cm": -90.0,
+      "sav_ovsz": 16.5,
+      "javitott_cm": -86.6,
+      "also": -88.6,
+      "felso": -80.6
      },
      {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": -78.0,
-      "sav_ovsz": 18.8,
-      "javitott_cm": -85.9,
-      "also": -87.9,
-      "felso": -79.9
+      "ovsz_cm": -92.0,
+      "sav_ovsz": 17.2,
+      "javitott_cm": -88.6,
+      "also": -90.6,
+      "felso": -82.6
      },
      {
       "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": -79.0,
-      "sav_ovsz": 19.0,
-      "javitott_cm": -87.9,
-      "also": -90.6,
-      "felso": -78.5
+      "ovsz_cm": -93.0,
+      "sav_ovsz": 17.6,
+      "javitott_cm": -89.8,
+      "also": -91.8,
+      "felso": -83.8
      },
      {
       "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": -81.0,
-      "sav_ovsz": 19.3,
-      "javitott_cm": -89.4,
-      "also": -92.1,
-      "felso": -80.0
+      "ovsz_cm": -94.0,
+      "sav_ovsz": 18.0,
+      "javitott_cm": -90.8,
+      "also": -92.8,
+      "felso": -84.8
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": -82.0,
-      "sav_ovsz": 19.5,
-      "javitott_cm": -89.3,
-      "also": -92.0,
-      "felso": -79.9
+      "ovsz_cm": -95.0,
+      "sav_ovsz": 18.4,
+      "javitott_cm": -91.5,
+      "also": -93.5,
+      "felso": -85.5
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": -83.0,
+      "ovsz_cm": -96.0,
+      "sav_ovsz": 18.8,
+      "javitott_cm": -91.7,
+      "also": -93.7,
+      "felso": -85.7
+     },
+     {
+      "ido": "2026-12-28 12:00:00",
+      "ovsz_cm": -97.0,
+      "sav_ovsz": 19.0,
+      "javitott_cm": -91.1,
+      "also": -93.8,
+      "felso": -81.7
+     },
+     {
+      "ido": "2026-12-28 18:00:00",
+      "ovsz_cm": -99.0,
+      "sav_ovsz": 19.3,
+      "javitott_cm": -90.9,
+      "also": -93.6,
+      "felso": -81.5
+     },
+     {
+      "ido": "2026-12-29 00:00:00",
+      "ovsz_cm": -100.0,
+      "sav_ovsz": 19.5,
+      "javitott_cm": -89.6,
+      "also": -92.3,
+      "felso": -80.2
+     },
+     {
+      "ido": "2026-12-29 06:00:00",
+      "ovsz_cm": -101.0,
       "sav_ovsz": 19.7,
       "javitott_cm": -89.0,
       "also": -91.7,
       "felso": -79.6
      },
      {
-      "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": -84.0,
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": -101.0,
       "sav_ovsz": 20.5,
-      "javitott_cm": -88.7,
-      "also": -91.4,
-      "felso": -79.3
-     },
-     {
-      "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": -85.0,
-      "sav_ovsz": 21.2,
-      "javitott_cm": -88.5,
-      "also": -91.2,
-      "felso": -79.1
-     },
-     {
-      "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": -86.0,
-      "sav_ovsz": 22.0,
-      "javitott_cm": -88.3,
-      "also": -91.0,
-      "felso": -78.9
-     },
-     {
-      "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": -87.0,
-      "sav_ovsz": 22.7,
       "javitott_cm": -88.2,
       "also": -90.9,
       "felso": -78.8
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": -102.0,
+      "sav_ovsz": 21.2,
+      "javitott_cm": -88.9,
+      "also": -91.6,
+      "felso": -79.5
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": -103.0,
+      "sav_ovsz": 22.0,
+      "javitott_cm": -89.8,
+      "also": -92.5,
+      "felso": -80.4
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": -104.0,
+      "sav_ovsz": 22.7,
+      "javitott_cm": -91.1,
+      "also": -93.8,
+      "felso": -81.7
      }
     ]
    },
    "Mohács": {
     "allapot": "ovsz_jobb",
-    "kiadas_db": 100,
+    "kiadas_db": 101,
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 76,
+       "n": 77,
        "perz_cm": 11.7,
        "ovsz_cm": 3.7,
        "lap_cm": 3.7
       },
       "24-48": {
-       "n": 71,
-       "perz_cm": 34.3,
-       "ovsz_cm": 9.3,
-       "lap_cm": 9.3
+       "n": 72,
+       "perz_cm": 34.1,
+       "ovsz_cm": 9.2,
+       "lap_cm": 9.2
       },
       "48-96": {
-       "n": 131,
-       "perz_cm": 65.4,
+       "n": 133,
+       "perz_cm": 64.9,
        "ovsz_cm": 17.4,
        "lap_cm": 17.4
       },
       "96-200": {
-       "n": 116,
-       "perz_cm": 100.3,
-       "ovsz_cm": 32.6,
-       "lap_cm": 32.6
+       "n": 118,
+       "perz_cm": 99.6,
+       "ovsz_cm": 33.2,
+       "lap_cm": 33.2
       }
      },
-     "n": 394,
-     "rmse_perz_cm": 68.0,
-     "rmse_ovsz_cm": 20.7,
-     "rmse_lap_cm": 20.7
+     "n": 400,
+     "rmse_perz_cm": 67.5,
+     "rmse_ovsz_cm": 21.1,
+     "rmse_lap_cm": 21.1
     },
-    "par_db": 2316,
+    "par_db": 2322,
     "teszt_tol": "2026-12-04 12:00:00",
-    "rmse_ovsz_cm": 20.2,
-    "rmse_javitott_cm": 19.3,
-    "ovsz_sav_lefedettseg": 0.53,
+    "rmse_ovsz_cm": 20.5,
+    "rmse_javitott_cm": 19.7,
+    "ovsz_sav_lefedettseg": 0.52,
     "tanult_sav": {
      "0-24": [
-      -5.2,
+      -5.1,
       3.0
      ],
      "24-48": [
-      -11.4,
-      9.6
+      -11.0,
+      9.5
      ],
      "48-96": [
       -21.0,
-      24.2
+      25.0
      ],
      "96-200": [
-      -50.4,
-      41.7
+      -50.0,
+      44.0
      ]
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": 208.0,
-      "sav_ovsz": 0.5,
-      "javitott_cm": 208.0,
-      "also": 202.8,
-      "felso": 211.0
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": 208.0,
-      "sav_ovsz": 1.0,
-      "javitott_cm": 208.0,
-      "also": 202.8,
-      "felso": 211.0
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": 210.0,
-      "sav_ovsz": 1.6,
-      "javitott_cm": 210.0,
-      "also": 204.8,
-      "felso": 213.0
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": 213.0,
-      "sav_ovsz": 2.1,
-      "javitott_cm": 213.0,
-      "also": 207.8,
-      "felso": 216.0
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": 218.0,
-      "sav_ovsz": 2.8,
-      "javitott_cm": 218.0,
-      "also": 206.6,
-      "felso": 227.6
+      "ovsz_cm": 222.0,
+      "sav_ovsz": 0.5,
+      "javitott_cm": 222.0,
+      "also": 216.9,
+      "felso": 225.0
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": 223.0,
-      "sav_ovsz": 3.5,
-      "javitott_cm": 223.0,
-      "also": 211.6,
-      "felso": 232.6
+      "ovsz_cm": 227.0,
+      "sav_ovsz": 1.0,
+      "javitott_cm": 227.0,
+      "also": 221.9,
+      "felso": 230.0
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": 229.0,
-      "sav_ovsz": 4.2,
-      "javitott_cm": 229.0,
-      "also": 217.6,
-      "felso": 238.6
+      "ovsz_cm": 232.0,
+      "sav_ovsz": 1.6,
+      "javitott_cm": 232.0,
+      "also": 226.9,
+      "felso": 235.0
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": 234.0,
-      "sav_ovsz": 4.9,
-      "javitott_cm": 234.0,
-      "also": 222.6,
-      "felso": 243.6
+      "ovsz_cm": 237.0,
+      "sav_ovsz": 2.1,
+      "javitott_cm": 237.0,
+      "also": 231.9,
+      "felso": 240.0
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": 238.0,
-      "sav_ovsz": 5.5,
-      "javitott_cm": 238.0,
-      "also": 217.0,
-      "felso": 262.2
+      "ovsz_cm": 241.0,
+      "sav_ovsz": 2.8,
+      "javitott_cm": 241.0,
+      "also": 230.0,
+      "felso": 250.5
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": 241.0,
-      "sav_ovsz": 6.2,
-      "javitott_cm": 241.0,
-      "also": 220.0,
-      "felso": 265.2
+      "ovsz_cm": 245.0,
+      "sav_ovsz": 3.5,
+      "javitott_cm": 245.0,
+      "also": 234.0,
+      "felso": 254.5
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": 243.0,
-      "sav_ovsz": 6.9,
-      "javitott_cm": 243.0,
-      "also": 222.0,
-      "felso": 267.2
+      "ovsz_cm": 246.0,
+      "sav_ovsz": 4.2,
+      "javitott_cm": 246.0,
+      "also": 235.0,
+      "felso": 255.5
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": 244.0,
-      "sav_ovsz": 7.6,
-      "javitott_cm": 244.0,
-      "also": 223.0,
-      "felso": 268.2
+      "ovsz_cm": 247.0,
+      "sav_ovsz": 4.9,
+      "javitott_cm": 247.0,
+      "also": 236.0,
+      "felso": 256.5
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": 244.0,
-      "sav_ovsz": 8.7,
-      "javitott_cm": 244.0,
-      "also": 223.0,
-      "felso": 268.2
+      "ovsz_cm": 247.0,
+      "sav_ovsz": 5.5,
+      "javitott_cm": 247.0,
+      "also": 226.0,
+      "felso": 272.0
      },
      {
       "ido": "2026-12-26 18:00:00",
+      "ovsz_cm": 246.0,
+      "sav_ovsz": 6.2,
+      "javitott_cm": 246.0,
+      "also": 225.0,
+      "felso": 271.0
+     },
+     {
+      "ido": "2026-12-27 00:00:00",
+      "ovsz_cm": 244.0,
+      "sav_ovsz": 6.9,
+      "javitott_cm": 244.0,
+      "also": 223.0,
+      "felso": 269.0
+     },
+     {
+      "ido": "2026-12-27 06:00:00",
+      "ovsz_cm": 243.0,
+      "sav_ovsz": 7.6,
+      "javitott_cm": 243.0,
+      "also": 222.0,
+      "felso": 268.0
+     },
+     {
+      "ido": "2026-12-27 12:00:00",
+      "ovsz_cm": 242.0,
+      "sav_ovsz": 8.7,
+      "javitott_cm": 242.0,
+      "also": 221.0,
+      "felso": 267.0
+     },
+     {
+      "ido": "2026-12-27 18:00:00",
       "ovsz_cm": 242.0,
       "sav_ovsz": 9.7,
       "javitott_cm": 242.0,
       "also": 221.0,
-      "felso": 266.2
-     },
-     {
-      "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": 241.0,
-      "sav_ovsz": 10.8,
-      "javitott_cm": 241.0,
-      "also": 220.0,
-      "felso": 265.2
-     },
-     {
-      "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": 239.0,
-      "sav_ovsz": 11.8,
-      "javitott_cm": 239.0,
-      "also": 218.0,
-      "felso": 263.2
-     },
-     {
-      "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": 239.0,
-      "sav_ovsz": 13.0,
-      "javitott_cm": 239.0,
-      "also": 188.6,
-      "felso": 280.7
-     },
-     {
-      "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": 240.0,
-      "sav_ovsz": 14.2,
-      "javitott_cm": 240.0,
-      "also": 189.6,
-      "felso": 281.7
+      "felso": 267.0
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": 244.0,
-      "sav_ovsz": 15.4,
-      "javitott_cm": 244.0,
-      "also": 193.6,
-      "felso": 285.7
+      "ovsz_cm": 245.0,
+      "sav_ovsz": 10.8,
+      "javitott_cm": 245.0,
+      "also": 224.0,
+      "felso": 270.0
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": 250.0,
-      "sav_ovsz": 16.6,
+      "sav_ovsz": 11.8,
       "javitott_cm": 250.0,
-      "also": 199.6,
-      "felso": 291.7
+      "also": 229.0,
+      "felso": 275.0
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": 260.0,
-      "sav_ovsz": 17.9,
-      "javitott_cm": 260.0,
-      "also": 209.6,
-      "felso": 301.7
+      "ovsz_cm": 258.0,
+      "sav_ovsz": 13.0,
+      "javitott_cm": 258.0,
+      "also": 208.0,
+      "felso": 302.0
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": 271.0,
-      "sav_ovsz": 19.2,
-      "javitott_cm": 271.0,
-      "also": 220.6,
-      "felso": 312.7
+      "ovsz_cm": 268.0,
+      "sav_ovsz": 14.2,
+      "javitott_cm": 268.0,
+      "also": 218.0,
+      "felso": 312.0
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": 286.0,
-      "sav_ovsz": 20.5,
-      "javitott_cm": 286.0,
-      "also": 235.6,
-      "felso": 327.7
+      "ovsz_cm": 281.0,
+      "sav_ovsz": 15.4,
+      "javitott_cm": 281.0,
+      "also": 231.0,
+      "felso": 325.0
      },
      {
       "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": 302.0,
+      "ovsz_cm": 295.0,
+      "sav_ovsz": 16.6,
+      "javitott_cm": 295.0,
+      "also": 245.0,
+      "felso": 339.0
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": 311.0,
+      "sav_ovsz": 17.9,
+      "javitott_cm": 311.0,
+      "also": 261.0,
+      "felso": 355.0
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": 328.0,
+      "sav_ovsz": 19.2,
+      "javitott_cm": 328.0,
+      "also": 278.0,
+      "felso": 372.0
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": 344.0,
+      "sav_ovsz": 20.5,
+      "javitott_cm": 344.0,
+      "also": 294.0,
+      "felso": 388.0
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": 358.0,
       "sav_ovsz": 21.8,
-      "javitott_cm": 302.0,
-      "also": 251.6,
-      "felso": 343.7
+      "javitott_cm": 358.0,
+      "also": 308.0,
+      "felso": 402.0
      }
     ]
    },
@@ -3414,449 +3434,449 @@
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": 220.0,
-      "sav_ovsz": 4.2,
-      "javitott_cm": 221.0,
-      "also": 215.3,
-      "felso": 234.2
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": 212.0,
-      "sav_ovsz": 8.4,
-      "javitott_cm": 215.3,
-      "also": 209.6,
-      "felso": 228.5
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": 204.0,
-      "sav_ovsz": 12.6,
-      "javitott_cm": 208.0,
-      "also": 202.3,
-      "felso": 221.2
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": 196.0,
-      "sav_ovsz": 16.8,
-      "javitott_cm": 200.7,
-      "also": 195.0,
-      "felso": 213.9
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": 188.0,
-      "sav_ovsz": 17.4,
-      "javitott_cm": 193.8,
-      "also": 176.8,
-      "felso": 218.3
+      "ovsz_cm": 201.0,
+      "sav_ovsz": 4.2,
+      "javitott_cm": 202.0,
+      "also": 196.3,
+      "felso": 215.2
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": 182.0,
-      "sav_ovsz": 17.9,
-      "javitott_cm": 188.8,
-      "also": 171.8,
-      "felso": 213.3
+      "ovsz_cm": 194.0,
+      "sav_ovsz": 8.4,
+      "javitott_cm": 197.1,
+      "also": 191.4,
+      "felso": 210.3
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": 179.0,
-      "sav_ovsz": 18.5,
-      "javitott_cm": 186.8,
-      "also": 169.8,
-      "felso": 211.3
+      "ovsz_cm": 190.0,
+      "sav_ovsz": 12.6,
+      "javitott_cm": 193.4,
+      "also": 187.7,
+      "felso": 206.6
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": 176.0,
-      "sav_ovsz": 19.1,
-      "javitott_cm": 184.4,
-      "also": 167.4,
-      "felso": 208.9
+      "ovsz_cm": 186.0,
+      "sav_ovsz": 16.8,
+      "javitott_cm": 190.7,
+      "also": 185.0,
+      "felso": 203.9
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": 175.0,
-      "sav_ovsz": 20.7,
-      "javitott_cm": 184.4,
-      "also": 161.9,
-      "felso": 235.3
+      "ovsz_cm": 185.0,
+      "sav_ovsz": 17.4,
+      "javitott_cm": 192.1,
+      "also": 175.1,
+      "felso": 216.6
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": 175.0,
-      "sav_ovsz": 22.3,
-      "javitott_cm": 186.1,
-      "also": 163.6,
-      "felso": 237.0
+      "ovsz_cm": 184.0,
+      "sav_ovsz": 17.9,
+      "javitott_cm": 193.9,
+      "also": 176.9,
+      "felso": 218.4
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": 174.0,
-      "sav_ovsz": 24.0,
-      "javitott_cm": 187.7,
-      "also": 165.2,
-      "felso": 238.6
+      "ovsz_cm": 184.0,
+      "sav_ovsz": 18.5,
+      "javitott_cm": 195.7,
+      "also": 178.7,
+      "felso": 220.2
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": 173.0,
-      "sav_ovsz": 25.6,
-      "javitott_cm": 189.5,
-      "also": 167.0,
-      "felso": 240.4
+      "ovsz_cm": 184.0,
+      "sav_ovsz": 19.1,
+      "javitott_cm": 195.9,
+      "also": 178.9,
+      "felso": 220.4
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": 172.0,
-      "sav_ovsz": 26.8,
-      "javitott_cm": 191.3,
-      "also": 168.8,
-      "felso": 242.2
-     },
-     {
-      "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": 171.0,
-      "sav_ovsz": 28.1,
-      "javitott_cm": 192.8,
-      "also": 170.3,
-      "felso": 243.7
-     },
-     {
-      "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": 169.0,
-      "sav_ovsz": 29.3,
+      "ovsz_cm": 183.0,
+      "sav_ovsz": 20.7,
       "javitott_cm": 193.9,
       "also": 171.4,
       "felso": 244.8
      },
      {
+      "ido": "2026-12-26 18:00:00",
+      "ovsz_cm": 184.0,
+      "sav_ovsz": 22.3,
+      "javitott_cm": 193.6,
+      "also": 171.1,
+      "felso": 244.5
+     },
+     {
+      "ido": "2026-12-27 00:00:00",
+      "ovsz_cm": 184.0,
+      "sav_ovsz": 24.0,
+      "javitott_cm": 192.9,
+      "also": 170.4,
+      "felso": 243.8
+     },
+     {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": 165.0,
-      "sav_ovsz": 30.5,
-      "javitott_cm": 194.7,
-      "also": 172.2,
-      "felso": 245.6
+      "ovsz_cm": 182.0,
+      "sav_ovsz": 25.6,
+      "javitott_cm": 191.1,
+      "also": 168.6,
+      "felso": 242.0
      },
      {
       "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": 162.0,
-      "sav_ovsz": 31.2,
-      "javitott_cm": 196.0,
-      "also": 178.6,
-      "felso": 275.2
+      "ovsz_cm": 180.0,
+      "sav_ovsz": 26.8,
+      "javitott_cm": 189.8,
+      "also": 167.3,
+      "felso": 240.7
      },
      {
       "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": 157.0,
-      "sav_ovsz": 31.8,
-      "javitott_cm": 196.6,
-      "also": 179.2,
-      "felso": 275.8
+      "ovsz_cm": 178.0,
+      "sav_ovsz": 28.1,
+      "javitott_cm": 188.6,
+      "also": 166.1,
+      "felso": 239.5
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": 154.0,
-      "sav_ovsz": 32.4,
-      "javitott_cm": 197.0,
-      "also": 179.6,
-      "felso": 276.2
+      "ovsz_cm": 177.0,
+      "sav_ovsz": 29.3,
+      "javitott_cm": 188.4,
+      "also": 165.9,
+      "felso": 239.3
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": 150.0,
-      "sav_ovsz": 33.0,
-      "javitott_cm": 196.4,
-      "also": 179.0,
-      "felso": 275.6
+      "ovsz_cm": 175.0,
+      "sav_ovsz": 30.5,
+      "javitott_cm": 187.9,
+      "also": 165.4,
+      "felso": 238.8
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": 148.0,
-      "sav_ovsz": 34.1,
-      "javitott_cm": 195.3,
-      "also": 177.9,
-      "felso": 274.5
+      "ovsz_cm": 173.0,
+      "sav_ovsz": 31.2,
+      "javitott_cm": 187.7,
+      "also": 170.3,
+      "felso": 266.9
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": 145.0,
-      "sav_ovsz": 35.1,
-      "javitott_cm": 193.0,
-      "also": 175.6,
-      "felso": 272.2
+      "ovsz_cm": 172.0,
+      "sav_ovsz": 31.8,
+      "javitott_cm": 188.2,
+      "also": 170.8,
+      "felso": 267.4
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": 145.0,
-      "sav_ovsz": 36.2,
-      "javitott_cm": 190.3,
-      "also": 172.9,
-      "felso": 269.5
+      "ovsz_cm": 171.0,
+      "sav_ovsz": 32.4,
+      "javitott_cm": 188.7,
+      "also": 171.3,
+      "felso": 267.9
      },
      {
       "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": 143.0,
+      "ovsz_cm": 170.0,
+      "sav_ovsz": 33.0,
+      "javitott_cm": 188.9,
+      "also": 171.5,
+      "felso": 268.1
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": 170.0,
+      "sav_ovsz": 34.1,
+      "javitott_cm": 189.1,
+      "also": 171.7,
+      "felso": 268.3
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": 169.0,
+      "sav_ovsz": 35.1,
+      "javitott_cm": 187.8,
+      "also": 170.4,
+      "felso": 267.0
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": 168.0,
+      "sav_ovsz": 36.2,
+      "javitott_cm": 185.9,
+      "also": 168.5,
+      "felso": 265.1
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": 168.0,
       "sav_ovsz": 37.2,
-      "javitott_cm": 187.2,
-      "also": 169.8,
-      "felso": 266.4
+      "javitott_cm": 185.1,
+      "also": 167.7,
+      "felso": 264.3
      }
     ]
    },
    "Szolnok": {
     "allapot": "ovsz_jobb",
-    "kiadas_db": 100,
+    "kiadas_db": 101,
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 76,
+       "n": 77,
        "perz_cm": 13.5,
        "ovsz_cm": 5.2,
        "lap_cm": 5.2
       },
       "24-48": {
-       "n": 71,
-       "perz_cm": 37.1,
-       "ovsz_cm": 11.5,
-       "lap_cm": 11.5
+       "n": 72,
+       "perz_cm": 37.2,
+       "ovsz_cm": 11.6,
+       "lap_cm": 11.6
       },
       "48-96": {
-       "n": 131,
-       "perz_cm": 52.8,
-       "ovsz_cm": 36.1,
-       "lap_cm": 36.1
+       "n": 133,
+       "perz_cm": 56.1,
+       "ovsz_cm": 35.9,
+       "lap_cm": 35.9
       },
       "96-200": {
-       "n": 116,
-       "perz_cm": 55.9,
-       "ovsz_cm": 43.5,
-       "lap_cm": 43.5
+       "n": 118,
+       "perz_cm": 60.5,
+       "ovsz_cm": 48.2,
+       "lap_cm": 48.2
       }
      },
-     "n": 394,
-     "rmse_perz_cm": 46.1,
-     "rmse_ovsz_cm": 32.0,
-     "rmse_lap_cm": 32.0
+     "n": 400,
+     "rmse_perz_cm": 49.1,
+     "rmse_ovsz_cm": 33.8,
+     "rmse_lap_cm": 33.8
     },
-    "par_db": 2313,
+    "par_db": 2319,
     "teszt_tol": "2026-12-04 12:00:00",
-    "rmse_ovsz_cm": 31.3,
-    "rmse_javitott_cm": 36.7,
-    "ovsz_sav_lefedettseg": 0.87,
+    "rmse_ovsz_cm": 33.1,
+    "rmse_javitott_cm": 38.6,
+    "ovsz_sav_lefedettseg": 0.86,
     "tanult_sav": {
      "0-24": [
-      -5.6,
-      3.2
+      -5.3,
+      3.1
      ],
      "24-48": [
-      -7.0,
-      15.2
+      -8.5,
+      15.0
      ],
      "48-96": [
       -12.0,
-      36.2
+      35.0
      ],
      "96-200": [
       -15.0,
-      59.1
+      81.5
      ]
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": -47.0,
-      "sav_ovsz": 2.4,
-      "javitott_cm": -47.0,
-      "also": -52.6,
-      "felso": -43.8
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": -32.0,
-      "sav_ovsz": 4.7,
-      "javitott_cm": -32.0,
-      "also": -37.6,
-      "felso": -28.8
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": -24.0,
-      "sav_ovsz": 7.1,
-      "javitott_cm": -24.0,
-      "also": -29.6,
-      "felso": -20.8
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": -11.0,
-      "sav_ovsz": 9.4,
-      "javitott_cm": -11.0,
-      "also": -16.6,
-      "felso": -7.8
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": 5.0,
-      "sav_ovsz": 11.3,
-      "javitott_cm": 5.0,
-      "also": -2.0,
-      "felso": 20.2
+      "ovsz_cm": -13.0,
+      "sav_ovsz": 2.4,
+      "javitott_cm": -13.0,
+      "also": -18.3,
+      "felso": -9.9
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": 23.0,
-      "sav_ovsz": 13.2,
-      "javitott_cm": 23.0,
-      "also": 16.0,
-      "felso": 38.2
+      "ovsz_cm": 3.0,
+      "sav_ovsz": 4.7,
+      "javitott_cm": 3.0,
+      "also": -2.3,
+      "felso": 6.1
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": 42.0,
-      "sav_ovsz": 15.1,
-      "javitott_cm": 42.0,
-      "also": 35.0,
-      "felso": 57.2
+      "ovsz_cm": 26.0,
+      "sav_ovsz": 7.1,
+      "javitott_cm": 26.0,
+      "also": 20.7,
+      "felso": 29.1
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": 61.0,
-      "sav_ovsz": 17.1,
-      "javitott_cm": 61.0,
-      "also": 54.0,
-      "felso": 76.2
+      "ovsz_cm": 50.0,
+      "sav_ovsz": 9.4,
+      "javitott_cm": 50.0,
+      "also": 44.7,
+      "felso": 53.1
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": 78.0,
-      "sav_ovsz": 18.5,
-      "javitott_cm": 78.0,
-      "also": 66.0,
-      "felso": 114.2
+      "ovsz_cm": 72.0,
+      "sav_ovsz": 11.3,
+      "javitott_cm": 72.0,
+      "also": 63.5,
+      "felso": 87.0
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": 93.0,
-      "sav_ovsz": 20.0,
-      "javitott_cm": 93.0,
-      "also": 81.0,
-      "felso": 129.2
+      "ovsz_cm": 90.0,
+      "sav_ovsz": 13.2,
+      "javitott_cm": 90.0,
+      "also": 81.5,
+      "felso": 105.0
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": 104.0,
-      "sav_ovsz": 21.5,
-      "javitott_cm": 104.0,
-      "also": 92.0,
-      "felso": 140.2
+      "ovsz_cm": 107.0,
+      "sav_ovsz": 15.1,
+      "javitott_cm": 107.0,
+      "also": 98.5,
+      "felso": 122.0
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": 118.0,
-      "sav_ovsz": 23.0,
-      "javitott_cm": 118.0,
-      "also": 106.0,
-      "felso": 154.2
+      "ovsz_cm": 126.0,
+      "sav_ovsz": 17.1,
+      "javitott_cm": 126.0,
+      "also": 117.5,
+      "felso": 141.0
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": 131.0,
-      "sav_ovsz": 23.9,
-      "javitott_cm": 131.0,
-      "also": 119.0,
-      "felso": 167.2
+      "ovsz_cm": 143.0,
+      "sav_ovsz": 18.5,
+      "javitott_cm": 143.0,
+      "also": 131.0,
+      "felso": 178.0
      },
      {
       "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": 143.0,
-      "sav_ovsz": 24.9,
-      "javitott_cm": 143.0,
-      "also": 131.0,
-      "felso": 179.2
+      "ovsz_cm": 157.0,
+      "sav_ovsz": 20.0,
+      "javitott_cm": 157.0,
+      "also": 145.0,
+      "felso": 192.0
      },
      {
       "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": 151.0,
-      "sav_ovsz": 25.8,
-      "javitott_cm": 151.0,
-      "also": 139.0,
-      "felso": 187.2
+      "ovsz_cm": 173.0,
+      "sav_ovsz": 21.5,
+      "javitott_cm": 173.0,
+      "also": 161.0,
+      "felso": 208.0
      },
      {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": 162.0,
-      "sav_ovsz": 26.8,
-      "javitott_cm": 162.0,
-      "also": 150.0,
-      "felso": 198.2
+      "ovsz_cm": 187.0,
+      "sav_ovsz": 23.0,
+      "javitott_cm": 187.0,
+      "also": 175.0,
+      "felso": 222.0
      },
      {
       "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": 170.0,
-      "sav_ovsz": 28.0,
-      "javitott_cm": 170.0,
-      "also": 155.0,
-      "felso": 229.1
+      "ovsz_cm": 198.0,
+      "sav_ovsz": 23.9,
+      "javitott_cm": 198.0,
+      "also": 186.0,
+      "felso": 233.0
      },
      {
       "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": 175.0,
-      "sav_ovsz": 29.3,
-      "javitott_cm": 175.0,
-      "also": 160.0,
-      "felso": 234.1
+      "ovsz_cm": 208.0,
+      "sav_ovsz": 24.9,
+      "javitott_cm": 208.0,
+      "also": 196.0,
+      "felso": 243.0
      },
      {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": 179.0,
-      "sav_ovsz": 30.5,
-      "javitott_cm": 179.0,
-      "also": 164.0,
-      "felso": 238.1
+      "ovsz_cm": 217.0,
+      "sav_ovsz": 25.8,
+      "javitott_cm": 217.0,
+      "also": 205.0,
+      "felso": 252.0
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": 183.0,
-      "sav_ovsz": 31.7,
-      "javitott_cm": 183.0,
-      "also": 168.0,
-      "felso": 242.1
+      "ovsz_cm": 224.0,
+      "sav_ovsz": 26.8,
+      "javitott_cm": 224.0,
+      "also": 212.0,
+      "felso": 259.0
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": 185.0,
-      "sav_ovsz": 33.4,
-      "javitott_cm": 185.0,
-      "also": 170.0,
-      "felso": 244.1
+      "ovsz_cm": 229.0,
+      "sav_ovsz": 28.0,
+      "javitott_cm": 229.0,
+      "also": 214.0,
+      "felso": 310.5
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": 186.0,
-      "sav_ovsz": 35.1,
-      "javitott_cm": 186.0,
-      "also": 171.0,
-      "felso": 245.1
+      "ovsz_cm": 233.0,
+      "sav_ovsz": 29.3,
+      "javitott_cm": 233.0,
+      "also": 218.0,
+      "felso": 314.5
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": 183.0,
-      "sav_ovsz": 36.9,
-      "javitott_cm": 183.0,
-      "also": 168.0,
-      "felso": 242.1
+      "ovsz_cm": 236.0,
+      "sav_ovsz": 30.5,
+      "javitott_cm": 236.0,
+      "also": 221.0,
+      "felso": 317.5
      },
      {
       "ido": "2026-12-29 06:00:00",
-      "ovsz_cm": 179.0,
+      "ovsz_cm": 238.0,
+      "sav_ovsz": 31.7,
+      "javitott_cm": 238.0,
+      "also": 223.0,
+      "felso": 319.5
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
+      "ovsz_cm": 237.0,
+      "sav_ovsz": 33.4,
+      "javitott_cm": 237.0,
+      "also": 222.0,
+      "felso": 318.5
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": 234.0,
+      "sav_ovsz": 35.1,
+      "javitott_cm": 234.0,
+      "also": 219.0,
+      "felso": 315.5
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": 230.0,
+      "sav_ovsz": 36.9,
+      "javitott_cm": 230.0,
+      "also": 215.0,
+      "felso": 311.5
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": 225.0,
       "sav_ovsz": 38.6,
-      "javitott_cm": 179.0,
-      "also": 164.0,
-      "felso": 238.1
+      "javitott_cm": 225.0,
+      "also": 210.0,
+      "felso": 306.5
      }
     ]
    },
@@ -3920,203 +3940,203 @@
     },
     "pontok": [
      {
-      "ido": "2026-12-23 12:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 1.3,
-      "javitott_cm": 138.7,
-      "also": 135.9,
-      "felso": 143.5
-     },
-     {
-      "ido": "2026-12-23 18:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 2.6,
-      "javitott_cm": 138.3,
-      "also": 135.5,
-      "felso": 143.1
-     },
-     {
-      "ido": "2026-12-24 00:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 3.9,
-      "javitott_cm": 138.3,
-      "also": 135.5,
-      "felso": 143.1
-     },
-     {
-      "ido": "2026-12-24 06:00:00",
-      "ovsz_cm": 138.0,
-      "sav_ovsz": 5.2,
-      "javitott_cm": 138.5,
-      "also": 135.7,
-      "felso": 143.3
-     },
-     {
       "ido": "2026-12-24 12:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 7.1,
-      "javitott_cm": 138.9,
-      "also": 130.6,
-      "felso": 145.1
+      "ovsz_cm": 138.0,
+      "sav_ovsz": 1.3,
+      "javitott_cm": 137.7,
+      "also": 134.9,
+      "felso": 142.5
      },
      {
       "ido": "2026-12-24 18:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 9.0,
-      "javitott_cm": 138.9,
-      "also": 130.6,
-      "felso": 145.1
+      "ovsz_cm": 138.0,
+      "sav_ovsz": 2.6,
+      "javitott_cm": 137.3,
+      "also": 134.5,
+      "felso": 142.1
      },
      {
       "ido": "2026-12-25 00:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 10.9,
-      "javitott_cm": 138.8,
-      "also": 130.5,
-      "felso": 145.0
+      "ovsz_cm": 138.0,
+      "sav_ovsz": 3.9,
+      "javitott_cm": 137.3,
+      "also": 134.5,
+      "felso": 142.1
      },
      {
       "ido": "2026-12-25 06:00:00",
-      "ovsz_cm": 139.0,
-      "sav_ovsz": 12.7,
-      "javitott_cm": 138.6,
-      "also": 130.3,
-      "felso": 144.8
+      "ovsz_cm": 137.0,
+      "sav_ovsz": 5.2,
+      "javitott_cm": 137.5,
+      "also": 134.7,
+      "felso": 142.3
      },
      {
       "ido": "2026-12-25 12:00:00",
-      "ovsz_cm": 140.0,
-      "sav_ovsz": 15.2,
-      "javitott_cm": 139.2,
-      "also": 120.5,
-      "felso": 151.0
+      "ovsz_cm": 138.0,
+      "sav_ovsz": 7.1,
+      "javitott_cm": 137.9,
+      "also": 129.6,
+      "felso": 144.1
      },
      {
       "ido": "2026-12-25 18:00:00",
-      "ovsz_cm": 142.0,
-      "sav_ovsz": 17.7,
-      "javitott_cm": 140.6,
-      "also": 121.9,
-      "felso": 152.4
+      "ovsz_cm": 139.0,
+      "sav_ovsz": 9.0,
+      "javitott_cm": 138.0,
+      "also": 129.7,
+      "felso": 144.2
      },
      {
       "ido": "2026-12-26 00:00:00",
-      "ovsz_cm": 146.0,
-      "sav_ovsz": 20.2,
-      "javitott_cm": 143.0,
-      "also": 124.3,
-      "felso": 154.8
+      "ovsz_cm": 143.0,
+      "sav_ovsz": 10.9,
+      "javitott_cm": 137.7,
+      "also": 129.4,
+      "felso": 143.9
      },
      {
       "ido": "2026-12-26 06:00:00",
-      "ovsz_cm": 151.0,
-      "sav_ovsz": 22.6,
-      "javitott_cm": 144.6,
-      "also": 125.9,
-      "felso": 156.4
+      "ovsz_cm": 148.0,
+      "sav_ovsz": 12.7,
+      "javitott_cm": 139.1,
+      "also": 130.8,
+      "felso": 145.3
      },
      {
       "ido": "2026-12-26 12:00:00",
-      "ovsz_cm": 157.0,
-      "sav_ovsz": 24.3,
-      "javitott_cm": 143.6,
-      "also": 124.9,
-      "felso": 155.4
+      "ovsz_cm": 156.0,
+      "sav_ovsz": 15.2,
+      "javitott_cm": 144.1,
+      "also": 125.4,
+      "felso": 155.9
      },
      {
       "ido": "2026-12-26 18:00:00",
-      "ovsz_cm": 163.0,
-      "sav_ovsz": 26.0,
-      "javitott_cm": 141.5,
-      "also": 122.8,
-      "felso": 153.3
+      "ovsz_cm": 164.0,
+      "sav_ovsz": 17.7,
+      "javitott_cm": 142.1,
+      "also": 123.4,
+      "felso": 153.9
      },
      {
       "ido": "2026-12-27 00:00:00",
-      "ovsz_cm": 167.0,
-      "sav_ovsz": 27.7,
-      "javitott_cm": 140.8,
-      "also": 122.1,
-      "felso": 152.6
+      "ovsz_cm": 170.0,
+      "sav_ovsz": 20.2,
+      "javitott_cm": 137.9,
+      "also": 119.2,
+      "felso": 149.7
      },
      {
       "ido": "2026-12-27 06:00:00",
-      "ovsz_cm": 169.0,
-      "sav_ovsz": 29.3,
+      "ovsz_cm": 173.0,
+      "sav_ovsz": 22.6,
+      "javitott_cm": 138.1,
+      "also": 119.4,
+      "felso": 149.9
+     },
+     {
+      "ido": "2026-12-27 12:00:00",
+      "ovsz_cm": 175.0,
+      "sav_ovsz": 24.3,
+      "javitott_cm": 139.3,
+      "also": 120.6,
+      "felso": 151.1
+     },
+     {
+      "ido": "2026-12-27 18:00:00",
+      "ovsz_cm": 175.0,
+      "sav_ovsz": 26.0,
       "javitott_cm": 140.5,
       "also": 121.8,
       "felso": 152.3
      },
      {
-      "ido": "2026-12-27 12:00:00",
-      "ovsz_cm": 170.0,
-      "sav_ovsz": 30.2,
-      "javitott_cm": 140.0,
-      "also": 124.6,
-      "felso": 144.3
-     },
-     {
-      "ido": "2026-12-27 18:00:00",
-      "ovsz_cm": 169.0,
-      "sav_ovsz": 31.1,
-      "javitott_cm": 138.7,
-      "also": 123.3,
-      "felso": 143.0
-     },
-     {
       "ido": "2026-12-28 00:00:00",
-      "ovsz_cm": 167.0,
-      "sav_ovsz": 32.0,
-      "javitott_cm": 137.2,
-      "also": 121.8,
-      "felso": 141.5
+      "ovsz_cm": 173.0,
+      "sav_ovsz": 27.7,
+      "javitott_cm": 140.9,
+      "also": 122.2,
+      "felso": 152.7
      },
      {
       "ido": "2026-12-28 06:00:00",
-      "ovsz_cm": 163.0,
-      "sav_ovsz": 33.0,
-      "javitott_cm": 136.6,
-      "also": 121.2,
-      "felso": 140.9
+      "ovsz_cm": 169.0,
+      "sav_ovsz": 29.3,
+      "javitott_cm": 139.7,
+      "also": 121.0,
+      "felso": 151.5
      },
      {
       "ido": "2026-12-28 12:00:00",
-      "ovsz_cm": 159.0,
-      "sav_ovsz": 33.7,
-      "javitott_cm": 137.9,
-      "also": 122.5,
-      "felso": 142.2
+      "ovsz_cm": 165.0,
+      "sav_ovsz": 30.2,
+      "javitott_cm": 138.1,
+      "also": 122.7,
+      "felso": 142.4
      },
      {
       "ido": "2026-12-28 18:00:00",
-      "ovsz_cm": 154.0,
-      "sav_ovsz": 34.5,
-      "javitott_cm": 141.3,
-      "also": 125.9,
-      "felso": 145.6
+      "ovsz_cm": 160.0,
+      "sav_ovsz": 31.1,
+      "javitott_cm": 137.5,
+      "also": 122.1,
+      "felso": 141.8
      },
      {
       "ido": "2026-12-29 00:00:00",
-      "ovsz_cm": 150.0,
-      "sav_ovsz": 35.3,
-      "javitott_cm": 143.7,
-      "also": 128.3,
-      "felso": 148.0
+      "ovsz_cm": 155.0,
+      "sav_ovsz": 32.0,
+      "javitott_cm": 138.8,
+      "also": 123.4,
+      "felso": 143.1
      },
      {
       "ido": "2026-12-29 06:00:00",
+      "ovsz_cm": 150.0,
+      "sav_ovsz": 33.0,
+      "javitott_cm": 141.0,
+      "also": 125.6,
+      "felso": 145.3
+     },
+     {
+      "ido": "2026-12-29 12:00:00",
       "ovsz_cm": 146.0,
+      "sav_ovsz": 33.7,
+      "javitott_cm": 141.9,
+      "also": 126.5,
+      "felso": 146.2
+     },
+     {
+      "ido": "2026-12-29 18:00:00",
+      "ovsz_cm": 143.0,
+      "sav_ovsz": 34.5,
+      "javitott_cm": 141.5,
+      "also": 126.1,
+      "felso": 145.8
+     },
+     {
+      "ido": "2026-12-30 00:00:00",
+      "ovsz_cm": 140.0,
+      "sav_ovsz": 35.3,
+      "javitott_cm": 140.2,
+      "also": 124.8,
+      "felso": 144.5
+     },
+     {
+      "ido": "2026-12-30 06:00:00",
+      "ovsz_cm": 137.0,
       "sav_ovsz": 36.1,
-      "javitott_cm": 144.2,
-      "also": 128.8,
-      "felso": 148.5
+      "javitott_cm": 138.3,
+      "also": 122.9,
+      "felso": 142.6
      }
     ]
    }
   },
-  "kiadas_db": 100,
-  "merokiadas_db": 700,
-  "par_db": 14116
+  "kiadas_db": 101,
+  "merokiadas_db": 707,
+  "par_db": 14146
  },
  "szerkezet": {
   "nap": "2026-12-23",
@@ -5625,5 +5645,5 @@
    "eso_napok": 14
   }
  },
- "futasido_s": 63
+ "futasido_s": 52
 }
