@@ -4998,7 +4998,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T21:34:32Z",
+    "keszult": "2026-12-24T22:04:30Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7928,7 +7928,7 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T18:34:37+00:00",
+    "futas_utc": "2026-12-24T22:04:31+00:00",
     "adat_ido": "2026-12-24 19",
     "allomas": 136,
     "fagyott_10cm": 0,
@@ -7936,14 +7936,6 @@
     "arany_10cm": 0.0,
     "legmelyebb": null,
     "leghidegebb": [
-      {
-        "nev": "Sződ",
-        "ido": "2026-12-24 13",
-        "t10": 3.8,
-        "t20": 4.4,
-        "fagy_cm": null,
-        "min10_24h": 3.5
-      },
       {
         "nev": "Nagybajom",
         "ido": "2026-12-24 10",
@@ -7953,55 +7945,63 @@
         "min10_24h": 4.0
       },
       {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-24 19",
+        "t10": 4.3,
+        "t20": 4.8,
+        "fagy_cm": null,
+        "min10_24h": 3.7
+      },
+      {
+        "nev": "Sződ",
+        "ido": "2026-12-24 19",
+        "t10": 4.6,
+        "t20": 4.7,
+        "fagy_cm": null,
+        "min10_24h": 3.5
+      },
+      {
+        "nev": "Olaszfalu",
+        "ido": "2026-12-24 19",
+        "t10": 4.6,
+        "t20": 4.6,
+        "fagy_cm": null,
+        "min10_24h": 3.7
+      },
+      {
         "nev": "Kartal",
-        "ido": "2026-12-24 13",
-        "t10": 4.1,
-        "t20": 4.4,
+        "ido": "2026-12-24 19",
+        "t10": 4.7,
+        "t20": 4.9,
         "fagy_cm": null,
         "min10_24h": 3.0
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-24 13",
-        "t10": 4.2,
-        "t20": 4.7,
-        "fagy_cm": null,
-        "min10_24h": 3.7
-      },
-      {
-        "nev": "Tököl",
-        "ido": "2026-12-24 13",
-        "t10": 4.3,
-        "t20": 4.9,
-        "fagy_cm": null,
-        "min10_24h": 3.6
-      },
-      {
-        "nev": "Olaszfalu",
-        "ido": "2026-12-24 13",
-        "t10": 4.4,
-        "t20": 4.4,
-        "fagy_cm": null,
-        "min10_24h": 3.7
-      },
-      {
         "nev": "Mencshely",
-        "ido": "2026-12-24 13",
-        "t10": 4.5,
-        "t20": 5.1,
+        "ido": "2026-12-24 17",
+        "t10": 4.8,
+        "t20": 5.2,
+        "fagy_cm": null,
+        "min10_24h": 4.3
+      },
+      {
+        "nev": "Bodony",
+        "ido": "2026-12-24 19",
+        "t10": 4.8,
+        "t20": 5.0,
         "fagy_cm": null,
         "min10_24h": 4.3
       },
       {
         "nev": "Üllő",
-        "ido": "2026-12-24 13",
-        "t10": 4.5,
+        "ido": "2026-12-24 19",
+        "t10": 4.9,
         "t20": 5.2,
         "fagy_cm": null,
         "min10_24h": 4.5
       }
     ],
-    "median_t10": 5.8,
+    "median_t10": 5.9,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
@@ -8009,7 +8009,7 @@
       },
       "fagymentes": {
         "esemeny": 730,
-        "arany_median": 0.76
+        "arany_median": 0.758
       },
       "szabaly": {
         "rogzites": "2026-12-05",
