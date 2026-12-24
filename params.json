@@ -4998,7 +4998,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T18:04:37Z",
+    "keszult": "2026-12-24T18:34:35Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7894,8 +7894,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T15:04:43+00:00",
-    "adat_ido": "2026-12-24 15",
+    "futas_utc": "2026-12-24T18:34:37+00:00",
+    "adat_ido": "2026-12-24 19",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -7911,28 +7911,12 @@
         "min10_24h": 3.5
       },
       {
-        "nev": "Csongrád",
-        "ido": "2026-12-24 13",
-        "t10": 3.9,
-        "t20": 5.0,
-        "fagy_cm": null,
-        "min10_24h": 3.7
-      },
-      {
         "nev": "Nagybajom",
         "ido": "2026-12-24 10",
         "t10": 4.0,
         "t20": 5.0,
         "fagy_cm": null,
         "min10_24h": 4.0
-      },
-      {
-        "nev": "Battonya",
-        "ido": "2026-12-24 13",
-        "t10": 4.1,
-        "t20": 5.5,
-        "fagy_cm": null,
-        "min10_24h": 3.9
       },
       {
         "nev": "Kartal",
@@ -7965,9 +7949,25 @@
         "t20": 4.4,
         "fagy_cm": null,
         "min10_24h": 3.7
+      },
+      {
+        "nev": "Mencshely",
+        "ido": "2026-12-24 13",
+        "t10": 4.5,
+        "t20": 5.1,
+        "fagy_cm": null,
+        "min10_24h": 4.3
+      },
+      {
+        "nev": "Üllő",
+        "ido": "2026-12-24 13",
+        "t10": 4.5,
+        "t20": 5.2,
+        "fagy_cm": null,
+        "min10_24h": 4.5
       }
     ],
-    "median_t10": 5.5,
+    "median_t10": 5.8,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
