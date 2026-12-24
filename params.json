@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-24T01:55:39+00:00",
+    "lekerve": "2026-12-24T02:01:55+00:00",
     "datum": "2026-12-23",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -5001,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-24T01:55:45Z",
+    "keszult": "2026-12-24T02:01:59Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -5009,7 +5009,7 @@
     "hibak": []
   },
   "beszivargas": {
-    "futas_utc": "2026-12-24T01:55:46+00:00",
+    "futas_utc": "2026-12-24T02:02:00+00:00",
     "adat_eddig": "2026-12-24 01",
     "ablak": [
       "2026-12-14",
@@ -7686,7 +7686,7 @@
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
   },
   "hodtavak": {
-    "futas_utc": "2026-12-24T01:57:08+00:00",
+    "futas_utc": "2026-12-24T02:02:32+00:00",
     "forras": "https://forest.equora.institute/adat/hodtavak.json",
     "modszer": "https://forest.equora.institute/modszer/#hodtavak",
     "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
@@ -7820,7 +7820,7 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T01:56:48+00:00",
+    "futas_utc": "2026-12-24T02:02:25+00:00",
     "adat_ido": "2026-12-24 01",
     "allomas": 136,
     "fagyott_10cm": 0,
