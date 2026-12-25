@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-25T03:36:33+00:00",
+    "lekerve": "2026-12-25T04:06:49+00:00",
     "datum": "2026-12-24",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3835,7 +3835,7 @@
       },
       {
         "nev": "Csót-4",
-        "cm": 387.5,
+        "cm": 388.0,
         "lat": 47.3556829949672,
         "lon": 17.6371868159393,
         "terkep_xy": [
@@ -3875,7 +3875,7 @@
       },
       {
         "nev": "Kup-2",
-        "cm": 329.5,
+        "cm": 329.0,
         "lat": 47.251231191448,
         "lon": 17.4745767220833,
         "terkep_xy": [
@@ -3885,7 +3885,7 @@
       },
       {
         "nev": "Darvas",
-        "cm": 320.0,
+        "cm": 320.5,
         "lat": 47.0872160672144,
         "lon": 21.3399638839532,
         "terkep_xy": [
@@ -3994,13 +3994,13 @@
         ]
       },
       {
-        "nev": "Prügy",
+        "nev": "Tiszadob",
         "cm": 152.0,
-        "lat": 48.0805033165927,
-        "lon": 21.2478269166859,
+        "lat": 48.0000248283835,
+        "lon": 21.1621448622796,
         "terkep_xy": [
-          759.7,
-          105.9
+          747.1,
+          123.4
         ]
       },
       {
@@ -5001,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-25T03:36:37Z",
+    "keszult": "2026-12-25T04:06:53Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7983,7 +7983,7 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-25T01:06:45+00:00",
+    "futas_utc": "2026-12-25T04:06:54+00:00",
     "adat_ido": "2026-12-25 01",
     "allomas": 136,
     "fagyott_10cm": 0,
@@ -8000,63 +8000,63 @@
         "min10_24h": 4.0
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-24 19",
+        "nev": "Sződ",
+        "ido": "2026-12-25 01",
         "t10": 4.3,
         "t20": 4.8,
-        "fagy_cm": null,
-        "min10_24h": 3.7
-      },
-      {
-        "nev": "Kapoly",
-        "ido": "2026-12-25 01",
-        "t10": 4.5,
-        "t20": 5.4,
-        "fagy_cm": null,
-        "min10_24h": 4.5
-      },
-      {
-        "nev": "Sződ",
-        "ido": "2026-12-24 19",
-        "t10": 4.6,
-        "t20": 4.7,
         "fagy_cm": null,
         "min10_24h": 3.5
       },
       {
+        "nev": "Mencshely",
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
+        "t20": 5.1,
+        "fagy_cm": null,
+        "min10_24h": 4.3
+      },
+      {
+        "nev": "Kőszegdoroszló",
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
+        "t20": 4.9,
+        "fagy_cm": null,
+        "min10_24h": 4.3
+      },
+      {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
+        "t20": 4.7,
+        "fagy_cm": null,
+        "min10_24h": 3.7
+      },
+      {
+        "nev": "Tököl",
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
+        "t20": 5.2,
+        "fagy_cm": null,
+        "min10_24h": 3.6
+      },
+      {
         "nev": "Olaszfalu",
-        "ido": "2026-12-24 19",
-        "t10": 4.6,
-        "t20": 4.6,
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
+        "t20": 4.5,
         "fagy_cm": null,
         "min10_24h": 3.7
       },
       {
         "nev": "Kartal",
-        "ido": "2026-12-24 19",
-        "t10": 4.7,
+        "ido": "2026-12-25 01",
+        "t10": 4.3,
         "t20": 4.9,
         "fagy_cm": null,
         "min10_24h": 3.0
-      },
-      {
-        "nev": "Mencshely",
-        "ido": "2026-12-24 17",
-        "t10": 4.8,
-        "t20": 5.2,
-        "fagy_cm": null,
-        "min10_24h": 4.3
-      },
-      {
-        "nev": "Bodony",
-        "ido": "2026-12-24 19",
-        "t10": 4.8,
-        "t20": 5.0,
-        "fagy_cm": null,
-        "min10_24h": 4.3
       }
     ],
-    "median_t10": 5.8,
+    "median_t10": 5.7,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
