@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-25T07:36:19+00:00",
+    "lekerve": "2026-12-25T08:06:44+00:00",
     "datum": "2026-12-24",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3753,10 +3753,10 @@
     "sullyedes_cm": 137.0,
     "evek": 10,
     "datum": "2026-12-25",
-    "kut_db": 522,
-    "melyult": 499,
+    "kut_db": 513,
+    "melyult": 491,
     "emelkedett": 17,
-    "also_kvartilis": 83.0,
+    "also_kvartilis": 82.5,
     "felso_kvartilis": 204.0,
     "leginkabb": [
       {
@@ -3885,7 +3885,7 @@
       },
       {
         "nev": "Darvas",
-        "cm": 320.5,
+        "cm": 321.0,
         "lat": 47.0872160672144,
         "lon": 21.3399638839532,
         "terkep_xy": [
@@ -3985,7 +3985,7 @@
       },
       {
         "nev": "Vaja  (I)",
-        "cm": 166.0,
+        "cm": 165.5,
         "lat": 47.9963160993862,
         "lon": 22.1656428797911,
         "terkep_xy": [
@@ -4025,7 +4025,7 @@
       },
       {
         "nev": "Eger",
-        "cm": -4.0,
+        "cm": -4.5,
         "lat": 47.8946522620158,
         "lon": 20.3886224017715,
         "terkep_xy": [
@@ -4057,7 +4057,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 522 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 513 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -5001,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-25T07:36:24Z",
+    "keszult": "2026-12-25T08:06:50Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
