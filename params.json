@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-25T00:36:48+00:00",
+    "lekerve": "2026-12-25T01:06:39+00:00",
     "datum": "2026-12-24",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -5001,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-25T00:36:52Z",
+    "keszult": "2026-12-25T01:06:44Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7931,8 +7931,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-24T22:04:31+00:00",
-    "adat_ido": "2026-12-24 19",
+    "futas_utc": "2026-12-25T01:06:45+00:00",
+    "adat_ido": "2026-12-25 01",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -7954,6 +7954,14 @@
         "t20": 4.8,
         "fagy_cm": null,
         "min10_24h": 3.7
+      },
+      {
+        "nev": "Kapoly",
+        "ido": "2026-12-25 01",
+        "t10": 4.5,
+        "t20": 5.4,
+        "fagy_cm": null,
+        "min10_24h": 4.5
       },
       {
         "nev": "Sződ",
@@ -7994,17 +8002,9 @@
         "t20": 5.0,
         "fagy_cm": null,
         "min10_24h": 4.3
-      },
-      {
-        "nev": "Üllő",
-        "ido": "2026-12-24 19",
-        "t10": 4.9,
-        "t20": 5.2,
-        "fagy_cm": null,
-        "min10_24h": 4.5
       }
     ],
-    "median_t10": 5.9,
+    "median_t10": 5.8,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
