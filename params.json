@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-26T02:06:14+00:00",
+    "lekerve": "2026-12-26T02:36:32+00:00",
     "datum": "2026-12-25",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3994,13 +3994,13 @@
         ]
       },
       {
-        "nev": "Prügy",
+        "nev": "Tiszadob",
         "cm": 152.0,
-        "lat": 48.0805033165927,
-        "lon": 21.2478269166859,
+        "lat": 48.0000248283835,
+        "lon": 21.1621448622796,
         "terkep_xy": [
-          759.7,
-          105.9
+          747.1,
+          123.4
         ]
       },
       {
@@ -5001,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-26T02:06:19Z",
+    "keszult": "2026-12-26T02:36:37Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7936,7 +7936,7 @@
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
   },
   "hodtavak": {
-    "futas_utc": "2026-12-25T02:06:34+00:00",
+    "futas_utc": "2026-12-26T02:36:38+00:00",
     "forras": "https://forest.equora.institute/adat/hodtavak.json",
     "modszer": "https://forest.equora.institute/modszer/#hodtavak",
     "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
