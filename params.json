@@ -3994,13 +3994,13 @@
         ]
       },
       {
-        "nev": "Tiszadob",
+        "nev": "Prügy",
         "cm": 152.0,
-        "lat": 48.0000248283835,
-        "lon": 21.1621448622796,
+        "lat": 48.0805033165927,
+        "lon": 21.2478269166859,
         "terkep_xy": [
-          747.1,
-          123.4
+          759.7,
+          105.9
         ]
       },
       {
@@ -4080,7 +4080,7 @@
   },
   "hernad_hatarszelveny": {
     "ertek": null,
-    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
+    "hiba": "Az SHMÚ tábla 19 sort ad, várt legalább 20 — az oldal szerkezete megváltozhatott.",
     "provenance": "hianyzik",
     "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
   },
@@ -4997,7 +4997,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-26T05:37:00Z",
+    "keszult": "2026-12-26T06:07:05Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
