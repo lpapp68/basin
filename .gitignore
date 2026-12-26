@@ -1,0 +1,25 @@
+*.nc
+*.nc4
+imerg/
+_publish/
+hatar.geojson
+maszk_cache/
+.netrc*
+.cdsapirc*
+*.rtf
+__pycache__/
+.DS_Store
+archiv/log.txt
+data.json
+data.js
+grace/
+
+# Natural Earth folyoadatbazis: 7 MB, csak a folyok.py egyszeri futasahoz kell.
+# A kivagott vonalak a terkep.json-ben vannak, az megy a repoba.
+ne_rivers.geojson
+
+# A Worker sajat wrangler-konfigja; a node_modules nem kell
+utemezo/node_modules/
+utemezo/.wrangler/
+# Generált: ontozoviz.py --json, minden futásban újra előáll.
+duna.json
