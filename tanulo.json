@@ -1,632 +1,644 @@
 {
- "futas_utc": "2026-12-26T00:48:45+00:00",
+ "futas_utc": "2026-12-26T06:49:44+00:00",
  "jelleg": "az EQUORA Institute saját fejlesztésű tanuló algoritmusa; a lapra csak az eredmény kerül",
  "parolgas": {
-  "nap": "2026-12-24",
+  "nap": "2026-12-25",
   "allomasok": [
    {
     "nev": "Ádánd",
     "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.25,
-    "r_modell": 0.29,
+    "W": 1.01,
+    "r_mert": 0.66,
+    "r_modell": 0.69,
+    "r_nedves": 0.7,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.3,
+    "et_ref": 0.46
+   },
+   {
+    "nev": "Alsóvadász",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.18,
+    "r_modell": 0.37,
+    "r_nedves": 0.38,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.1,
+    "et_ref": 0.55
+   },
+   {
+    "nev": "Apaj",
+    "hatsag": false,
+    "W": 1.06,
+    "r_mert": 0.38,
+    "r_modell": 0.41,
+    "r_nedves": 0.49,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.2,
+    "et_ref": 0.52
+   },
+   {
+    "nev": "Bakonypéterd",
+    "hatsag": false,
+    "W": 1.06,
+    "r_mert": 0.42,
+    "r_modell": 0.41,
+    "r_nedves": 0.45,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.22,
+    "et_ref": 0.53
+   },
+   {
+    "nev": "Battonya",
+    "hatsag": false,
+    "W": 0.99,
+    "r_mert": 0.19,
+    "r_modell": 0.24,
+    "r_nedves": 0.22,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.11,
+    "et_ref": 0.61
+   },
+   {
+    "nev": "Békés",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.19,
+    "r_modell": 0.2,
+    "r_nedves": 0.24,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.12,
+    "et_ref": 0.6
+   },
+   {
+    "nev": "Bernecebaráti",
+    "hatsag": false,
+    "W": 0.88,
+    "r_mert": 0.29,
+    "r_modell": 0.54,
+    "r_nedves": 0.6,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.14,
+    "et_ref": 0.49
+   },
+   {
+    "nev": "Bodony",
+    "hatsag": false,
+    "W": 0.89,
+    "r_mert": 0.09,
+    "r_modell": 0.26,
+    "r_nedves": 0.31,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.05,
+    "et_ref": 0.57
+   },
+   {
+    "nev": "Bonyhád",
+    "hatsag": false,
+    "W": 0.99,
+    "r_mert": 0.41,
+    "r_modell": 0.34,
     "r_nedves": 0.34,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.23,
+    "et_ref": 0.56
+   },
+   {
+    "nev": "Borota",
+    "hatsag": false,
+    "W": 1.07,
+    "r_mert": 0.39,
+    "r_modell": 0.43,
+    "r_nedves": 0.49,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.2,
+    "et_ref": 0.52
+   },
+   {
+    "nev": "Bőny",
+    "hatsag": false,
+    "W": 1.09,
+    "r_mert": 0.51,
+    "r_modell": 0.65,
+    "r_nedves": 0.72,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.23,
+    "et_ref": 0.45
+   },
+   {
+    "nev": "Celldömölk",
+    "hatsag": false,
+    "W": 1.0,
+    "r_mert": 0.65,
+    "r_modell": 0.71,
+    "r_nedves": 0.72,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.29,
+    "et_ref": 0.44
+   },
+   {
+    "nev": "Cigánd",
+    "hatsag": false,
+    "W": 0.85,
+    "r_mert": 0.16,
+    "r_modell": 0.33,
+    "r_nedves": 0.34,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.09,
+    "et_ref": 0.56
+   },
+   {
+    "nev": "Csabacsűd",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.19,
+    "r_modell": 0.27,
+    "r_nedves": 0.31,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.11,
+    "et_ref": 0.57
+   },
+   {
+    "nev": "Csanádpalota",
+    "hatsag": false,
+    "W": 0.98,
+    "r_mert": 0.2,
+    "r_modell": 0.26,
+    "r_nedves": 0.24,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.12,
+    "et_ref": 0.6
+   },
+   {
+    "nev": "Csaroda",
+    "hatsag": false,
+    "W": 1.0,
+    "r_mert": 0.28,
+    "r_modell": 0.53,
+    "r_nedves": 0.56,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.14,
+    "et_ref": 0.5
+   },
+   {
+    "nev": "Csávoly",
+    "hatsag": false,
+    "W": 0.82,
+    "r_mert": 0.32,
+    "r_modell": 0.23,
+    "r_nedves": 0.34,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.18,
+    "et_ref": 0.56
+   },
+   {
+    "nev": "Csengele",
+    "hatsag": true,
+    "W": 0.17,
+    "r_mert": 0.22,
+    "r_modell": 0.34,
+    "r_nedves": 0.26,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.59
+   },
+   {
+    "nev": "Csókakő",
+    "hatsag": false,
+    "W": 1.2,
+    "r_mert": 0.56,
+    "r_modell": 0.62,
+    "r_nedves": 0.72,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.24,
+    "et_ref": 0.43
+   },
+   {
+    "nev": "Csolnok",
+    "hatsag": false,
+    "W": 1.03,
+    "r_mert": 0.26,
+    "r_modell": 0.52,
+    "r_nedves": 0.56,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.5
+   },
+   {
+    "nev": "Csólyospálos",
+    "hatsag": true,
+    "W": 0.82,
+    "r_mert": 0.24,
+    "r_modell": 0.3,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.14,
     "et_ref": 0.57
    },
    {
-    "nev": "Alsóvadász",
+    "nev": "Csongrád",
     "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.34,
-    "r_modell": 0.55,
-    "r_nedves": 0.61,
+    "W": 0.94,
+    "r_mert": 0.25,
+    "r_modell": 0.26,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.48
+    "et_act": 0.14,
+    "et_ref": 0.57
    },
    {
-    "nev": "Apaj",
+    "nev": "Dávod",
     "hatsag": false,
-    "W": 1.06,
-    "r_mert": 0.3,
+    "W": 1.04,
+    "r_mert": 0.32,
+    "r_modell": 0.27,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.18,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Demecser",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.14,
     "r_modell": 0.23,
-    "r_nedves": 0.4,
+    "r_nedves": 0.26,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.08,
+    "et_ref": 0.59
+   },
+   {
+    "nev": "Demjén",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.21,
+    "r_modell": 0.46,
+    "r_nedves": 0.49,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.11,
+    "et_ref": 0.52
+   },
+   {
+    "nev": "Deszk",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.31,
+    "r_modell": 0.29,
+    "r_nedves": 0.31,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.18,
+    "et_ref": 0.57
+   },
+   {
+    "nev": "Egyek",
+    "hatsag": false,
+    "W": 0.99,
+    "r_mert": 0.25,
+    "r_modell": 0.37,
+    "r_nedves": 0.45,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.53
+   },
+   {
+    "nev": "Előszállás",
+    "hatsag": false,
+    "W": 1.04,
+    "r_mert": 0.4,
+    "r_modell": 0.48,
+    "r_nedves": 0.49,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.21,
+    "et_ref": 0.52
+   },
+   {
+    "nev": "Enying",
+    "hatsag": false,
+    "W": 1.13,
+    "r_mert": 0.66,
+    "r_modell": 0.58,
+    "r_nedves": 0.67,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.31,
+    "et_ref": 0.47
+   },
+   {
+    "nev": "Fajsz",
+    "hatsag": false,
+    "W": 0.81,
+    "r_mert": 0.31,
+    "r_modell": 0.35,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.17,
     "et_ref": 0.55
    },
    {
-    "nev": "Bakonypéterd",
+    "nev": "Felsőszentmárton",
     "hatsag": false,
-    "W": 1.04,
-    "r_mert": 0.13,
-    "r_modell": 0.2,
-    "r_nedves": 0.24,
+    "W": 1.01,
+    "r_mert": 0.55,
+    "r_modell": 0.33,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.63
-   },
-   {
-    "nev": "Battonya",
-    "hatsag": false,
-    "W": 0.98,
-    "r_mert": 0.59,
-    "r_modell": 0.66,
-    "r_nedves": 0.63,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.28,
-    "et_ref": 0.47
-   },
-   {
-    "nev": "Békés",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.67,
-    "r_modell": 0.62,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.28,
-    "et_ref": 0.42
-   },
-   {
-    "nev": "Bernecebaráti",
-    "hatsag": false,
-    "W": 0.86,
-    "r_mert": 0.03,
-    "r_modell": 0.23,
-    "r_nedves": 0.24,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.02,
-    "et_ref": 0.63
-   },
-   {
-    "nev": "Bodony",
-    "hatsag": false,
-    "W": 0.89,
-    "r_mert": 0.16,
-    "r_modell": 0.43,
-    "r_nedves": 0.47,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.53
-   },
-   {
-    "nev": "Bonyhád",
-    "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.4,
-    "r_modell": 0.43,
-    "r_nedves": 0.47,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.21,
-    "et_ref": 0.53
-   },
-   {
-    "nev": "Borota",
-    "hatsag": false,
-    "W": 1.07,
-    "r_mert": 0.62,
-    "r_modell": 0.5,
-    "r_nedves": 0.63,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.47
-   },
-   {
-    "nev": "Bőny",
-    "hatsag": false,
-    "W": 1.07,
-    "r_mert": 0.06,
-    "r_modell": 0.17,
-    "r_nedves": 0.24,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.04,
-    "et_ref": 0.63
-   },
-   {
-    "nev": "Celldömölk",
-    "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.09,
-    "r_modell": 0.22,
-    "r_nedves": 0.24,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.05,
-    "et_ref": 0.63
-   },
-   {
-    "nev": "Cigánd",
-    "hatsag": false,
-    "W": 0.81,
-    "r_mert": 0.31,
-    "r_modell": 0.61,
-    "r_nedves": 0.53,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.51
-   },
-   {
-    "nev": "Csabacsűd",
-    "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.62,
-    "r_modell": 0.61,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.27,
-    "et_ref": 0.44
-   },
-   {
-    "nev": "Csanádpalota",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.58,
-    "r_modell": 0.68,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.26,
-    "et_ref": 0.44
-   },
-   {
-    "nev": "Csaroda",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.09,
-    "r_modell": 0.21,
-    "r_nedves": 0.25,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.05,
-    "et_ref": 0.61
-   },
-   {
-    "nev": "Csávoly",
-    "hatsag": false,
-    "W": 0.82,
-    "r_mert": 0.67,
-    "r_modell": 0.52,
-    "r_nedves": 0.59,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.33,
-    "et_ref": 0.49
-   },
-   {
-    "nev": "Csengele",
-    "hatsag": true,
-    "W": 0.16,
-    "r_mert": 0.72,
-    "r_modell": 0.79,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.33,
-    "et_ref": 0.45
-   },
-   {
-    "nev": "Csókakő",
-    "hatsag": false,
-    "W": 1.2,
-    "r_mert": 0.13,
-    "r_modell": 0.13,
-    "r_nedves": 0.31,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.58
-   },
-   {
-    "nev": "Csolnok",
-    "hatsag": false,
-    "W": 1.04,
-    "r_mert": 0.06,
-    "r_modell": 0.15,
-    "r_nedves": 0.25,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.04,
-    "et_ref": 0.61
-   },
-   {
-    "nev": "Csólyospálos",
-    "hatsag": true,
-    "W": 0.81,
-    "r_mert": 0.82,
-    "r_modell": 0.73,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.37,
-    "et_ref": 0.45
-   },
-   {
-    "nev": "Csongrád",
-    "hatsag": false,
-    "W": 0.93,
-    "r_mert": 0.63,
-    "r_modell": 0.58,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.28,
-    "et_ref": 0.45
-   },
-   {
-    "nev": "Dávod",
-    "hatsag": false,
-    "W": 1.05,
-    "r_mert": 0.69,
-    "r_modell": 0.51,
-    "r_nedves": 0.59,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.34,
-    "et_ref": 0.49
-   },
-   {
-    "nev": "Demecser",
-    "hatsag": false,
-    "W": 0.98,
-    "r_mert": 0.08,
-    "r_modell": 0.32,
-    "r_nedves": 0.37,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.05,
+    "et_act": 0.31,
     "et_ref": 0.56
    },
    {
-    "nev": "Demjén",
+    "nev": "Fényeslitke",
     "hatsag": false,
-    "W": 1.08,
-    "r_mert": 0.33,
-    "r_modell": 0.54,
-    "r_nedves": 0.63,
+    "W": 0.99,
+    "r_mert": 0.17,
+    "r_modell": 0.35,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.15,
-    "et_ref": 0.47
+    "et_act": 0.09,
+    "et_ref": 0.55
    },
    {
-    "nev": "Deszk",
-    "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.76,
-    "r_modell": 0.61,
-    "r_nedves": 0.65,
+    "nev": "Fülöpháza",
+    "hatsag": true,
+    "W": 1.02,
+    "r_mert": 0.25,
+    "r_modell": 0.41,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.34,
-    "et_ref": 0.45
+    "et_act": 0.14,
+    "et_ref": 0.54
    },
    {
-    "nev": "Előszállás",
+    "nev": "Gádoros",
+    "hatsag": false,
+    "W": 1.0,
+    "r_mert": 0.17,
+    "r_modell": 0.27,
+    "r_nedves": 0.26,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.1,
+    "et_ref": 0.59
+   },
+   {
+    "nev": "Gemzse",
+    "hatsag": false,
+    "W": 1.07,
+    "r_mert": 0.16,
+    "r_modell": 0.27,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.09,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Gödre",
+    "hatsag": false,
+    "W": 0.98,
+    "r_mert": 0.52,
+    "r_modell": 0.47,
+    "r_nedves": 0.49,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.27,
+    "et_ref": 0.52
+   },
+   {
+    "nev": "Görbeháza",
+    "hatsag": false,
+    "W": 1.05,
+    "r_mert": 0.19,
+    "r_modell": 0.34,
+    "r_nedves": 0.38,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.1,
+    "et_ref": 0.55
+   },
+   {
+    "nev": "Gyomaendrőd",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.2,
+    "r_modell": 0.33,
+    "r_nedves": 0.34,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.11,
+    "et_ref": 0.56
+   },
+   {
+    "nev": "Gyula",
+    "hatsag": false,
+    "W": 1.2,
+    "r_mert": 0.13,
+    "r_modell": 0.16,
+    "r_nedves": 0.21,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.08,
+    "et_ref": 0.62
+   },
+   {
+    "nev": "Hajdúböszörmény",
     "hatsag": false,
     "W": 1.04,
-    "r_mert": 0.21,
-    "r_modell": 0.29,
-    "r_nedves": 0.37,
+    "r_mert": 0.15,
+    "r_modell": 0.25,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.09,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Hajdúnánás",
+    "hatsag": false,
+    "W": 1.03,
+    "r_mert": 0.22,
+    "r_modell": 0.3,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.12,
     "et_ref": 0.56
    },
    {
-    "nev": "Enying",
+    "nev": "Harta",
     "hatsag": false,
-    "W": 1.12,
-    "r_mert": 0.24,
-    "r_modell": 0.16,
-    "r_nedves": 0.31,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.14,
-    "et_ref": 0.58
-   },
-   {
-    "nev": "Fajsz",
-    "hatsag": false,
-    "W": 0.8,
-    "r_mert": 0.5,
-    "r_modell": 0.64,
-    "r_nedves": 0.56,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.25,
-    "et_ref": 0.5
-   },
-   {
-    "nev": "Felsőszentmárton",
-    "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.53,
-    "r_modell": 0.36,
-    "r_nedves": 0.43,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.54
-   },
-   {
-    "nev": "Fényeslitke",
-    "hatsag": false,
-    "W": 0.95,
-    "r_mert": 0.13,
-    "r_modell": 0.27,
-    "r_nedves": 0.31,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.58
-   },
-   {
-    "nev": "Fülöpháza",
-    "hatsag": true,
-    "W": 1.03,
-    "r_mert": 0.34,
-    "r_modell": 0.47,
-    "r_nedves": 0.53,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.51
-   },
-   {
-    "nev": "Gádoros",
-    "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.57,
-    "r_modell": 0.67,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.25,
-    "et_ref": 0.44
-   },
-   {
-    "nev": "Gemzse",
-    "hatsag": false,
-    "W": 1.04,
-    "r_mert": 0.13,
-    "r_modell": 0.23,
-    "r_nedves": 0.26,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.6
-   },
-   {
-    "nev": "Gödre",
-    "hatsag": false,
-    "W": 0.98,
-    "r_mert": 0.25,
-    "r_modell": 0.37,
-    "r_nedves": 0.4,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.14,
-    "et_ref": 0.55
-   },
-   {
-    "nev": "Görbeháza",
-    "hatsag": false,
-    "W": 1.02,
-    "r_mert": 0.47,
-    "r_modell": 0.61,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.2,
-    "et_ref": 0.43
-   },
-   {
-    "nev": "Gyomaendrőd",
-    "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.59,
-    "r_modell": 0.64,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.26,
-    "et_ref": 0.43
-   },
-   {
-    "nev": "Gyula",
-    "hatsag": false,
-    "W": 1.2,
-    "r_mert": 0.53,
-    "r_modell": 0.46,
-    "r_nedves": 0.64,
+    "W": 1.07,
+    "r_mert": 0.45,
+    "r_modell": 0.39,
+    "r_nedves": 0.45,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.24,
-    "et_ref": 0.46
-   },
-   {
-    "nev": "Hajdúböszörmény",
-    "hatsag": false,
-    "W": 1.02,
-    "r_mert": 0.29,
-    "r_modell": 0.48,
-    "r_nedves": 0.53,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.15,
-    "et_ref": 0.51
-   },
-   {
-    "nev": "Hajdúnánás",
-    "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.59,
-    "r_modell": 0.59,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.25,
-    "et_ref": 0.42
-   },
-   {
-    "nev": "Harta",
-    "hatsag": false,
-    "W": 1.08,
-    "r_mert": 0.43,
-    "r_modell": 0.38,
-    "r_nedves": 0.53,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.22,
-    "et_ref": 0.51
+    "et_ref": 0.53
    },
    {
     "nev": "Hernád",
     "hatsag": false,
     "W": 0.9,
-    "r_mert": 0.3,
-    "r_modell": 0.57,
-    "r_nedves": 0.5,
+    "r_mert": 0.21,
+    "r_modell": 0.31,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.52
+    "et_act": 0.12,
+    "et_ref": 0.58
    },
    {
     "nev": "Hódmezővásárhely",
     "hatsag": false,
-    "W": 0.96,
-    "r_mert": 0.82,
-    "r_modell": 0.6,
-    "r_nedves": 0.65,
+    "W": 1.02,
+    "r_mert": 0.37,
+    "r_modell": 0.28,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.36,
-    "et_ref": 0.44
+    "et_act": 0.21,
+    "et_ref": 0.56
    },
    {
     "nev": "Homokmégy",
     "hatsag": true,
     "W": 1.04,
-    "r_mert": 0.59,
-    "r_modell": 0.48,
-    "r_nedves": 0.59,
+    "r_mert": 0.37,
+    "r_modell": 0.37,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.49
+    "et_act": 0.2,
+    "et_ref": 0.54
    },
    {
     "nev": "Izsák",
     "hatsag": true,
     "W": 1.04,
-    "r_mert": 0.42,
-    "r_modell": 0.38,
-    "r_nedves": 0.53,
+    "r_mert": 0.33,
+    "r_modell": 0.36,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.21,
-    "et_ref": 0.51
+    "et_act": 0.18,
+    "et_ref": 0.54
    },
    {
     "nev": "Jakabszállás",
     "hatsag": true,
-    "W": 0.95,
-    "r_mert": 0.56,
-    "r_modell": 0.62,
-    "r_nedves": 0.61,
+    "W": 0.97,
+    "r_mert": 0.14,
+    "r_modell": 0.28,
+    "r_nedves": 0.26,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.27,
-    "et_ref": 0.48
+    "et_act": 0.08,
+    "et_ref": 0.59
    },
    {
     "nev": "Jászberény",
     "hatsag": false,
-    "W": 1.11,
-    "r_mert": 0.33,
-    "r_modell": 0.43,
-    "r_nedves": 0.56,
+    "W": 1.1,
+    "r_mert": 0.1,
+    "r_modell": 0.21,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.5
+    "et_act": 0.06,
+    "et_ref": 0.6
    },
    {
     "nev": "Jászkisér",
     "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.39,
-    "r_modell": 0.57,
-    "r_nedves": 0.63,
+    "W": 1.04,
+    "r_mert": 0.18,
+    "r_modell": 0.28,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.18,
-    "et_ref": 0.47
+    "et_act": 0.1,
+    "et_ref": 0.57
    },
    {
     "nev": "Jászladány",
     "hatsag": false,
-    "W": 0.84,
-    "r_mert": 0.37,
-    "r_modell": 0.57,
-    "r_nedves": 0.63,
+    "W": 0.85,
+    "r_mert": 0.14,
+    "r_modell": 0.2,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.47
+    "et_act": 0.08,
+    "et_ref": 0.58
    },
    {
     "nev": "Kálmáncsa",
     "hatsag": false,
     "W": 0.98,
-    "r_mert": 0.3,
-    "r_modell": 0.42,
-    "r_nedves": 0.4,
+    "r_mert": 0.79,
+    "r_modell": 0.61,
+    "r_nedves": 0.56,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.55
+    "et_act": 0.4,
+    "et_ref": 0.5
    },
    {
     "nev": "Kalocsa",
     "hatsag": false,
-    "W": 1.11,
-    "r_mert": 0.46,
-    "r_modell": 0.42,
-    "r_nedves": 0.59,
+    "W": 1.12,
+    "r_mert": 0.34,
+    "r_modell": 0.34,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.23,
-    "et_ref": 0.49
+    "et_act": 0.18,
+    "et_ref": 0.54
    },
    {
     "nev": "Kapoly",
     "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.15,
-    "r_modell": 0.25,
-    "r_nedves": 0.31,
+    "W": 1.02,
+    "r_mert": 0.67,
+    "r_modell": 0.69,
+    "r_nedves": 0.7,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.58
+    "et_act": 0.31,
+    "et_ref": 0.46
    },
    {
     "nev": "Kartal",
@@ -634,1013 +646,1025 @@
     "W": 1.0,
     "r_mert": 0.16,
     "r_modell": 0.25,
-    "r_nedves": 0.37,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.09,
-    "et_ref": 0.56
+    "et_ref": 0.57
    },
    {
     "nev": "Katymár",
     "hatsag": false,
     "W": 1.08,
-    "r_mert": 0.66,
-    "r_modell": 0.51,
-    "r_nedves": 0.61,
+    "r_mert": 0.39,
+    "r_modell": 0.37,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.48
+    "et_act": 0.21,
+    "et_ref": 0.54
    },
    {
     "nev": "Kecel",
     "hatsag": true,
-    "W": 0.95,
-    "r_mert": 0.49,
-    "r_modell": 0.66,
-    "r_nedves": 0.59,
+    "W": 0.93,
+    "r_mert": 0.29,
+    "r_modell": 0.43,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.24,
-    "et_ref": 0.49
+    "et_act": 0.16,
+    "et_ref": 0.55
    },
    {
     "nev": "Kenderes",
     "hatsag": false,
-    "W": 0.98,
-    "r_mert": 0.68,
-    "r_modell": 0.63,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.43
-   },
-   {
-    "nev": "Királyhegyes",
-    "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.72,
-    "r_modell": 0.69,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.44
-   },
-   {
-    "nev": "Kiskunfélegyháza",
-    "hatsag": true,
-    "W": 1.1,
-    "r_mert": 0.68,
-    "r_modell": 0.47,
-    "r_nedves": 0.63,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.47
-   },
-   {
-    "nev": "Kisszállás",
-    "hatsag": true,
-    "W": 1.04,
-    "r_mert": 0.64,
-    "r_modell": 0.61,
-    "r_nedves": 0.64,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.3,
-    "et_ref": 0.46
-   },
-   {
-    "nev": "Kölcse",
-    "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.15,
-    "r_modell": 0.22,
-    "r_nedves": 0.26,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.6
-   },
-   {
-    "nev": "Kőszegdoroszló",
-    "hatsag": false,
-    "W": 0.95,
-    "r_mert": 0.16,
-    "r_modell": 0.22,
-    "r_nedves": 0.24,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.1,
-    "et_ref": 0.62
-   },
-   {
-    "nev": "Kunmadaras",
-    "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.63,
-    "r_modell": 0.6,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.26,
-    "et_ref": 0.41
-   },
-   {
-    "nev": "Kunpeszér",
-    "hatsag": true,
-    "W": 1.0,
-    "r_mert": 0.31,
-    "r_modell": 0.41,
-    "r_nedves": 0.47,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.53
-   },
-   {
-    "nev": "Kunszentmiklós",
-    "hatsag": false,
-    "W": 1.09,
-    "r_mert": 0.3,
-    "r_modell": 0.29,
-    "r_nedves": 0.43,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.54
-   },
-   {
-    "nev": "Lajosmizse",
-    "hatsag": true,
-    "W": 1.05,
-    "r_mert": 0.34,
-    "r_modell": 0.42,
-    "r_nedves": 0.5,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.18,
-    "et_ref": 0.52
-   },
-   {
-    "nev": "Látrány",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.17,
-    "r_modell": 0.3,
-    "r_nedves": 0.28,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.1,
-    "et_ref": 0.59
-   },
-   {
-    "nev": "Létavértes",
-    "hatsag": false,
     "W": 0.99,
     "r_mert": 0.25,
-    "r_modell": 0.37,
-    "r_nedves": 0.4,
+    "r_modell": 0.36,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.14,
     "et_ref": 0.55
    },
    {
-    "nev": "Lickóvadamos",
+    "nev": "Királyhegyes",
     "hatsag": false,
-    "W": 0.96,
-    "r_mert": 0.09,
-    "r_modell": 0.2,
+    "W": 1.0,
+    "r_mert": 0.29,
+    "r_modell": 0.33,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.17,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Kiskunfélegyháza",
+    "hatsag": true,
+    "W": 1.1,
+    "r_mert": 0.23,
+    "r_modell": 0.24,
+    "r_nedves": 0.31,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.57
+   },
+   {
+    "nev": "Kisszállás",
+    "hatsag": true,
+    "W": 1.05,
+    "r_mert": 0.22,
+    "r_modell": 0.26,
+    "r_nedves": 0.26,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.59
+   },
+   {
+    "nev": "Kölcse",
+    "hatsag": false,
+    "W": 1.03,
+    "r_mert": 0.25,
+    "r_modell": 0.41,
+    "r_nedves": 0.45,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.53
+   },
+   {
+    "nev": "Kőszegdoroszló",
+    "hatsag": false,
+    "W": 0.99,
+    "r_mert": 0.59,
+    "r_modell": 0.48,
+    "r_nedves": 0.52,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.3,
+    "et_ref": 0.51
+   },
+   {
+    "nev": "Kunmadaras",
+    "hatsag": false,
+    "W": 1.02,
+    "r_mert": 0.23,
+    "r_modell": 0.42,
+    "r_nedves": 0.45,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.12,
+    "et_ref": 0.53
+   },
+   {
+    "nev": "Kunpeszér",
+    "hatsag": true,
+    "W": 1.0,
+    "r_mert": 0.3,
+    "r_modell": 0.4,
+    "r_nedves": 0.41,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.16,
+    "et_ref": 0.54
+   },
+   {
+    "nev": "Kunszentmiklós",
+    "hatsag": false,
+    "W": 1.08,
+    "r_mert": 0.36,
+    "r_modell": 0.41,
+    "r_nedves": 0.45,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.19,
+    "et_ref": 0.53
+   },
+   {
+    "nev": "Lajosmizse",
+    "hatsag": true,
+    "W": 1.05,
+    "r_mert": 0.18,
+    "r_modell": 0.27,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.11,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Látrány",
+    "hatsag": false,
+    "W": 0.97,
+    "r_mert": 0.59,
+    "r_modell": 0.72,
+    "r_nedves": 0.7,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.27,
+    "et_ref": 0.46
+   },
+   {
+    "nev": "Létavértes",
+    "hatsag": false,
+    "W": 1.0,
+    "r_mert": 0.18,
+    "r_modell": 0.22,
     "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.06,
-    "et_ref": 0.62
+    "et_act": 0.11,
+    "et_ref": 0.6
+   },
+   {
+    "nev": "Lickóvadamos",
+    "hatsag": false,
+    "W": 0.97,
+    "r_mert": 0.66,
+    "r_modell": 0.56,
+    "r_nedves": 0.6,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.32,
+    "et_ref": 0.49
    },
    {
     "nev": "Madocsa",
     "hatsag": false,
     "W": 1.16,
-    "r_mert": 0.92,
-    "r_modell": 0.27,
-    "r_nedves": 0.47,
+    "r_mert": 1.18,
+    "r_modell": 0.4,
+    "r_nedves": 0.49,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.49,
-    "et_ref": 0.53
+    "et_act": 0.62,
+    "et_ref": 0.52
    },
    {
     "nev": "Mélykút",
     "hatsag": true,
     "W": 1.03,
-    "r_mert": 0.64,
-    "r_modell": 0.61,
-    "r_nedves": 0.64,
+    "r_mert": 0.3,
+    "r_modell": 0.31,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.46
+    "et_act": 0.17,
+    "et_ref": 0.57
    },
    {
     "nev": "Mencshely",
     "hatsag": false,
-    "W": 1.02,
-    "r_mert": 0.14,
-    "r_modell": 0.21,
-    "r_nedves": 0.24,
+    "W": 1.01,
+    "r_mert": 1.02,
+    "r_modell": 0.71,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.62
+    "et_act": 0.44,
+    "et_ref": 0.43
    },
    {
     "nev": "Mezőfalva",
     "hatsag": false,
     "W": 1.06,
-    "r_mert": 0.21,
-    "r_modell": 0.26,
-    "r_nedves": 0.37,
+    "r_mert": 0.36,
+    "r_modell": 0.43,
+    "r_nedves": 0.45,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.12,
-    "et_ref": 0.56
+    "et_act": 0.19,
+    "et_ref": 0.53
    },
    {
     "nev": "Mezőhegyes",
     "hatsag": false,
-    "W": 0.8,
-    "r_mert": 0.63,
-    "r_modell": 0.71,
-    "r_nedves": 0.65,
+    "W": 0.82,
+    "r_mert": 0.2,
+    "r_modell": 0.22,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.28,
-    "et_ref": 0.44
+    "et_act": 0.12,
+    "et_ref": 0.6
    },
    {
     "nev": "Mezősas",
     "hatsag": false,
-    "W": 0.44,
-    "r_mert": 0.57,
-    "r_modell": 0.77,
-    "r_nedves": 0.65,
+    "W": 0.47,
+    "r_mert": 0.16,
+    "r_modell": 0.26,
+    "r_nedves": 0.22,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.26,
-    "et_ref": 0.45
+    "et_act": 0.1,
+    "et_ref": 0.61
+   },
+   {
+    "nev": "Mezőtúr",
+    "hatsag": false,
+    "W": 1.04,
+    "r_mert": 0.3,
+    "r_modell": 0.35,
+    "r_nedves": 0.41,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.16,
+    "et_ref": 0.54
    },
    {
     "nev": "Mindszent",
     "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.59,
-    "r_modell": 0.6,
-    "r_nedves": 0.65,
+    "W": 1.02,
+    "r_mert": 0.3,
+    "r_modell": 0.38,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.27,
-    "et_ref": 0.45
+    "et_act": 0.16,
+    "et_ref": 0.54
    },
    {
     "nev": "Nádudvar",
     "hatsag": false,
-    "W": 0.56,
-    "r_mert": 0.8,
-    "r_modell": 0.79,
-    "r_nedves": 0.65,
+    "W": 0.58,
+    "r_mert": 0.26,
+    "r_modell": 0.31,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.4
+    "et_act": 0.15,
+    "et_ref": 0.56
    },
    {
     "nev": "Nagybánhegyes",
     "hatsag": false,
-    "W": 0.96,
-    "r_mert": 0.7,
-    "r_modell": 0.66,
-    "r_nedves": 0.65,
+    "W": 0.98,
+    "r_mert": 0.17,
+    "r_modell": 0.22,
+    "r_nedves": 0.22,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.31,
-    "et_ref": 0.44
+    "et_act": 0.1,
+    "et_ref": 0.61
    },
    {
     "nev": "Nagykanizsa",
     "hatsag": false,
     "W": 0.9,
-    "r_mert": 0.15,
-    "r_modell": 0.27,
-    "r_nedves": 0.28,
+    "r_mert": 0.6,
+    "r_modell": 0.52,
+    "r_nedves": 0.56,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.59
+    "et_act": 0.3,
+    "et_ref": 0.5
    },
    {
     "nev": "Nyíregyháza",
     "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.23,
-    "r_modell": 0.38,
-    "r_nedves": 0.43,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.13,
-    "et_ref": 0.54
-   },
-   {
-    "nev": "Nyírmártonfalva",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.19,
-    "r_modell": 0.35,
-    "r_nedves": 0.37,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.11,
-    "et_ref": 0.56
-   },
-   {
-    "nev": "Nyírvasvári",
-    "hatsag": false,
-    "W": 0.99,
+    "W": 1.04,
     "r_mert": 0.14,
-    "r_modell": 0.48,
-    "r_nedves": 0.31,
+    "r_modell": 0.26,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.08,
     "et_ref": 0.58
    },
    {
-    "nev": "Olaszfalu",
+    "nev": "Nyírmártonfalva",
     "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.15,
-    "r_modell": 0.25,
+    "W": 1.01,
+    "r_mert": 0.19,
+    "r_modell": 0.26,
     "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.59
+    "et_act": 0.11,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Olaszfalu",
+    "hatsag": false,
+    "W": 1.0,
+    "r_mert": 0.44,
+    "r_modell": 0.59,
+    "r_nedves": 0.6,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.21,
+    "et_ref": 0.49
    },
    {
     "nev": "Osli",
     "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.05,
-    "r_modell": 0.17,
-    "r_nedves": 0.24,
+    "W": 1.05,
+    "r_mert": 0.58,
+    "r_modell": 0.66,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.03,
-    "et_ref": 0.64
+    "et_act": 0.24,
+    "et_ref": 0.41
    },
    {
     "nev": "Oszkó",
     "hatsag": false,
     "W": 0.64,
-    "r_mert": 0.15,
-    "r_modell": 0.37,
-    "r_nedves": 0.25,
+    "r_mert": 0.82,
+    "r_modell": 0.68,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.09,
-    "et_ref": 0.61
+    "et_act": 0.36,
+    "et_ref": 0.44
    },
    {
     "nev": "Pálmonostora",
     "hatsag": true,
-    "W": 1.07,
-    "r_mert": 0.69,
-    "r_modell": 0.53,
-    "r_nedves": 0.64,
+    "W": 1.08,
+    "r_mert": 0.23,
+    "r_modell": 0.24,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.46
+    "et_act": 0.13,
+    "et_ref": 0.58
    },
    {
     "nev": "Prügy",
     "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.15,
-    "r_modell": 0.59,
-    "r_nedves": 0.65,
+    "W": 1.04,
+    "r_mert": 0.16,
+    "r_modell": 0.34,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.07,
-    "et_ref": 0.45
+    "et_act": 0.09,
+    "et_ref": 0.55
    },
    {
     "nev": "Pusztaszabolcs",
     "hatsag": false,
     "W": 0.97,
-    "r_mert": 0.24,
-    "r_modell": 0.39,
-    "r_nedves": 0.4,
+    "r_mert": 0.41,
+    "r_modell": 0.54,
+    "r_nedves": 0.52,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.13,
-    "et_ref": 0.55
+    "et_act": 0.21,
+    "et_ref": 0.51
    },
    {
     "nev": "Püski",
     "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.07,
-    "r_modell": 0.19,
-    "r_nedves": 0.24,
+    "W": 1.09,
+    "r_mert": 0.69,
+    "r_modell": 0.66,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.04,
-    "et_ref": 0.62
+    "et_act": 0.27,
+    "et_ref": 0.4
    },
    {
     "nev": "Ráckeresztúr",
     "hatsag": false,
-    "W": 1.05,
-    "r_mert": 0.22,
-    "r_modell": 0.3,
-    "r_nedves": 0.4,
+    "W": 1.03,
+    "r_mert": 0.37,
+    "r_modell": 0.44,
+    "r_nedves": 0.45,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.12,
-    "et_ref": 0.55
+    "et_act": 0.2,
+    "et_ref": 0.53
    },
    {
     "nev": "Rezi",
     "hatsag": false,
     "W": 0.95,
-    "r_mert": 0.32,
-    "r_modell": 0.24,
-    "r_nedves": 0.24,
+    "r_mert": 1.08,
+    "r_modell": 0.44,
+    "r_nedves": 0.45,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.2,
-    "et_ref": 0.62
+    "et_act": 0.57,
+    "et_ref": 0.53
    },
    {
     "nev": "Röszke",
     "hatsag": false,
-    "W": 0.91,
-    "r_mert": 0.78,
-    "r_modell": 0.67,
-    "r_nedves": 0.65,
+    "W": 0.92,
+    "r_mert": 0.27,
+    "r_modell": 0.28,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.35,
-    "et_ref": 0.45
+    "et_act": 0.16,
+    "et_ref": 0.58
    },
    {
     "nev": "Ruzsa",
     "hatsag": true,
     "W": 0.89,
-    "r_mert": 0.71,
-    "r_modell": 0.74,
-    "r_nedves": 0.65,
+    "r_mert": 0.23,
+    "r_modell": 0.35,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.45
+    "et_act": 0.13,
+    "et_ref": 0.57
    },
    {
     "nev": "Sándorfalva",
     "hatsag": false,
-    "W": 0.9,
-    "r_mert": 1.8,
-    "r_modell": 0.73,
-    "r_nedves": 0.65,
+    "W": 0.93,
+    "r_mert": 0.85,
+    "r_modell": 0.35,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.81,
-    "et_ref": 0.45
+    "et_act": 0.48,
+    "et_ref": 0.57
+   },
+   {
+    "nev": "Sarkad",
+    "hatsag": false,
+    "W": 1.01,
+    "r_mert": 0.23,
+    "r_modell": 0.19,
+    "r_nedves": 0.21,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.14,
+    "et_ref": 0.62
    },
    {
     "nev": "Sárospatak (aszálymonitoring)",
     "hatsag": false,
-    "W": 1.15,
-    "r_mert": 0.28,
-    "r_modell": 0.38,
-    "r_nedves": 0.59,
+    "W": 1.2,
+    "r_mert": 0.18,
+    "r_modell": 0.31,
+    "r_nedves": 0.41,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.14,
-    "et_ref": 0.49
+    "et_act": 0.1,
+    "et_ref": 0.54
    },
    {
     "nev": "Solt",
     "hatsag": false,
-    "W": 1.04,
-    "r_mert": 0.28,
-    "r_modell": 0.33,
-    "r_nedves": 0.47,
+    "W": 1.03,
+    "r_mert": 0.31,
+    "r_modell": 0.4,
+    "r_nedves": 0.45,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.15,
+    "et_act": 0.17,
     "et_ref": 0.53
    },
    {
     "nev": "Somogyzsitfa",
     "hatsag": false,
     "W": 0.97,
-    "r_mert": 0.13,
-    "r_modell": 0.23,
-    "r_nedves": 0.26,
+    "r_mert": 0.62,
+    "r_modell": 0.58,
+    "r_nedves": 0.6,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.6
+    "et_act": 0.3,
+    "et_ref": 0.49
    },
    {
     "nev": "Sopronkövesd",
     "hatsag": false,
-    "W": 0.65,
-    "r_mert": 0.13,
-    "r_modell": 0.27,
-    "r_nedves": 0.24,
+    "W": 0.67,
+    "r_mert": 0.48,
+    "r_modell": 0.35,
+    "r_nedves": 0.52,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.62
+    "et_act": 0.25,
+    "et_ref": 0.51
    },
    {
     "nev": "Sükösd",
     "hatsag": false,
     "W": 1.02,
-    "r_mert": 0.48,
-    "r_modell": 0.47,
-    "r_nedves": 0.56,
+    "r_mert": 0.35,
+    "r_modell": 0.35,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.24,
-    "et_ref": 0.5
+    "et_act": 0.2,
+    "et_ref": 0.55
    },
    {
     "nev": "Szakcs",
     "hatsag": false,
-    "W": 1.05,
-    "r_mert": 0.21,
-    "r_modell": 0.25,
-    "r_nedves": 0.34,
+    "W": 1.06,
+    "r_mert": 0.69,
+    "r_modell": 0.65,
+    "r_nedves": 0.67,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.12,
-    "et_ref": 0.57
+    "et_act": 0.33,
+    "et_ref": 0.47
    },
    {
     "nev": "Szakoly",
     "hatsag": false,
-    "W": 0.79,
-    "r_mert": 0.2,
-    "r_modell": 0.48,
-    "r_nedves": 0.4,
+    "W": 0.81,
+    "r_mert": 0.11,
+    "r_modell": 0.23,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.11,
-    "et_ref": 0.55
+    "et_act": 0.07,
+    "et_ref": 0.6
    },
    {
     "nev": "Szederkény",
     "hatsag": false,
     "W": 1.2,
-    "r_mert": 0.32,
-    "r_modell": 0.19,
-    "r_nedves": 0.4,
+    "r_mert": 0.53,
+    "r_modell": 0.27,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.18,
+    "et_act": 0.29,
     "et_ref": 0.55
    },
    {
     "nev": "Szeghalom",
     "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.63,
-    "r_modell": 0.64,
-    "r_nedves": 0.65,
+    "W": 1.01,
+    "r_mert": 0.21,
+    "r_modell": 0.26,
+    "r_nedves": 0.28,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.26,
-    "et_ref": 0.41
+    "et_act": 0.12,
+    "et_ref": 0.58
    },
    {
     "nev": "Székkutas",
     "hatsag": false,
-    "W": 0.68,
-    "r_mert": 0.8,
-    "r_modell": 0.78,
-    "r_nedves": 0.65,
+    "W": 0.69,
+    "r_mert": 0.36,
+    "r_modell": 0.31,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.35,
-    "et_ref": 0.44
+    "et_act": 0.2,
+    "et_ref": 0.56
    },
    {
     "nev": "Szentes",
     "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.64,
-    "r_modell": 0.58,
-    "r_nedves": 0.65,
+    "W": 1.03,
+    "r_mert": 0.26,
+    "r_modell": 0.28,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.29,
-    "et_ref": 0.45
+    "et_act": 0.15,
+    "et_ref": 0.57
    },
    {
     "nev": "Szentistván",
     "hatsag": false,
     "W": 1.07,
-    "r_mert": 0.53,
-    "r_modell": 0.55,
-    "r_nedves": 0.65,
+    "r_mert": 0.18,
+    "r_modell": 0.26,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.22,
-    "et_ref": 0.41
+    "et_act": 0.1,
+    "et_ref": 0.57
    },
    {
     "nev": "Szentmártonkáta",
     "hatsag": false,
-    "W": 1.14,
+    "W": 1.13,
+    "r_mert": 0.16,
+    "r_modell": 0.2,
+    "r_nedves": 0.24,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.09,
+    "et_ref": 0.6
+   },
+   {
+    "nev": "Szilvásvárad",
+    "hatsag": false,
+    "W": 0.8,
+    "r_mert": 0.16,
+    "r_modell": 0.38,
+    "r_nedves": 0.41,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.09,
+    "et_ref": 0.54
+   },
+   {
+    "nev": "Szolnok",
+    "hatsag": false,
+    "W": 1.01,
+    "r_mert": 0.14,
+    "r_modell": 0.26,
+    "r_nedves": 0.26,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.08,
+    "et_ref": 0.59
+   },
+   {
+    "nev": "Sződ",
+    "hatsag": false,
+    "W": 1.04,
+    "r_mert": 0.24,
+    "r_modell": 0.45,
+    "r_nedves": 0.41,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.13,
+    "et_ref": 0.54
+   },
+   {
+    "nev": "Tata",
+    "hatsag": false,
+    "W": 1.09,
+    "r_mert": 0.42,
+    "r_modell": 0.53,
+    "r_nedves": 0.6,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.21,
+    "et_ref": 0.49
+   },
+   {
+    "nev": "Tázlár",
+    "hatsag": true,
+    "W": 0.76,
+    "r_mert": 0.24,
+    "r_modell": 0.21,
+    "r_nedves": 0.28,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.14,
+    "et_ref": 0.58
+   },
+   {
+    "nev": "Tiszaeszlár",
+    "hatsag": false,
+    "W": 1.08,
+    "r_mert": 0.18,
+    "r_modell": 0.38,
+    "r_nedves": 0.41,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.1,
+    "et_ref": 0.54
+   },
+   {
+    "nev": "Tiszaföldvár",
+    "hatsag": false,
+    "W": 1.02,
     "r_mert": 0.26,
-    "r_modell": 0.24,
-    "r_nedves": 0.4,
+    "r_modell": 0.32,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.14,
     "et_ref": 0.55
    },
    {
-    "nev": "Szilvásvárad",
-    "hatsag": false,
-    "W": 0.8,
-    "r_mert": 0.19,
-    "r_modell": 0.6,
-    "r_nedves": 0.53,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.1,
-    "et_ref": 0.51
-   },
-   {
-    "nev": "Szolnok",
-    "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.37,
-    "r_modell": 0.65,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.45
-   },
-   {
-    "nev": "Sződ",
-    "hatsag": false,
-    "W": 1.06,
-    "r_mert": 0.13,
-    "r_modell": 0.28,
-    "r_nedves": 0.31,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.07,
-    "et_ref": 0.58
-   },
-   {
-    "nev": "Tata",
-    "hatsag": false,
-    "W": 1.08,
-    "r_mert": 0.12,
-    "r_modell": 0.18,
-    "r_nedves": 0.31,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.07,
-    "et_ref": 0.58
-   },
-   {
-    "nev": "Tázlár",
-    "hatsag": true,
-    "W": 0.75,
-    "r_mert": 0.56,
-    "r_modell": 0.58,
-    "r_nedves": 0.61,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.27,
-    "et_ref": 0.48
-   },
-   {
-    "nev": "Tiszaeszlár",
-    "hatsag": false,
-    "W": 1.06,
-    "r_mert": 0.33,
-    "r_modell": 0.54,
-    "r_nedves": 0.59,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.16,
-    "et_ref": 0.49
-   },
-   {
-    "nev": "Tiszaföldvár",
-    "hatsag": false,
-    "W": 1.0,
-    "r_mert": 0.55,
-    "r_modell": 0.57,
-    "r_nedves": 0.65,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.25,
-    "et_ref": 0.45
-   },
-   {
     "nev": "Tiszaroff tározó 1",
     "hatsag": false,
-    "W": 1.03,
-    "r_mert": 0.8,
-    "r_modell": 0.61,
-    "r_nedves": 0.65,
+    "W": 1.02,
+    "r_mert": 0.23,
+    "r_modell": 0.23,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.4
+    "et_act": 0.14,
+    "et_ref": 0.6
    },
    {
     "nev": "Tiszaroff tározó 2",
     "hatsag": false,
-    "W": 1.01,
-    "r_mert": 0.8,
-    "r_modell": 0.61,
-    "r_nedves": 0.65,
+    "W": 1.02,
+    "r_mert": 0.23,
+    "r_modell": 0.22,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.4
+    "et_act": 0.14,
+    "et_ref": 0.6
    },
    {
     "nev": "Tiszaroff tározó 3",
     "hatsag": false,
-    "W": 0.96,
-    "r_mert": 0.8,
-    "r_modell": 0.64,
-    "r_nedves": 0.65,
+    "W": 0.98,
+    "r_mert": 0.23,
+    "r_modell": 0.22,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.32,
-    "et_ref": 0.4
+    "et_act": 0.14,
+    "et_ref": 0.6
    },
    {
     "nev": "Tótkomlós",
     "hatsag": false,
     "W": 0.97,
-    "r_mert": 0.7,
-    "r_modell": 0.69,
-    "r_nedves": 0.65,
+    "r_mert": 0.21,
+    "r_modell": 0.27,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.31,
-    "et_ref": 0.44
+    "et_act": 0.13,
+    "et_ref": 0.6
    },
    {
     "nev": "Tököl (aszálymonitoring)",
     "hatsag": false,
     "W": 1.08,
-    "r_mert": 0.21,
-    "r_modell": 0.3,
-    "r_nedves": 0.4,
+    "r_mert": 0.37,
+    "r_modell": 0.5,
+    "r_nedves": 0.52,
+    "vizhatas": null,
+    "allapot": "nyugalmi",
+    "et_act": 0.19,
+    "et_ref": 0.51
+   },
+   {
+    "nev": "Tyukod",
+    "hatsag": false,
+    "W": 1.03,
+    "r_mert": 0.22,
+    "r_modell": 0.33,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
     "et_act": 0.12,
     "et_ref": 0.55
    },
    {
-    "nev": "Tyukod",
-    "hatsag": false,
-    "W": 0.97,
-    "r_mert": 0.19,
-    "r_modell": 0.23,
-    "r_nedves": 0.28,
-    "vizhatas": null,
-    "allapot": "nyugalmi",
-    "et_act": 0.11,
-    "et_ref": 0.59
-   },
-   {
     "nev": "Üllő",
     "hatsag": false,
     "W": 1.02,
-    "r_mert": 0.22,
-    "r_modell": 0.4,
-    "r_nedves": 0.47,
+    "r_mert": 0.26,
+    "r_modell": 0.37,
+    "r_nedves": 0.38,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.12,
-    "et_ref": 0.53
+    "et_act": 0.14,
+    "et_ref": 0.55
    },
    {
     "nev": "Várbalog",
     "hatsag": false,
-    "W": 0.99,
-    "r_mert": 0.08,
-    "r_modell": 0.17,
-    "r_nedves": 0.24,
+    "W": 1.07,
+    "r_mert": 0.55,
+    "r_modell": 0.65,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.05,
-    "et_ref": 0.63
+    "et_act": 0.24,
+    "et_ref": 0.43
    },
    {
     "nev": "Városföld",
     "hatsag": true,
     "W": 1.05,
-    "r_mert": 0.46,
-    "r_modell": 0.51,
-    "r_nedves": 0.61,
+    "r_mert": 0.15,
+    "r_modell": 0.22,
+    "r_nedves": 0.24,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.22,
-    "et_ref": 0.48
+    "et_act": 0.09,
+    "et_ref": 0.6
    },
    {
     "nev": "Vasszécseny",
     "hatsag": false,
-    "W": 0.72,
-    "r_mert": 0.13,
-    "r_modell": 0.34,
-    "r_nedves": 0.24,
+    "W": 0.73,
+    "r_mert": 0.79,
+    "r_modell": 0.68,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.08,
-    "et_ref": 0.62
+    "et_act": 0.35,
+    "et_ref": 0.45
    },
    {
     "nev": "Vasszentmihály",
     "hatsag": false,
-    "W": 0.76,
-    "r_mert": 0.16,
+    "W": 0.78,
+    "r_mert": 0.39,
     "r_modell": 0.24,
-    "r_nedves": 0.24,
+    "r_nedves": 0.34,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.1,
-    "et_ref": 0.62
+    "et_act": 0.22,
+    "et_ref": 0.56
    },
    {
     "nev": "Visznek",
     "hatsag": false,
     "W": 1.08,
-    "r_mert": 0.34,
-    "r_modell": 0.47,
-    "r_nedves": 0.56,
+    "r_mert": 0.14,
+    "r_modell": 0.28,
+    "r_nedves": 0.31,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.17,
-    "et_ref": 0.5
+    "et_act": 0.08,
+    "et_ref": 0.57
    },
    {
     "nev": "Zsadány",
     "hatsag": false,
-    "W": 0.98,
-    "r_mert": 0.73,
-    "r_modell": 0.67,
-    "r_nedves": 0.65,
+    "W": 1.0,
+    "r_mert": 0.2,
+    "r_modell": 0.22,
+    "r_nedves": 0.22,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.3,
-    "et_ref": 0.41
+    "et_act": 0.12,
+    "et_ref": 0.61
    },
    {
     "nev": "Zsebeháza",
     "hatsag": false,
-    "W": 1.05,
-    "r_mert": 0.07,
-    "r_modell": 0.2,
-    "r_nedves": 0.24,
+    "W": 1.09,
+    "r_mert": 0.65,
+    "r_modell": 0.67,
+    "r_nedves": 0.72,
     "vizhatas": null,
     "allapot": "nyugalmi",
-    "et_act": 0.04,
-    "et_ref": 0.63
+    "et_act": 0.27,
+    "et_ref": 0.41
    }
   ],
   "allapot_db": {
-   "nyugalmi": 127
+   "nyugalmi": 129
   },
   "gorbe": {
    "ma": [
     [
      0.0,
-     0.549
+     0.358
     ],
     [
      0.1,
-     0.564
+     0.397
     ],
     [
      0.2,
-     0.62
+     0.379
     ],
     [
      0.3,
-     0.659
+     0.379
     ],
     [
      0.4,
-     0.665
+     0.38
     ],
     [
      0.5,
-     0.667
+     0.364
     ],
     [
      0.6,
-     0.676
+     0.343
     ],
     [
      0.7,
-     0.674
+     0.342
     ],
     [
      0.8,
-     0.633
+     0.36
     ],
     [
      0.9,
-     0.569
+     0.376
     ],
     [
      1.0,
-     0.483
+     0.364
     ]
    ],
    "julius": [
     [
      0.0,
-     0.685
+     0.525
     ],
     [
      0.1,
-     0.608
+     0.465
     ],
     [
      0.2,
-     0.579
+     0.507
     ],
     [
      0.3,
-     0.543
+     0.538
     ],
     [
      0.4,
-     0.508
+     0.536
     ],
     [
      0.5,
-     0.504
-    ],
-    [
-     0.6,
      0.518
     ],
     [
+     0.6,
+     0.5
+    ],
+    [
      0.7,
-     0.503
+     0.496
     ],
     [
      0.8,
-     0.459
+     0.506
     ],
     [
      0.9,
-     0.439
+     0.512
     ],
     [
      1.0,
-     0.445
+     0.505
     ]
    ],
-   "ma_et_ref": 0.51,
+   "ma_et_ref": 0.55,
    "ervenyes": false
   },
   "modell": {
-   "minta": 24746,
-   "tanito": 19797,
-   "ervenyesito": 4949,
-   "rmse_tanito": 0.2500495466371313,
-   "rmse_ervenyesito": 0.25343490146253383,
-   "rmse_atlag_alap": 0.32413535995980985,
-   "lepes": 2050
+   "minta": 24875,
+   "tanito": 19900,
+   "ervenyesito": 4975,
+   "rmse_tanito": 0.24787440702503213,
+   "rmse_ervenyesito": 0.25720110151642733,
+   "rmse_atlag_alap": 0.3245118933522686,
+   "lepes": 2250
   },
-  "minta_db": 24746
+  "minta_db": 24875
  },
  "homerseklet": {
-  "szonda_db": 26,
+  "szonda_db": 30,
   "hatsag": {
    "Kecel|10": {
     "beta": 0.0959,
@@ -1739,34 +1763,34 @@
     }
    },
    "Fülöpháza": {
-    "dS_mm": 17.2,
-    "dS_korr_mm": 17.2,
-    "arany_korr": 0.947,
+    "dS_mm": 17.1,
+    "dS_korr_mm": 17.1,
+    "arany_korr": 0.94,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.8,
+      "dT": -2.6,
       "dtheta_korr": 3.47
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.93,
+      "dT": -1.23,
       "dtheta_korr": 2.68
      },
      "30": {
       "beta": 0.0,
       "dT": -0.25,
-      "dtheta_korr": 1.6
+      "dtheta_korr": 1.5
      },
      "45": {
       "beta": 0.0,
       "dT": 0.32,
-      "dtheta_korr": 1.98
+      "dtheta_korr": 1.88
      },
      "60": {
       "beta": 0.0,
       "dT": 0.77,
-      "dtheta_korr": 1.18
+      "dtheta_korr": 1.28
      },
      "75": {
       "beta": 0.0,
@@ -1776,18 +1800,18 @@
     }
    },
    "Homokmégy": {
-    "dS_mm": 11.6,
-    "dS_korr_mm": 11.6,
-    "arany_korr": 0.653,
+    "dS_mm": 11.4,
+    "dS_korr_mm": 11.4,
+    "arany_korr": 0.645,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": 0.02,
-      "dtheta_korr": 1.0
+      "dT": -0.08,
+      "dtheta_korr": 0.9
      },
      "20": {
       "beta": 0.0,
-      "dT": 0.47,
+      "dT": 0.57,
       "dtheta_korr": 1.27
      },
      "30": {
@@ -1798,12 +1822,12 @@
      "45": {
       "beta": 0.0,
       "dT": 0.88,
-      "dtheta_korr": 2.18
+      "dtheta_korr": 2.08
      },
      "60": {
       "beta": 0.0,
       "dT": 0.8,
-      "dtheta_korr": 1.78
+      "dtheta_korr": 1.88
      },
      "75": {
       "beta": 0.0,
@@ -1813,24 +1837,24 @@
     }
    },
    "Izsák": {
-    "dS_mm": 9.0,
-    "dS_korr_mm": 9.0,
-    "arany_korr": 0.41,
+    "dS_mm": 8.6,
+    "dS_korr_mm": 8.6,
+    "arany_korr": 0.391,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.6,
-      "dtheta_korr": 2.1
+      "dT": -2.2,
+      "dtheta_korr": 1.9
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.77,
+      "dT": -0.97,
       "dtheta_korr": 0.63
      },
      "30": {
       "beta": 0.0,
       "dT": -0.25,
-      "dtheta_korr": 1.1
+      "dtheta_korr": 1.0
      },
      "45": {
       "beta": 0.0,
@@ -1844,24 +1868,24 @@
      },
      "75": {
       "beta": 0.0,
-      "dT": 1.07,
+      "dT": 0.97,
       "dtheta_korr": 0.7
      }
     }
    },
    "Jakabszállás": {
-    "dS_mm": 11.8,
-    "dS_korr_mm": 11.8,
-    "arany_korr": 0.624,
+    "dS_mm": 11.7,
+    "dS_korr_mm": 11.7,
+    "arany_korr": 0.62,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -3.0,
-      "dtheta_korr": 2.4
+      "dT": -4.2,
+      "dtheta_korr": 2.3
      },
      "20": {
       "beta": 0.0,
-      "dT": -1.68,
+      "dT": -1.98,
       "dtheta_korr": 1.9
      },
      "30": {
@@ -1871,7 +1895,7 @@
      },
      "45": {
       "beta": 0.0,
-      "dT": -0.25,
+      "dT": -0.15,
       "dtheta_korr": 1.6
      },
      "60": {
@@ -1881,35 +1905,35 @@
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.75,
-      "dtheta_korr": 0.32
+      "dT": 0.65,
+      "dtheta_korr": 0.42
      }
     }
    },
    "Kecel": {
-    "dS_mm": 17.2,
-    "dS_korr_mm": 17.5,
-    "arany_korr": 0.696,
+    "dS_mm": 16.3,
+    "dS_korr_mm": 16.7,
+    "arany_korr": 0.664,
     "szintek": {
      "10": {
       "beta": 0.0959,
-      "dT": -1.95,
-      "dtheta_korr": 4.44
+      "dT": -2.35,
+      "dtheta_korr": 4.08
      },
      "20": {
       "beta": 0.0,
-      "dT": -1.53,
+      "dT": -1.73,
       "dtheta_korr": 1.5
      },
      "30": {
       "beta": 0.0,
       "dT": -1.08,
-      "dtheta_korr": 2.7
+      "dtheta_korr": 2.6
      },
      "45": {
       "beta": 0.0,
-      "dT": -0.67,
-      "dtheta_korr": 1.9
+      "dT": -0.57,
+      "dtheta_korr": 1.8
      },
      "60": {
       "beta": 0.0,
@@ -1924,24 +1948,24 @@
     }
    },
    "Kiskunfélegyháza": {
-    "dS_mm": 16.8,
-    "dS_korr_mm": 16.8,
-    "arany_korr": 1.115,
+    "dS_mm": 16.6,
+    "dS_korr_mm": 16.6,
+    "arany_korr": 1.1,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.13,
-      "dtheta_korr": 4.1
+      "dT": -1.23,
+      "dtheta_korr": 4.0
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.48,
-      "dtheta_korr": 3.77
+      "dT": -0.58,
+      "dtheta_korr": 3.67
      },
      "30": {
       "beta": 0.0,
-      "dT": -0.05,
-      "dtheta_korr": 2.82
+      "dT": 0.05,
+      "dtheta_korr": 2.72
      },
      "45": {
       "beta": 0.0,
@@ -1956,7 +1980,7 @@
      "75": {
       "beta": 0.0,
       "dT": 0.83,
-      "dtheta_korr": 1.28
+      "dtheta_korr": 1.48
      }
     }
    },
@@ -1998,14 +2022,14 @@
     }
    },
    "Kisszállás": {
-    "dS_mm": 17.8,
-    "dS_korr_mm": 17.8,
-    "arany_korr": 1.3,
+    "dS_mm": 17.5,
+    "dS_korr_mm": 17.5,
+    "arany_korr": 1.276,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.6,
-      "dtheta_korr": 2.72
+      "dT": -1.8,
+      "dtheta_korr": 2.52
      },
      "20": {
       "beta": 0.0,
@@ -2015,7 +2039,7 @@
      "30": {
       "beta": 0.0,
       "dT": -0.65,
-      "dtheta_korr": 3.32
+      "dtheta_korr": 3.12
      },
      "45": {
       "beta": 0.0,
@@ -2025,71 +2049,71 @@
      "60": {
       "beta": 0.0,
       "dT": 0.62,
-      "dtheta_korr": 1.9
+      "dtheta_korr": 2.0
      },
      "75": {
       "beta": 0.0,
       "dT": 0.77,
-      "dtheta_korr": 0.87
+      "dtheta_korr": 0.97
      }
     }
    },
    "Kunpeszér": {
-    "dS_mm": 8.5,
-    "dS_korr_mm": 8.5,
-    "arany_korr": 0.452,
+    "dS_mm": 7.8,
+    "dS_korr_mm": 7.8,
+    "arany_korr": 0.412,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.45,
-      "dtheta_korr": 1.4
+      "dT": -1.75,
+      "dtheta_korr": 1.3
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.67,
-      "dtheta_korr": 1.23
+      "dT": -0.47,
+      "dtheta_korr": 1.03
      },
      "30": {
       "beta": 0.0,
       "dT": 0.13,
-      "dtheta_korr": 0.85
+      "dtheta_korr": 0.75
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.67,
-      "dtheta_korr": 1.65
+      "dT": 0.57,
+      "dtheta_korr": 1.55
      },
      "60": {
       "beta": 0.0,
       "dT": 0.7,
-      "dtheta_korr": 0.8
+      "dtheta_korr": 0.7
      },
      "75": {
       "beta": 0.0,
-      "dT": 0.7,
-      "dtheta_korr": 0.57
+      "dT": 0.6,
+      "dtheta_korr": 0.67
      }
     }
    },
    "Lajosmizse": {
-    "dS_mm": 12.1,
-    "dS_korr_mm": 12.1,
-    "arany_korr": 0.698,
+    "dS_mm": 11.7,
+    "dS_korr_mm": 11.7,
+    "arany_korr": 0.677,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.77,
-      "dtheta_korr": 3.33
+      "dT": -2.47,
+      "dtheta_korr": 3.23
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.88,
-      "dtheta_korr": 1.93
+      "dT": -1.08,
+      "dtheta_korr": 1.83
      },
      "30": {
       "beta": 0.0,
       "dT": -0.22,
-      "dtheta_korr": 1.1
+      "dtheta_korr": 1.0
      },
      "45": {
       "beta": 0.0,
@@ -2103,25 +2127,25 @@
      },
      "75": {
       "beta": 0.0,
-      "dT": 1.12,
+      "dT": 1.02,
       "dtheta_korr": 0.7
      }
     }
    },
    "Mélykút": {
-    "dS_mm": 10.2,
-    "dS_korr_mm": 10.1,
-    "arany_korr": 0.742,
+    "dS_mm": 9.8,
+    "dS_korr_mm": 9.6,
+    "arany_korr": 0.709,
     "szintek": {
      "10": {
       "beta": -0.0345,
-      "dT": -1.8,
-      "dtheta_korr": 3.66
+      "dT": -2.6,
+      "dtheta_korr": 3.43
      },
      "20": {
       "beta": -0.0583,
-      "dT": -0.97,
-      "dtheta_korr": 2.11
+      "dT": -1.17,
+      "dtheta_korr": 2.0
      },
      "30": {
       "beta": 0.0,
@@ -2130,7 +2154,7 @@
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.28,
+      "dT": 0.38,
       "dtheta_korr": 0.6
      },
      "60": {
@@ -2183,19 +2207,19 @@
     }
    },
    "Pálmonostora": {
-    "dS_mm": 10.5,
-    "dS_korr_mm": 10.5,
-    "arany_korr": 0.769,
+    "dS_mm": 10.7,
+    "dS_korr_mm": 10.7,
+    "arany_korr": 0.778,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.05,
+      "dT": -1.55,
       "dtheta_korr": 1.87
      },
      "20": {
       "beta": 0.0,
-      "dT": -0.78,
-      "dtheta_korr": 2.23
+      "dT": -0.88,
+      "dtheta_korr": 2.13
      },
      "30": {
       "beta": 0.0,
@@ -2210,24 +2234,24 @@
      "60": {
       "beta": 0.0,
       "dT": 0.57,
-      "dtheta_korr": 1.08
+      "dtheta_korr": 1.18
      },
      "75": {
       "beta": 0.0,
       "dT": 0.53,
-      "dtheta_korr": 0.6
+      "dtheta_korr": 0.7
      }
     }
    },
    "Ruzsa": {
-    "dS_mm": 3.3,
-    "dS_korr_mm": 3.3,
-    "arany_korr": 0.269,
+    "dS_mm": 3.6,
+    "dS_korr_mm": 3.6,
+    "arany_korr": 0.291,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -1.4,
-      "dtheta_korr": 1.0
+      "dT": -1.6,
+      "dtheta_korr": 0.9
      },
      "20": {
       "beta": 0.0,
@@ -2237,16 +2261,16 @@
      "30": {
       "beta": 0.0,
       "dT": -0.33,
-      "dtheta_korr": 0.52
+      "dtheta_korr": 0.62
      },
      "45": {
       "beta": 0.0,
       "dT": 0.08,
-      "dtheta_korr": 0.22
+      "dtheta_korr": 0.42
      },
      "60": {
       "beta": 0.0,
-      "dT": 0.57,
+      "dT": 0.47,
       "dtheta_korr": 0.1
      },
      "75": {
@@ -2257,18 +2281,18 @@
     }
    },
    "Tázlár": {
-    "dS_mm": 7.9,
-    "dS_korr_mm": 7.9,
-    "arany_korr": 0.433,
+    "dS_mm": 8.0,
+    "dS_korr_mm": 8.0,
+    "arany_korr": 0.437,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -2.22,
+      "dT": -2.72,
       "dtheta_korr": 1.38
      },
      "20": {
       "beta": 0.0,
-      "dT": -1.93,
+      "dT": -2.13,
       "dtheta_korr": 0.8
      },
      "30": {
@@ -2279,44 +2303,44 @@
      "45": {
       "beta": 0.0,
       "dT": -0.47,
-      "dtheta_korr": 1.3
+      "dtheta_korr": 1.2
      },
      "60": {
       "beta": 0.0,
       "dT": -0.05,
-      "dtheta_korr": 1.2
+      "dtheta_korr": 1.3
      },
      "75": {
       "beta": 0.0,
       "dT": 0.37,
-      "dtheta_korr": 0.3
+      "dtheta_korr": 0.4
      }
     }
    },
    "Városföld": {
     "dS_mm": 14.5,
     "dS_korr_mm": 14.5,
-    "arany_korr": 0.934,
+    "arany_korr": 0.932,
     "szintek": {
      "10": {
       "beta": 0.0,
-      "dT": -0.97,
-      "dtheta_korr": 3.77
+      "dT": -1.37,
+      "dtheta_korr": 3.67
      },
      "20": {
       "beta": 0.0,
       "dT": -0.15,
-      "dtheta_korr": 2.95
+      "dtheta_korr": 2.85
      },
      "30": {
       "beta": 0.0,
-      "dT": 0.35,
+      "dT": 0.45,
       "dtheta_korr": 1.95
      },
      "45": {
       "beta": 0.0,
-      "dT": 0.87,
-      "dtheta_korr": 1.0
+      "dT": 0.77,
+      "dtheta_korr": 1.1
      },
      "60": {
       "beta": 0.0,
@@ -2326,7 +2350,7 @@
      "75": {
       "beta": 0.0,
       "dT": 0.8,
-      "dtheta_korr": 0.78
+      "dtheta_korr": 0.88
      }
     }
    }
@@ -2340,52 +2364,52 @@
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 79,
+       "n": 80,
        "perz_cm": 2.9,
-       "ovsz_cm": 3.1,
+       "ovsz_cm": 3.0,
        "lap_cm": 3.3
       },
       "24-48": {
-       "n": 74,
+       "n": 75,
        "perz_cm": 9.0,
-       "ovsz_cm": 8.1,
-       "lap_cm": 6.6
+       "ovsz_cm": 8.2,
+       "lap_cm": 6.8
       },
       "48-96": {
-       "n": 138,
-       "perz_cm": 12.6,
-       "ovsz_cm": 18.3,
-       "lap_cm": 11.6
+       "n": 140,
+       "perz_cm": 12.5,
+       "ovsz_cm": 18.6,
+       "lap_cm": 11.5
       },
       "96-200": {
-       "n": 122,
-       "perz_cm": 17.2,
-       "ovsz_cm": 27.5,
-       "lap_cm": 15.7
+       "n": 124,
+       "perz_cm": 17.1,
+       "ovsz_cm": 27.6,
+       "lap_cm": 15.6
       }
      },
-     "n": 413,
-     "rmse_perz_cm": 12.5,
-     "rmse_ovsz_cm": 18.7,
-     "rmse_lap_cm": 11.3
+     "n": 419,
+     "rmse_perz_cm": 12.4,
+     "rmse_ovsz_cm": 18.8,
+     "rmse_lap_cm": 11.2
     },
-    "par_db": 2370,
+    "par_db": 2376,
     "teszt_tol": "2026-12-05 12:00:00",
-    "rmse_ovsz_cm": 18.2,
+    "rmse_ovsz_cm": 18.3,
     "rmse_javitott_cm": 11.0,
     "ovsz_sav_lefedettseg": 0.7,
     "tanult_sav": {
      "0-24": [
-      -2.8,
-      2.9
+      -2.7,
+      2.8
      ],
      "24-48": [
-      -4.5,
-      7.6
+      -4.4,
+      8.9
      ],
      "48-96": [
       -5.2,
-      19.2
+      19.1
      ],
      "96-200": [
       -4.6,
@@ -2397,193 +2421,193 @@
       "ido": "2026-12-25 12:00:00",
       "ovsz_cm": -95.0,
       "sav_ovsz": 1.3,
-      "javitott_cm": -92.7,
-      "also": -95.5,
-      "felso": -89.8
+      "javitott_cm": -92.5,
+      "also": -95.2,
+      "felso": -89.7
      },
      {
       "ido": "2026-12-25 18:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 2.6,
-      "javitott_cm": -94.3,
-      "also": -97.1,
-      "felso": -91.4
+      "javitott_cm": -94.7,
+      "also": -97.4,
+      "felso": -91.9
      },
      {
       "ido": "2026-12-26 00:00:00",
       "ovsz_cm": -99.0,
       "sav_ovsz": 3.8,
-      "javitott_cm": -96.4,
-      "also": -99.2,
-      "felso": -93.5
+      "javitott_cm": -96.8,
+      "also": -99.5,
+      "felso": -94.0
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": -99.0,
       "sav_ovsz": 5.1,
-      "javitott_cm": -97.6,
-      "also": -100.4,
+      "javitott_cm": -97.5,
+      "also": -100.2,
       "felso": -94.7
      },
      {
       "ido": "2026-12-26 12:00:00",
       "ovsz_cm": -100.0,
       "sav_ovsz": 6.7,
-      "javitott_cm": -99.2,
-      "also": -103.7,
-      "felso": -91.6
+      "javitott_cm": -98.4,
+      "also": -102.8,
+      "felso": -89.5
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": -100.0,
       "sav_ovsz": 8.3,
-      "javitott_cm": -99.6,
-      "also": -104.1,
-      "felso": -92.0
+      "javitott_cm": -98.4,
+      "also": -102.8,
+      "felso": -89.5
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": -101.0,
       "sav_ovsz": 9.9,
-      "javitott_cm": -99.9,
-      "also": -104.4,
-      "felso": -92.3
+      "javitott_cm": -98.7,
+      "also": -103.1,
+      "felso": -89.8
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": -101.0,
       "sav_ovsz": 11.5,
-      "javitott_cm": -99.0,
-      "also": -103.5,
-      "felso": -91.4
+      "javitott_cm": -98.3,
+      "also": -102.7,
+      "felso": -89.4
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": -102.0,
       "sav_ovsz": 13.0,
-      "javitott_cm": -98.6,
-      "also": -103.8,
-      "felso": -79.4
+      "javitott_cm": -98.4,
+      "also": -103.6,
+      "felso": -79.3
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": -104.0,
       "sav_ovsz": 14.5,
-      "javitott_cm": -99.3,
-      "also": -104.5,
-      "felso": -80.1
+      "javitott_cm": -99.4,
+      "also": -104.6,
+      "felso": -80.3
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": -105.0,
       "sav_ovsz": 16.0,
-      "javitott_cm": -100.0,
-      "also": -105.2,
-      "felso": -80.8
+      "javitott_cm": -100.2,
+      "also": -105.4,
+      "felso": -81.1
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": -106.0,
       "sav_ovsz": 17.5,
-      "javitott_cm": -101.4,
-      "also": -106.6,
-      "felso": -82.2
+      "javitott_cm": -102.0,
+      "also": -107.2,
+      "felso": -82.9
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": -108.0,
       "sav_ovsz": 18.6,
-      "javitott_cm": -105.1,
-      "also": -110.3,
-      "felso": -85.9
+      "javitott_cm": -106.7,
+      "also": -111.9,
+      "felso": -87.6
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": -109.0,
       "sav_ovsz": 19.8,
-      "javitott_cm": -106.7,
-      "also": -111.9,
-      "felso": -87.5
+      "javitott_cm": -109.5,
+      "also": -114.7,
+      "felso": -90.4
      },
      {
       "ido": "2026-12-29 00:00:00",
       "ovsz_cm": -110.0,
       "sav_ovsz": 20.9,
-      "javitott_cm": -106.8,
-      "also": -112.0,
-      "felso": -87.6
+      "javitott_cm": -110.4,
+      "also": -115.6,
+      "felso": -91.3
      },
      {
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": -112.0,
       "sav_ovsz": 22.1,
-      "javitott_cm": -106.7,
-      "also": -111.9,
-      "felso": -87.5
+      "javitott_cm": -110.3,
+      "also": -115.5,
+      "felso": -91.2
      },
      {
       "ido": "2026-12-29 12:00:00",
       "ovsz_cm": -113.0,
       "sav_ovsz": 22.8,
-      "javitott_cm": -104.5,
-      "also": -109.1,
-      "felso": -77.2
+      "javitott_cm": -107.3,
+      "also": -111.9,
+      "felso": -80.0
      },
      {
       "ido": "2026-12-29 18:00:00",
       "ovsz_cm": -115.0,
       "sav_ovsz": 23.6,
-      "javitott_cm": -105.7,
-      "also": -110.3,
-      "felso": -78.4
+      "javitott_cm": -107.9,
+      "also": -112.5,
+      "felso": -80.6
      },
      {
       "ido": "2026-12-30 00:00:00",
       "ovsz_cm": -115.0,
       "sav_ovsz": 24.3,
-      "javitott_cm": -102.8,
-      "also": -107.4,
-      "felso": -75.5
+      "javitott_cm": -104.9,
+      "also": -109.5,
+      "felso": -77.6
      },
      {
       "ido": "2026-12-30 06:00:00",
       "ovsz_cm": -116.0,
       "sav_ovsz": 25.0,
-      "javitott_cm": -105.4,
-      "also": -110.0,
-      "felso": -78.1
+      "javitott_cm": -107.8,
+      "also": -112.4,
+      "felso": -80.5
      },
      {
       "ido": "2026-12-30 12:00:00",
       "ovsz_cm": -116.0,
       "sav_ovsz": 25.9,
-      "javitott_cm": -105.5,
-      "also": -110.1,
-      "felso": -78.2
+      "javitott_cm": -108.1,
+      "also": -112.7,
+      "felso": -80.8
      },
      {
       "ido": "2026-12-30 18:00:00",
       "ovsz_cm": -117.0,
       "sav_ovsz": 26.9,
-      "javitott_cm": -110.1,
-      "also": -114.7,
-      "felso": -82.8
+      "javitott_cm": -114.5,
+      "also": -119.1,
+      "felso": -87.2
      },
      {
       "ido": "2026-12-31 00:00:00",
       "ovsz_cm": -117.0,
       "sav_ovsz": 27.8,
-      "javitott_cm": -110.8,
-      "also": -115.4,
-      "felso": -83.5
+      "javitott_cm": -117.0,
+      "also": -121.6,
+      "felso": -89.7
      },
      {
       "ido": "2026-12-31 06:00:00",
       "ovsz_cm": -117.0,
       "sav_ovsz": 28.8,
-      "javitott_cm": -110.6,
-      "also": -115.2,
-      "felso": -83.3
+      "javitott_cm": -117.0,
+      "also": -121.6,
+      "felso": -89.7
      }
     ]
    },
@@ -2593,56 +2617,56 @@
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 78,
-       "perz_cm": 13.4,
-       "ovsz_cm": 2.4,
-       "lap_cm": 2.4
+       "n": 79,
+       "perz_cm": 13.3,
+       "ovsz_cm": 2.7,
+       "lap_cm": 2.7
       },
       "24-48": {
-       "n": 73,
-       "perz_cm": 37.0,
+       "n": 74,
+       "perz_cm": 36.7,
        "ovsz_cm": 7.2,
        "lap_cm": 7.2
       },
       "48-96": {
-       "n": 136,
-       "perz_cm": 60.5,
-       "ovsz_cm": 23.2,
-       "lap_cm": 23.2
+       "n": 138,
+       "perz_cm": 60.1,
+       "ovsz_cm": 23.0,
+       "lap_cm": 23.0
       },
       "96-200": {
-       "n": 120,
-       "perz_cm": 87.9,
-       "ovsz_cm": 29.5,
-       "lap_cm": 29.5
+       "n": 122,
+       "perz_cm": 87.2,
+       "ovsz_cm": 29.3,
+       "lap_cm": 29.3
       }
      },
-     "n": 407,
-     "rmse_perz_cm": 61.5,
-     "rmse_ovsz_cm": 21.1,
-     "rmse_lap_cm": 21.1
+     "n": 413,
+     "rmse_perz_cm": 61.1,
+     "rmse_ovsz_cm": 21.0,
+     "rmse_lap_cm": 21.0
     },
-    "par_db": 2220,
+    "par_db": 2226,
     "teszt_tol": "2026-12-05 12:00:00",
-    "rmse_ovsz_cm": 20.6,
-    "rmse_javitott_cm": 29.2,
-    "ovsz_sav_lefedettseg": 0.55,
+    "rmse_ovsz_cm": 20.5,
+    "rmse_javitott_cm": 29.0,
+    "ovsz_sav_lefedettseg": 0.56,
     "tanult_sav": {
      "0-24": [
-      -2.0,
-      4.0
+      -2.9,
+      3.9
      ],
      "24-48": [
-      -2.4,
-      11.4
+      -2.3,
+      11.3
      ],
      "48-96": [
-      -18.7,
-      36.4
+      -18.5,
+      36.0
      ],
      "96-200": [
       -12.0,
-      57.3
+      57.1
      ]
     },
     "pontok": [
@@ -2651,128 +2675,128 @@
       "ovsz_cm": 196.0,
       "sav_ovsz": 0.6,
       "javitott_cm": 196.0,
-      "also": 194.0,
-      "felso": 200.0
+      "also": 193.1,
+      "felso": 199.9
      },
      {
       "ido": "2026-12-25 18:00:00",
       "ovsz_cm": 196.0,
       "sav_ovsz": 1.1,
       "javitott_cm": 196.0,
-      "also": 194.0,
-      "felso": 200.0
+      "also": 193.1,
+      "felso": 199.9
      },
      {
       "ido": "2026-12-26 00:00:00",
       "ovsz_cm": 198.0,
       "sav_ovsz": 1.7,
       "javitott_cm": 198.0,
-      "also": 196.0,
-      "felso": 202.0
+      "also": 195.1,
+      "felso": 201.9
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": 203.0,
       "sav_ovsz": 2.3,
       "javitott_cm": 203.0,
-      "also": 201.0,
-      "felso": 207.0
+      "also": 200.1,
+      "felso": 206.9
      },
      {
       "ido": "2026-12-26 12:00:00",
       "ovsz_cm": 215.0,
       "sav_ovsz": 3.5,
       "javitott_cm": 215.0,
-      "also": 212.6,
-      "felso": 226.4
+      "also": 212.7,
+      "felso": 226.3
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": 233.0,
       "sav_ovsz": 4.8,
       "javitott_cm": 233.0,
-      "also": 230.6,
-      "felso": 244.4
+      "also": 230.7,
+      "felso": 244.3
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": 258.0,
       "sav_ovsz": 6.0,
       "javitott_cm": 258.0,
-      "also": 255.6,
-      "felso": 269.4
+      "also": 255.7,
+      "felso": 269.3
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": 285.0,
       "sav_ovsz": 7.2,
       "javitott_cm": 285.0,
-      "also": 282.6,
-      "felso": 296.4
+      "also": 282.7,
+      "felso": 296.3
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": 316.0,
       "sav_ovsz": 8.6,
       "javitott_cm": 316.0,
-      "also": 297.3,
-      "felso": 352.4
+      "also": 297.5,
+      "felso": 352.0
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": 346.0,
       "sav_ovsz": 10.0,
       "javitott_cm": 346.0,
-      "also": 327.3,
-      "felso": 382.4
+      "also": 327.5,
+      "felso": 382.0
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": 369.0,
       "sav_ovsz": 11.4,
       "javitott_cm": 369.0,
-      "also": 350.3,
-      "felso": 405.4
+      "also": 350.5,
+      "felso": 405.0
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": 386.0,
       "sav_ovsz": 12.7,
       "javitott_cm": 386.0,
-      "also": 367.3,
-      "felso": 422.4
+      "also": 367.5,
+      "felso": 422.0
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": 398.0,
       "sav_ovsz": 13.9,
       "javitott_cm": 398.0,
-      "also": 379.3,
-      "felso": 434.4
+      "also": 379.5,
+      "felso": 434.0
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": 403.0,
       "sav_ovsz": 15.0,
       "javitott_cm": 403.0,
-      "also": 384.3,
-      "felso": 439.4
+      "also": 384.5,
+      "felso": 439.0
      },
      {
       "ido": "2026-12-29 00:00:00",
       "ovsz_cm": 403.0,
       "sav_ovsz": 16.1,
       "javitott_cm": 403.0,
-      "also": 384.3,
-      "felso": 439.4
+      "also": 384.5,
+      "felso": 439.0
      },
      {
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": 398.0,
       "sav_ovsz": 17.3,
       "javitott_cm": 398.0,
-      "also": 379.3,
-      "felso": 434.4
+      "also": 379.5,
+      "felso": 434.0
      },
      {
       "ido": "2026-12-29 12:00:00",
@@ -2780,7 +2804,7 @@
       "sav_ovsz": 18.4,
       "javitott_cm": 391.0,
       "also": 379.0,
-      "felso": 448.3
+      "felso": 448.1
      },
      {
       "ido": "2026-12-29 18:00:00",
@@ -2788,7 +2812,7 @@
       "sav_ovsz": 19.5,
       "javitott_cm": 381.0,
       "also": 369.0,
-      "felso": 438.3
+      "felso": 438.1
      },
      {
       "ido": "2026-12-30 00:00:00",
@@ -2796,7 +2820,7 @@
       "sav_ovsz": 20.6,
       "javitott_cm": 370.0,
       "also": 358.0,
-      "felso": 427.3
+      "felso": 427.1
      },
      {
       "ido": "2026-12-30 06:00:00",
@@ -2804,7 +2828,7 @@
       "sav_ovsz": 21.8,
       "javitott_cm": 358.0,
       "also": 346.0,
-      "felso": 415.3
+      "felso": 415.1
      },
      {
       "ido": "2026-12-30 12:00:00",
@@ -2812,7 +2836,7 @@
       "sav_ovsz": 22.7,
       "javitott_cm": 346.0,
       "also": 334.0,
-      "felso": 403.3
+      "felso": 403.1
      },
      {
       "ido": "2026-12-30 18:00:00",
@@ -2820,7 +2844,7 @@
       "sav_ovsz": 23.7,
       "javitott_cm": 333.0,
       "also": 321.0,
-      "felso": 390.3
+      "felso": 390.1
      },
      {
       "ido": "2026-12-31 00:00:00",
@@ -2828,7 +2852,7 @@
       "sav_ovsz": 24.6,
       "javitott_cm": 320.0,
       "also": 308.0,
-      "felso": 377.3
+      "felso": 377.1
      },
      {
       "ido": "2026-12-31 06:00:00",
@@ -2836,7 +2860,7 @@
       "sav_ovsz": 25.5,
       "javitott_cm": 308.0,
       "also": 296.0,
-      "felso": 365.3
+      "felso": 365.1
      }
     ]
    },
@@ -2846,38 +2870,38 @@
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 79,
+       "n": 80,
        "perz_cm": 2.6,
        "ovsz_cm": 2.4,
        "lap_cm": 2.7
       },
       "24-48": {
-       "n": 74,
+       "n": 75,
        "perz_cm": 4.9,
        "ovsz_cm": 4.7,
        "lap_cm": 3.4
       },
       "48-96": {
-       "n": 136,
+       "n": 138,
        "perz_cm": 8.4,
        "ovsz_cm": 8.6,
-       "lap_cm": 5.0
+       "lap_cm": 4.9
       },
       "96-200": {
-       "n": 120,
-       "perz_cm": 10.5,
-       "ovsz_cm": 7.9,
+       "n": 122,
+       "perz_cm": 10.8,
+       "ovsz_cm": 8.4,
        "lap_cm": 6.8
       }
      },
-     "n": 409,
-     "rmse_perz_cm": 7.8,
-     "rmse_ovsz_cm": 6.9,
+     "n": 415,
+     "rmse_perz_cm": 8.0,
+     "rmse_ovsz_cm": 7.1,
      "rmse_lap_cm": 5.0
     },
-    "par_db": 2371,
+    "par_db": 2377,
     "teszt_tol": "2026-12-05 12:00:00",
-    "rmse_ovsz_cm": 7.4,
+    "rmse_ovsz_cm": 7.5,
     "rmse_javitott_cm": 5.1,
     "ovsz_sav_lefedettseg": 0.94,
     "tanult_sav": {
@@ -2887,14 +2911,14 @@
      ],
      "24-48": [
       -2.1,
-      6.0
+      5.9
      ],
      "48-96": [
       -2.1,
       6.5
      ],
      "96-200": [
-      -2.6,
+      -2.5,
       13.7
      ]
     },
@@ -2903,113 +2927,113 @@
       "ido": "2026-12-25 12:00:00",
       "ovsz_cm": -81.0,
       "sav_ovsz": 2.2,
-      "javitott_cm": -83.3,
-      "also": -85.1,
-      "felso": -79.3
+      "javitott_cm": -82.0,
+      "also": -83.8,
+      "felso": -78.0
      },
      {
       "ido": "2026-12-25 18:00:00",
       "ovsz_cm": -83.0,
       "sav_ovsz": 4.5,
-      "javitott_cm": -83.1,
-      "also": -84.9,
-      "felso": -79.1
+      "javitott_cm": -82.6,
+      "also": -84.4,
+      "felso": -78.6
      },
      {
       "ido": "2026-12-26 00:00:00",
       "ovsz_cm": -86.0,
       "sav_ovsz": 6.7,
-      "javitott_cm": -82.4,
-      "also": -84.2,
-      "felso": -78.4
+      "javitott_cm": -82.8,
+      "also": -84.6,
+      "felso": -78.8
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": -89.0,
       "sav_ovsz": 9.0,
-      "javitott_cm": -83.3,
-      "also": -85.1,
-      "felso": -79.3
+      "javitott_cm": -85.2,
+      "also": -87.0,
+      "felso": -81.2
      },
      {
       "ido": "2026-12-26 12:00:00",
       "ovsz_cm": -92.0,
       "sav_ovsz": 10.3,
-      "javitott_cm": -86.4,
-      "also": -88.5,
-      "felso": -80.4
+      "javitott_cm": -84.6,
+      "also": -86.7,
+      "felso": -78.7
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": -92.0,
       "sav_ovsz": 11.7,
-      "javitott_cm": -86.4,
-      "also": -88.5,
-      "felso": -80.4
+      "javitott_cm": -84.0,
+      "also": -86.1,
+      "felso": -78.1
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": -92.0,
       "sav_ovsz": 13.0,
-      "javitott_cm": -86.0,
-      "also": -88.1,
-      "felso": -80.0
+      "javitott_cm": -84.0,
+      "also": -86.1,
+      "felso": -78.1
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": -92.0,
       "sav_ovsz": 14.4,
-      "javitott_cm": -85.9,
-      "also": -88.0,
-      "felso": -79.9
+      "javitott_cm": -84.4,
+      "also": -86.5,
+      "felso": -78.5
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": -93.0,
       "sav_ovsz": 15.1,
-      "javitott_cm": -87.7,
-      "also": -89.8,
-      "felso": -81.2
+      "javitott_cm": -85.8,
+      "also": -87.9,
+      "felso": -79.3
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": -94.0,
       "sav_ovsz": 15.8,
-      "javitott_cm": -89.4,
-      "also": -91.5,
-      "felso": -82.9
+      "javitott_cm": -87.6,
+      "also": -89.7,
+      "felso": -81.1
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": -94.0,
       "sav_ovsz": 16.5,
-      "javitott_cm": -89.6,
-      "also": -91.7,
-      "felso": -83.1
+      "javitott_cm": -88.8,
+      "also": -90.9,
+      "felso": -82.3
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": -95.0,
       "sav_ovsz": 17.2,
-      "javitott_cm": -90.8,
-      "also": -92.9,
-      "felso": -84.3
+      "javitott_cm": -90.0,
+      "also": -92.1,
+      "felso": -83.5
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": -96.0,
       "sav_ovsz": 17.6,
-      "javitott_cm": -91.6,
-      "also": -93.7,
-      "felso": -85.1
+      "javitott_cm": -91.2,
+      "also": -93.3,
+      "felso": -84.7
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 18.0,
-      "javitott_cm": -92.2,
-      "also": -94.3,
-      "felso": -85.7
+      "javitott_cm": -92.0,
+      "also": -94.1,
+      "felso": -85.5
      },
      {
       "ido": "2026-12-29 00:00:00",
@@ -3023,73 +3047,73 @@
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": -98.0,
       "sav_ovsz": 18.8,
-      "javitott_cm": -91.6,
-      "also": -93.7,
-      "felso": -85.1
+      "javitott_cm": -91.9,
+      "also": -94.0,
+      "felso": -85.4
      },
      {
       "ido": "2026-12-29 12:00:00",
       "ovsz_cm": -98.0,
       "sav_ovsz": 19.0,
-      "javitott_cm": -90.6,
-      "also": -93.2,
-      "felso": -76.9
+      "javitott_cm": -90.8,
+      "also": -93.3,
+      "felso": -77.1
      },
      {
       "ido": "2026-12-29 18:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 19.3,
-      "javitott_cm": -88.5,
-      "also": -91.1,
-      "felso": -74.8
+      "javitott_cm": -88.2,
+      "also": -90.7,
+      "felso": -74.5
      },
      {
       "ido": "2026-12-30 00:00:00",
       "ovsz_cm": -96.0,
       "sav_ovsz": 19.5,
-      "javitott_cm": -86.3,
-      "also": -88.9,
-      "felso": -72.6
+      "javitott_cm": -85.5,
+      "also": -88.0,
+      "felso": -71.8
      },
      {
       "ido": "2026-12-30 06:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 19.7,
-      "javitott_cm": -86.2,
-      "also": -88.8,
-      "felso": -72.5
+      "javitott_cm": -85.3,
+      "also": -87.8,
+      "felso": -71.6
      },
      {
       "ido": "2026-12-30 12:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 20.5,
-      "javitott_cm": -85.4,
-      "also": -88.0,
-      "felso": -71.7
+      "javitott_cm": -85.2,
+      "also": -87.7,
+      "felso": -71.5
      },
      {
       "ido": "2026-12-30 18:00:00",
       "ovsz_cm": -97.0,
       "sav_ovsz": 21.2,
-      "javitott_cm": -85.0,
-      "also": -87.6,
-      "felso": -71.3
+      "javitott_cm": -85.7,
+      "also": -88.2,
+      "felso": -72.0
      },
      {
       "ido": "2026-12-31 00:00:00",
       "ovsz_cm": -98.0,
       "sav_ovsz": 22.0,
-      "javitott_cm": -85.9,
-      "also": -88.5,
-      "felso": -72.2
+      "javitott_cm": -87.5,
+      "also": -90.0,
+      "felso": -73.8
      },
      {
       "ido": "2026-12-31 06:00:00",
       "ovsz_cm": -98.0,
       "sav_ovsz": 22.7,
-      "javitott_cm": -85.9,
-      "also": -88.5,
-      "felso": -72.2
+      "javitott_cm": -87.9,
+      "also": -90.4,
+      "felso": -74.2
      }
     ]
    },
@@ -3099,56 +3123,56 @@
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 79,
-       "perz_cm": 11.7,
+       "n": 80,
+       "perz_cm": 11.6,
        "ovsz_cm": 3.7,
        "lap_cm": 5.8
       },
       "24-48": {
-       "n": 74,
-       "perz_cm": 34.0,
+       "n": 75,
+       "perz_cm": 33.9,
        "ovsz_cm": 9.2,
-       "lap_cm": 11.8
+       "lap_cm": 11.7
       },
       "48-96": {
-       "n": 138,
-       "perz_cm": 63.9,
-       "ovsz_cm": 17.8,
-       "lap_cm": 14.6
+       "n": 140,
+       "perz_cm": 63.5,
+       "ovsz_cm": 17.6,
+       "lap_cm": 14.5
       },
       "96-200": {
-       "n": 122,
-       "perz_cm": 98.3,
+       "n": 124,
+       "perz_cm": 97.5,
        "ovsz_cm": 36.7,
-       "lap_cm": 34.2
+       "lap_cm": 34.1
       }
      },
-     "n": 413,
-     "rmse_perz_cm": 66.7,
+     "n": 419,
+     "rmse_perz_cm": 66.3,
      "rmse_ovsz_cm": 22.8,
-     "rmse_lap_cm": 21.2
+     "rmse_lap_cm": 21.1
     },
-    "par_db": 2358,
+    "par_db": 2364,
     "teszt_tol": "2026-12-05 12:00:00",
     "rmse_ovsz_cm": 22.2,
     "rmse_javitott_cm": 20.6,
     "ovsz_sav_lefedettseg": 0.48,
     "tanult_sav": {
      "0-24": [
-      -6.5,
+      -6.4,
       7.4
      ],
      "24-48": [
-      -5.6,
-      18.0
+      -5.5,
+      17.6
      ],
      "48-96": [
-      -12.1,
-      23.4
+      -12.9,
+      23.1
      ],
      "96-200": [
-      -28.1,
-      54.9
+      -27.4,
+      54.8
      ]
     },
     "pontok": [
@@ -3156,223 +3180,223 @@
       "ido": "2026-12-25 12:00:00",
       "ovsz_cm": 236.0,
       "sav_ovsz": 0.5,
-      "javitott_cm": 233.0,
-      "also": 226.5,
-      "felso": 240.4
+      "javitott_cm": 236.4,
+      "also": 230.0,
+      "felso": 243.8
      },
      {
       "ido": "2026-12-25 18:00:00",
       "ovsz_cm": 238.0,
       "sav_ovsz": 1.0,
-      "javitott_cm": 234.1,
-      "also": 227.6,
-      "felso": 241.5
+      "javitott_cm": 238.3,
+      "also": 231.9,
+      "felso": 245.7
      },
      {
       "ido": "2026-12-26 00:00:00",
       "ovsz_cm": 239.0,
       "sav_ovsz": 1.6,
-      "javitott_cm": 235.1,
-      "also": 228.6,
-      "felso": 242.5
+      "javitott_cm": 239.3,
+      "also": 232.9,
+      "felso": 246.7
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": 239.0,
       "sav_ovsz": 2.1,
-      "javitott_cm": 235.7,
-      "also": 229.2,
-      "felso": 243.1
+      "javitott_cm": 239.3,
+      "also": 232.9,
+      "felso": 246.7
      },
      {
       "ido": "2026-12-26 12:00:00",
       "ovsz_cm": 238.0,
       "sav_ovsz": 2.8,
-      "javitott_cm": 235.5,
-      "also": 229.9,
-      "felso": 253.5
+      "javitott_cm": 238.3,
+      "also": 232.8,
+      "felso": 255.9
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": 238.0,
       "sav_ovsz": 3.5,
-      "javitott_cm": 236.1,
-      "also": 230.5,
-      "felso": 254.1
+      "javitott_cm": 238.4,
+      "also": 232.9,
+      "felso": 256.0
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": 237.0,
       "sav_ovsz": 4.2,
-      "javitott_cm": 235.3,
-      "also": 229.7,
-      "felso": 253.3
+      "javitott_cm": 237.4,
+      "also": 231.9,
+      "felso": 255.0
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": 238.0,
       "sav_ovsz": 4.9,
-      "javitott_cm": 236.4,
-      "also": 230.8,
-      "felso": 254.4
+      "javitott_cm": 238.8,
+      "also": 233.3,
+      "felso": 256.4
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": 240.0,
       "sav_ovsz": 5.5,
-      "javitott_cm": 238.4,
-      "also": 226.3,
-      "felso": 261.8
+      "javitott_cm": 241.7,
+      "also": 228.8,
+      "felso": 264.8
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": 246.0,
       "sav_ovsz": 6.2,
-      "javitott_cm": 244.4,
-      "also": 232.3,
-      "felso": 267.8
+      "javitott_cm": 249.9,
+      "also": 237.0,
+      "felso": 273.0
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": 255.0,
       "sav_ovsz": 6.9,
-      "javitott_cm": 253.1,
-      "also": 241.0,
-      "felso": 276.5
+      "javitott_cm": 261.1,
+      "also": 248.2,
+      "felso": 284.2
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": 268.0,
       "sav_ovsz": 7.6,
-      "javitott_cm": 264.3,
-      "also": 252.2,
-      "felso": 287.7
+      "javitott_cm": 273.2,
+      "also": 260.3,
+      "felso": 296.3
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": 286.0,
       "sav_ovsz": 8.7,
-      "javitott_cm": 276.9,
-      "also": 264.8,
-      "felso": 300.3
+      "javitott_cm": 283.0,
+      "also": 270.1,
+      "felso": 306.1
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": 308.0,
       "sav_ovsz": 9.7,
-      "javitott_cm": 291.6,
-      "also": 279.5,
-      "felso": 315.0
+      "javitott_cm": 291.3,
+      "also": 278.4,
+      "felso": 314.4
      },
      {
       "ido": "2026-12-29 00:00:00",
       "ovsz_cm": 334.0,
       "sav_ovsz": 10.8,
-      "javitott_cm": 317.0,
-      "also": 304.9,
-      "felso": 340.4
+      "javitott_cm": 308.2,
+      "also": 295.3,
+      "felso": 331.3
      },
      {
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": 362.0,
       "sav_ovsz": 11.8,
-      "javitott_cm": 347.1,
-      "also": 335.0,
-      "felso": 370.5
+      "javitott_cm": 334.7,
+      "also": 321.8,
+      "felso": 357.8
      },
      {
       "ido": "2026-12-29 12:00:00",
       "ovsz_cm": 391.0,
       "sav_ovsz": 13.0,
-      "javitott_cm": 366.0,
-      "also": 337.9,
-      "felso": 420.9
+      "javitott_cm": 365.6,
+      "also": 338.2,
+      "felso": 420.4
      },
      {
       "ido": "2026-12-29 18:00:00",
       "ovsz_cm": 419.0,
       "sav_ovsz": 14.2,
-      "javitott_cm": 394.6,
-      "also": 366.5,
-      "felso": 449.5
+      "javitott_cm": 396.0,
+      "also": 368.6,
+      "felso": 450.8
      },
      {
       "ido": "2026-12-30 00:00:00",
       "ovsz_cm": 444.0,
       "sav_ovsz": 15.4,
-      "javitott_cm": 420.2,
-      "also": 392.1,
-      "felso": 475.1
+      "javitott_cm": 421.4,
+      "also": 394.0,
+      "felso": 476.2
      },
      {
       "ido": "2026-12-30 06:00:00",
       "ovsz_cm": 463.0,
       "sav_ovsz": 16.6,
-      "javitott_cm": 440.0,
-      "also": 411.9,
-      "felso": 494.9
+      "javitott_cm": 441.3,
+      "also": 413.9,
+      "felso": 496.1
      },
      {
       "ido": "2026-12-30 12:00:00",
       "ovsz_cm": 476.0,
       "sav_ovsz": 17.9,
-      "javitott_cm": 453.9,
-      "also": 425.8,
-      "felso": 508.8
+      "javitott_cm": 455.6,
+      "also": 428.2,
+      "felso": 510.4
      },
      {
       "ido": "2026-12-30 18:00:00",
       "ovsz_cm": 483.0,
       "sav_ovsz": 19.2,
-      "javitott_cm": 462.0,
-      "also": 433.9,
-      "felso": 516.9
+      "javitott_cm": 464.1,
+      "also": 436.7,
+      "felso": 518.9
      },
      {
       "ido": "2026-12-31 00:00:00",
       "ovsz_cm": 487.0,
       "sav_ovsz": 20.5,
-      "javitott_cm": 467.1,
-      "also": 439.0,
-      "felso": 522.0
+      "javitott_cm": 469.5,
+      "also": 442.1,
+      "felso": 524.3
      },
      {
       "ido": "2026-12-31 06:00:00",
       "ovsz_cm": 488.0,
       "sav_ovsz": 21.8,
-      "javitott_cm": 469.2,
-      "also": 441.1,
-      "felso": 524.1
+      "javitott_cm": 471.6,
+      "also": 444.2,
+      "felso": 526.4
      }
     ]
    },
    "Sarkad-Malomfok": {
-    "allapot": "javit",
-    "kiadas_db": 67,
+    "allapot": "ovsz_jobb",
+    "kiadas_db": 68,
     "viszonyitas": {
      "savok": {}
     },
-    "par_db": 738,
-    "teszt_tol": "2026-12-11 12:00:00",
-    "rmse_ovsz_cm": 35.0,
-    "rmse_javitott_cm": 31.8,
-    "ovsz_sav_lefedettseg": 0.6,
+    "par_db": 750,
+    "teszt_tol": "2026-12-12 12:00:00",
+    "rmse_ovsz_cm": 36.3,
+    "rmse_javitott_cm": 36.4,
+    "ovsz_sav_lefedettseg": 0.59,
     "tanult_sav": {
      "0-24": [
-      -7.2,
-      13.0
+      -12.3,
+      11.0
      ],
      "24-48": [
-      -24.3,
-      22.5
+      -29.0,
+      23.5
      ],
      "48-96": [
-      -29.7,
-      53.0
+      -29.0,
+      58.0
      ],
      "96-200": [
-      -18.2,
-      82.4
+      -13.3,
+      87.6
      ]
     },
     "pontok": [
@@ -3380,193 +3404,193 @@
       "ido": "2026-12-25 12:00:00",
       "ovsz_cm": 179.0,
       "sav_ovsz": 4.2,
-      "javitott_cm": 178.0,
-      "also": 170.8,
-      "felso": 191.0
+      "javitott_cm": 179.0,
+      "also": 166.7,
+      "felso": 190.0
      },
      {
       "ido": "2026-12-25 18:00:00",
       "ovsz_cm": 175.0,
       "sav_ovsz": 8.4,
-      "javitott_cm": 175.5,
-      "also": 168.3,
-      "felso": 188.5
+      "javitott_cm": 175.0,
+      "also": 162.7,
+      "felso": 186.0
      },
      {
       "ido": "2026-12-26 00:00:00",
       "ovsz_cm": 170.0,
       "sav_ovsz": 12.6,
-      "javitott_cm": 160.9,
-      "also": 153.7,
-      "felso": 173.9
+      "javitott_cm": 170.0,
+      "also": 157.7,
+      "felso": 181.0
      },
      {
       "ido": "2026-12-26 06:00:00",
       "ovsz_cm": 166.0,
       "sav_ovsz": 16.8,
-      "javitott_cm": 177.9,
-      "also": 170.7,
-      "felso": 190.9
+      "javitott_cm": 166.0,
+      "also": 153.7,
+      "felso": 177.0
      },
      {
       "ido": "2026-12-26 12:00:00",
       "ovsz_cm": 164.0,
       "sav_ovsz": 17.4,
-      "javitott_cm": 194.7,
-      "also": 170.4,
-      "felso": 217.2
+      "javitott_cm": 164.0,
+      "also": 135.0,
+      "felso": 187.5
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": 162.0,
       "sav_ovsz": 17.9,
-      "javitott_cm": 164.2,
-      "also": 139.9,
-      "felso": 186.7
+      "javitott_cm": 162.0,
+      "also": 133.0,
+      "felso": 185.5
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": 161.0,
       "sav_ovsz": 18.5,
-      "javitott_cm": 144.5,
-      "also": 120.2,
-      "felso": 167.0
+      "javitott_cm": 161.0,
+      "also": 132.0,
+      "felso": 184.5
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": 161.0,
       "sav_ovsz": 19.1,
-      "javitott_cm": 163.4,
-      "also": 139.1,
-      "felso": 185.9
+      "javitott_cm": 161.0,
+      "also": 132.0,
+      "felso": 184.5
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": 160.0,
       "sav_ovsz": 20.7,
-      "javitott_cm": 173.0,
-      "also": 143.3,
-      "felso": 226.0
+      "javitott_cm": 160.0,
+      "also": 131.0,
+      "felso": 218.0
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": 159.0,
       "sav_ovsz": 22.3,
-      "javitott_cm": 172.0,
-      "also": 142.3,
-      "felso": 225.0
+      "javitott_cm": 159.0,
+      "also": 130.0,
+      "felso": 217.0
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": 159.0,
       "sav_ovsz": 24.0,
-      "javitott_cm": 168.8,
-      "also": 139.1,
-      "felso": 221.8
+      "javitott_cm": 159.0,
+      "also": 130.0,
+      "felso": 217.0
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": 158.0,
       "sav_ovsz": 25.6,
-      "javitott_cm": 166.6,
-      "also": 136.9,
-      "felso": 219.6
+      "javitott_cm": 158.0,
+      "also": 129.0,
+      "felso": 216.0
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 26.8,
-      "javitott_cm": 167.9,
-      "also": 138.2,
-      "felso": 220.9
+      "javitott_cm": 157.0,
+      "also": 128.0,
+      "felso": 215.0
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 28.1,
-      "javitott_cm": 173.2,
-      "also": 143.5,
-      "felso": 226.2
+      "javitott_cm": 157.0,
+      "also": 128.0,
+      "felso": 215.0
      },
      {
       "ido": "2026-12-29 00:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 29.3,
-      "javitott_cm": 177.6,
-      "also": 147.9,
-      "felso": 230.6
+      "javitott_cm": 157.0,
+      "also": 128.0,
+      "felso": 215.0
      },
      {
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": 156.0,
       "sav_ovsz": 30.5,
-      "javitott_cm": 179.8,
-      "also": 150.1,
-      "felso": 232.8
+      "javitott_cm": 156.0,
+      "also": 127.0,
+      "felso": 214.0
      },
      {
       "ido": "2026-12-29 12:00:00",
       "ovsz_cm": 156.0,
       "sav_ovsz": 31.2,
-      "javitott_cm": 179.1,
-      "also": 160.9,
-      "felso": 261.5
+      "javitott_cm": 156.0,
+      "also": 142.7,
+      "felso": 243.6
      },
      {
       "ido": "2026-12-29 18:00:00",
       "ovsz_cm": 156.0,
       "sav_ovsz": 31.8,
-      "javitott_cm": 176.6,
-      "also": 158.4,
-      "felso": 259.0
+      "javitott_cm": 156.0,
+      "also": 142.7,
+      "felso": 243.6
      },
      {
       "ido": "2026-12-30 00:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 32.4,
-      "javitott_cm": 176.0,
-      "also": 157.8,
-      "felso": 258.4
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      },
      {
       "ido": "2026-12-30 06:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 33.0,
-      "javitott_cm": 180.3,
-      "also": 162.1,
-      "felso": 262.7
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      },
      {
       "ido": "2026-12-30 12:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 34.1,
-      "javitott_cm": 186.9,
-      "also": 168.7,
-      "felso": 269.3
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      },
      {
       "ido": "2026-12-30 18:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 35.1,
-      "javitott_cm": 186.8,
-      "also": 168.6,
-      "felso": 269.2
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      },
      {
       "ido": "2026-12-31 00:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 36.2,
-      "javitott_cm": 181.1,
-      "also": 162.9,
-      "felso": 263.5
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      },
      {
       "ido": "2026-12-31 06:00:00",
       "ovsz_cm": 157.0,
       "sav_ovsz": 37.2,
-      "javitott_cm": 184.7,
-      "also": 166.5,
-      "felso": 267.1
+      "javitott_cm": 157.0,
+      "also": 143.7,
+      "felso": 244.6
      }
     ]
    },
@@ -3576,56 +3600,56 @@
     "viszonyitas": {
      "savok": {
       "0-24": {
-       "n": 79,
-       "perz_cm": 16.2,
-       "ovsz_cm": 5.4,
-       "lap_cm": 5.4
+       "n": 80,
+       "perz_cm": 18.2,
+       "ovsz_cm": 5.7,
+       "lap_cm": 5.7
       },
       "24-48": {
-       "n": 74,
-       "perz_cm": 45.5,
-       "ovsz_cm": 12.7,
-       "lap_cm": 12.7
+       "n": 75,
+       "perz_cm": 49.1,
+       "ovsz_cm": 13.0,
+       "lap_cm": 13.0
       },
       "48-96": {
-       "n": 138,
-       "perz_cm": 79.9,
+       "n": 140,
+       "perz_cm": 85.2,
        "ovsz_cm": 35.5,
        "lap_cm": 35.5
       },
       "96-200": {
-       "n": 122,
-       "perz_cm": 99.4,
-       "ovsz_cm": 73.2,
-       "lap_cm": 73.2
+       "n": 124,
+       "perz_cm": 108.4,
+       "ovsz_cm": 76.7,
+       "lap_cm": 76.7
       }
      },
-     "n": 413,
-     "rmse_perz_cm": 74.0,
-     "rmse_ovsz_cm": 45.1,
-     "rmse_lap_cm": 45.1
+     "n": 419,
+     "rmse_perz_cm": 80.0,
+     "rmse_ovsz_cm": 46.9,
+     "rmse_lap_cm": 46.9
     },
-    "par_db": 2355,
+    "par_db": 2361,
     "teszt_tol": "2026-12-05 12:00:00",
-    "rmse_ovsz_cm": 44.1,
-    "rmse_javitott_cm": 55.9,
-    "ovsz_sav_lefedettseg": 0.81,
+    "rmse_ovsz_cm": 45.8,
+    "rmse_javitott_cm": 58.3,
+    "ovsz_sav_lefedettseg": 0.8,
     "tanult_sav": {
      "0-24": [
-      -7.9,
+      -7.8,
       4.0
      ],
      "24-48": [
-      -11.3,
-      16.9
+      -11.2,
+      19.0
      ],
      "48-96": [
-      -11.5,
-      33.5
+      -11.3,
+      35.3
      ],
      "96-200": [
-      -14.1,
-      150.5
+      -14.0,
+      154.5
      ]
     },
     "pontok": [
@@ -3634,7 +3658,7 @@
       "ovsz_cm": 79.0,
       "sav_ovsz": 2.4,
       "javitott_cm": 79.0,
-      "also": 71.1,
+      "also": 71.2,
       "felso": 83.0
      },
      {
@@ -3642,7 +3666,7 @@
       "ovsz_cm": 99.0,
       "sav_ovsz": 4.7,
       "javitott_cm": 99.0,
-      "also": 91.1,
+      "also": 91.2,
       "felso": 103.0
      },
      {
@@ -3650,7 +3674,7 @@
       "ovsz_cm": 118.0,
       "sav_ovsz": 7.1,
       "javitott_cm": 118.0,
-      "also": 110.1,
+      "also": 110.2,
       "felso": 122.0
      },
      {
@@ -3658,7 +3682,7 @@
       "ovsz_cm": 138.0,
       "sav_ovsz": 9.4,
       "javitott_cm": 138.0,
-      "also": 130.1,
+      "also": 130.2,
       "felso": 142.0
      },
      {
@@ -3666,160 +3690,160 @@
       "ovsz_cm": 157.0,
       "sav_ovsz": 11.3,
       "javitott_cm": 157.0,
-      "also": 145.7,
-      "felso": 173.9
+      "also": 145.8,
+      "felso": 176.0
      },
      {
       "ido": "2026-12-26 18:00:00",
       "ovsz_cm": 174.0,
       "sav_ovsz": 13.2,
       "javitott_cm": 174.0,
-      "also": 162.7,
-      "felso": 190.9
+      "also": 162.8,
+      "felso": 193.0
      },
      {
       "ido": "2026-12-27 00:00:00",
       "ovsz_cm": 188.0,
       "sav_ovsz": 15.1,
       "javitott_cm": 188.0,
-      "also": 176.7,
-      "felso": 204.9
+      "also": 176.8,
+      "felso": 207.0
      },
      {
       "ido": "2026-12-27 06:00:00",
       "ovsz_cm": 203.0,
       "sav_ovsz": 17.1,
       "javitott_cm": 203.0,
-      "also": 191.7,
-      "felso": 219.9
+      "also": 191.8,
+      "felso": 222.0
      },
      {
       "ido": "2026-12-27 12:00:00",
       "ovsz_cm": 213.0,
       "sav_ovsz": 18.5,
       "javitott_cm": 213.0,
-      "also": 201.5,
-      "felso": 246.5
+      "also": 201.7,
+      "felso": 248.3
      },
      {
       "ido": "2026-12-27 18:00:00",
       "ovsz_cm": 225.0,
       "sav_ovsz": 20.0,
       "javitott_cm": 225.0,
-      "also": 213.5,
-      "felso": 258.5
+      "also": 213.7,
+      "felso": 260.3
      },
      {
       "ido": "2026-12-28 00:00:00",
       "ovsz_cm": 233.0,
       "sav_ovsz": 21.5,
       "javitott_cm": 233.0,
-      "also": 221.5,
-      "felso": 266.5
+      "also": 221.7,
+      "felso": 268.3
      },
      {
       "ido": "2026-12-28 06:00:00",
       "ovsz_cm": 239.0,
       "sav_ovsz": 23.0,
       "javitott_cm": 239.0,
-      "also": 227.5,
-      "felso": 272.5
+      "also": 227.7,
+      "felso": 274.3
      },
      {
       "ido": "2026-12-28 12:00:00",
       "ovsz_cm": 243.0,
       "sav_ovsz": 23.9,
       "javitott_cm": 243.0,
-      "also": 231.5,
-      "felso": 276.5
+      "also": 231.7,
+      "felso": 278.3
      },
      {
       "ido": "2026-12-28 18:00:00",
       "ovsz_cm": 247.0,
       "sav_ovsz": 24.9,
       "javitott_cm": 247.0,
-      "also": 235.5,
-      "felso": 280.5
+      "also": 235.7,
+      "felso": 282.3
      },
      {
       "ido": "2026-12-29 00:00:00",
       "ovsz_cm": 245.0,
       "sav_ovsz": 25.8,
       "javitott_cm": 245.0,
-      "also": 233.5,
-      "felso": 278.5
+      "also": 233.7,
+      "felso": 280.3
      },
      {
       "ido": "2026-12-29 06:00:00",
       "ovsz_cm": 240.0,
       "sav_ovsz": 26.8,
       "javitott_cm": 240.0,
-      "also": 228.5,
-      "felso": 273.5
+      "also": 228.7,
+      "felso": 275.3
      },
      {
       "ido": "2026-12-29 12:00:00",
       "ovsz_cm": 238.0,
       "sav_ovsz": 28.0,
       "javitott_cm": 238.0,
-      "also": 223.9,
-      "felso": 388.5
+      "also": 224.0,
+      "felso": 392.5
      },
      {
       "ido": "2026-12-29 18:00:00",
       "ovsz_cm": 236.0,
       "sav_ovsz": 29.3,
       "javitott_cm": 236.0,
-      "also": 221.9,
-      "felso": 386.5
+      "also": 222.0,
+      "felso": 390.5
      },
      {
       "ido": "2026-12-30 00:00:00",
       "ovsz_cm": 231.0,
       "sav_ovsz": 30.5,
       "javitott_cm": 231.0,
-      "also": 216.9,
-      "felso": 381.5
+      "also": 217.0,
+      "felso": 385.5
      },
      {
       "ido": "2026-12-30 06:00:00",
       "ovsz_cm": 219.0,
       "sav_ovsz": 31.7,
       "javitott_cm": 219.0,
-      "also": 204.9,
-      "felso": 369.5
+      "also": 205.0,
+      "felso": 373.5
      },
      {
       "ido": "2026-12-30 12:00:00",
       "ovsz_cm": 210.0,
       "sav_ovsz": 33.4,
       "javitott_cm": 210.0,
-      "also": 195.9,
-      "felso": 360.5
+      "also": 196.0,
+      "felso": 364.5
      },
      {
       "ido": "2026-12-30 18:00:00",
       "ovsz_cm": 203.0,
       "sav_ovsz": 35.1,
       "javitott_cm": 203.0,
-      "also": 188.9,
-      "felso": 353.5
+      "also": 189.0,
+      "felso": 357.5
      },
      {
       "ido": "2026-12-31 00:00:00",
       "ovsz_cm": 193.0,
       "sav_ovsz": 36.9,
       "javitott_cm": 193.0,
-      "also": 178.9,
-      "felso": 343.5
+      "also": 179.0,
+      "felso": 347.5
      },
      {
       "ido": "2026-12-31 06:00:00",
       "ovsz_cm": 179.0,
       "sav_ovsz": 38.6,
       "javitott_cm": 179.0,
-      "also": 164.9,
-      "felso": 329.5
+      "also": 165.0,
+      "felso": 333.5
      }
     ]
    },
@@ -4079,20 +4103,20 @@
   },
   "kiadas_db": 102,
   "merokiadas_db": 714,
-  "par_db": 14338
+  "par_db": 14380
  },
  "szerkezet": {
-  "nap": "2026-12-24",
-  "napok_db": 127,
+  "nap": "2026-12-25",
+  "napok_db": 128,
   "pontszam": [
-   -213.7719,
-   9.2631,
-   2.9761,
-   -0.7597,
-   -4.0558,
-   -8.2184,
-   2.0751,
-   0.7466
+   -214.0351,
+   7.4465,
+   4.9737,
+   -2.1826,
+   0.366,
+   3.6789,
+   0.695,
+   -3.1633
   ],
   "mintazatok": [
    {
@@ -4100,9 +4124,9 @@
     "nev": "medenceszint",
     "felek": null,
     "arany": 0.8455,
-    "ertek_mm": -1.647,
+    "ertek_mm": -1.649,
     "pct": 9,
-    "szint_mm": 0.166
+    "szint_mm": 0.164
    },
    {
     "kulcs": "m2",
@@ -4112,8 +4136,8 @@
      "hegyvidék"
     ],
     "arany": 0.043,
-    "ertek_mm": 0.126,
-    "pct": 61
+    "ertek_mm": 0.101,
+    "pct": 57
    },
    {
     "kulcs": "m3",
@@ -4123,8 +4147,8 @@
      "kelet"
     ],
     "arany": 0.0206,
-    "ertek_mm": 0.037,
-    "pct": 57
+    "ertek_mm": 0.062,
+    "pct": 60
    }
   ],
   "idovonal": [
@@ -4889,6 +4913,12 @@
     "szint": 0.166,
     "m2": 0.126,
     "m3": 0.037
+   },
+   {
+    "nap": "2026-12-25",
+    "szint": 0.164,
+    "m2": 0.101,
+    "m3": 0.062
    }
   ],
   "megfogott_kihagyott_napokon": {
@@ -4952,7 +4982,7 @@
    "verzio": "789885424b"
   },
   "szondak": {
-   "nap": "2026-12-24",
+   "nap": "2026-12-25",
    "allomasok": [
     {
      "nev": "Apaj",
@@ -5075,6 +5105,12 @@
      "allapot": "egyutt"
     },
     {
+     "nev": "Egyek",
+     "lat": 47.6027,
+     "lon": 20.8323,
+     "allapot": "egyutt"
+    },
+    {
      "nev": "Előszállás",
      "lat": 46.7987,
      "lon": 18.8157,
@@ -5120,6 +5156,12 @@
      "nev": "Gyomaendrőd",
      "lat": 46.9233,
      "lon": 20.7842,
+     "allapot": "egyutt"
+    },
+    {
+     "nev": "Gyula",
+     "lat": 46.5646,
+     "lon": 21.2113,
      "allapot": "egyutt"
     },
     {
@@ -5321,6 +5363,12 @@
      "allapot": "egyutt"
     },
     {
+     "nev": "Mezőtúr",
+     "lat": 46.9696,
+     "lon": 20.5203,
+     "allapot": "egyutt"
+    },
+    {
      "nev": "Mindszent",
      "lat": 46.4538,
      "lon": 20.2191,
@@ -5354,12 +5402,6 @@
      "nev": "Nyírmártonfalva",
      "lat": 47.5854,
      "lon": 21.8492,
-     "allapot": "egyutt"
-    },
-    {
-     "nev": "Nyírvasvári",
-     "lat": 47.8232,
-     "lon": 22.1388,
      "allapot": "egyutt"
     },
     {
@@ -5420,6 +5462,12 @@
      "nev": "Röszke",
      "lat": 46.1516,
      "lon": 20.0896,
+     "allapot": "egyutt"
+    },
+    {
+     "nev": "Sarkad",
+     "lat": 46.7299,
+     "lon": 21.397,
      "allapot": "egyutt"
     },
     {
@@ -5592,7 +5640,7 @@
     }
    ],
    "db": {
-    "egyutt": 105,
+    "egyutt": 108,
     "helyi": 0,
     "ellenorizendo": 1
    },
@@ -5600,12 +5648,12 @@
     {
      "nev": "Szederkény",
      "allapot": "ellenorizendo",
-     "eso_mm": 5.0,
+     "eso_mm": 3.2,
      "irany": "több"
     }
    ],
    "eso_napok": 14
   }
  },
- "futasido_s": 55
+ "futasido_s": 60
 }
