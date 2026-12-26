@@ -3565,13 +3565,13 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-26T05:06:34+00:00",
+    "lekerve": "2026-12-26T06:36:37+00:00",
     "datum": "2026-12-25",
     "belepo": {
       "nev": "Duna, Dévény",
-      "hozam_m3s": 1370.0,
-      "vizallas_cm": 188.0,
-      "vizho_c": 5.3,
+      "hozam_m3s": 3659.0,
+      "vizallas_cm": 458.0,
+      "vizho_c": 5.1,
       "forras": "SHMÚ napi jelentés (shmu.sk), operatív, korrekció nélküli adat"
     },
     "kilepo": {
@@ -3580,39 +3580,39 @@
       "sokeves_atlag_m3s": 5100.0,
       "forras": "INHGA napi hidrológiai bulletin (hidro.ro), prózából kinyerve"
     },
-    "kulonbseg_m3s": 2430.0,
+    "kulonbseg_m3s": 141.0,
     "duna_profil": [
       {
         "nev": "Duna, Medve",
         "szerep": "profil",
         "forras_nev": "Medveďov - Dunaj",
-        "vizallas_cm": 142.0,
-        "hozam_m3s": 1254.0,
-        "vizho_c": 5.1
+        "vizallas_cm": 470.0,
+        "hozam_m3s": 3618.0,
+        "vizho_c": 5.0
       },
       {
         "nev": "Duna, Komárom",
         "szerep": "profil",
         "forras_nev": "Komárno - Dunaj",
-        "vizallas_cm": 194.0,
-        "hozam_m3s": 1550.0,
-        "vizho_c": 5.3
+        "vizallas_cm": 317.0,
+        "hozam_m3s": 2547.0,
+        "vizho_c": 5.1
       },
       {
         "nev": "Duna, Párkány",
         "szerep": "profil",
         "forras_nev": "Štúrovo - Dunaj",
-        "vizallas_cm": 139.0,
-        "hozam_m3s": 1776.0,
-        "vizho_c": 4.7
+        "vizallas_cm": 170.0,
+        "hozam_m3s": 2016.0,
+        "vizho_c": 4.3
       },
       {
         "nev": "Ipoly, Ipolyszalka",
         "szerep": "profil",
         "forras_nev": "Salka - Ipeľ",
-        "vizallas_cm": 142.0,
-        "hozam_m3s": 21.0,
-        "vizho_c": 6.4
+        "vizallas_cm": 136.0,
+        "hozam_m3s": 19.0,
+        "vizho_c": 5.8
       }
     ],
     "provenance": "mert",
@@ -4079,10 +4079,14 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": null,
-    "hiba": "Az SHMÚ tábla 19 sort ad, várt legalább 20 — az oldal szerkezete megváltozhatott.",
-    "provenance": "hianyzik",
-    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
+    "ertek": 15.0,
+    "vizallas_cm": 86.0,
+    "vizho_c": 5.0,
+    "provenance": "helyszini",
+    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
+    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
+    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
+    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -4997,7 +5001,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2026-12-26T06:07:05Z",
+    "keszult": "2026-12-26T06:36:42Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8108,14 +8112,22 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-26T03:36:21+00:00",
-    "adat_ido": "2026-12-26 01",
+    "futas_utc": "2026-12-26T06:36:43+00:00",
+    "adat_ido": "2026-12-26 07",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
     "arany_10cm": 0.0,
     "legmelyebb": null,
     "leghidegebb": [
+      {
+        "nev": "Jakabszállás",
+        "ido": "2026-12-26 07",
+        "t10": 2.7,
+        "t20": 4.4,
+        "fagy_cm": null,
+        "min10_24h": 2.7
+      },
       {
         "nev": "Kartal",
         "ido": "2026-12-26 01",
@@ -8141,6 +8153,14 @@
         "min10_24h": 3.4
       },
       {
+        "nev": "Csengele",
+        "ido": "2026-12-26 07",
+        "t10": 3.4,
+        "t20": 5.8,
+        "fagy_cm": null,
+        "min10_24h": 3.4
+      },
+      {
         "nev": "Sződ",
         "ido": "2026-12-26 01",
         "t10": 3.5,
@@ -8149,39 +8169,23 @@
         "min10_24h": 3.4
       },
       {
-        "nev": "Tata",
-        "ido": "2026-12-26 01",
+        "nev": "Kapoly",
+        "ido": "2026-12-26 07",
+        "t10": 3.5,
+        "t20": 4.7,
+        "fagy_cm": null,
+        "min10_24h": 3.5
+      },
+      {
+        "nev": "Mélykút",
+        "ido": "2026-12-26 07",
         "t10": 3.6,
-        "t20": 4.5,
+        "t20": 4.9,
         "fagy_cm": null,
         "min10_24h": 3.6
-      },
-      {
-        "nev": "Bernecebaráti",
-        "ido": "2026-12-26 01",
-        "t10": 3.7,
-        "t20": 4.8,
-        "fagy_cm": null,
-        "min10_24h": 3.7
-      },
-      {
-        "nev": "Tököl",
-        "ido": "2026-12-26 01",
-        "t10": 3.7,
-        "t20": 4.8,
-        "fagy_cm": null,
-        "min10_24h": 3.3
-      },
-      {
-        "nev": "Hernád",
-        "ido": "2026-12-26 01",
-        "t10": 3.8,
-        "t20": 5.0,
-        "fagy_cm": null,
-        "min10_24h": 3.8
       }
     ],
-    "median_t10": 5.2,
+    "median_t10": 5.0,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
