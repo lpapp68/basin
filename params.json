@@ -4787,7 +4787,7 @@
         "orak": 108
       }
     ],
-    "keszult": "2026-12-27T13:04:30Z",
+    "keszult": "2026-12-27T13:34:39Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8049,8 +8049,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-27T10:07:25+00:00",
-    "adat_ido": "2026-12-27 07",
+    "futas_utc": "2026-12-27T13:34:41+00:00",
+    "adat_ido": "2026-12-27 13",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8059,70 +8059,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-27 07",
+        "ido": "2026-12-27 13",
+        "t10": 1.3,
+        "t20": 2.3,
+        "fagy_cm": null,
+        "min10_24h": 1.3
+      },
+      {
+        "nev": "Jakabszállás",
+        "ido": "2026-12-27 13",
         "t10": 1.5,
-        "t20": 2.6,
+        "t20": 3.0,
         "fagy_cm": null,
         "min10_24h": 1.5
       },
       {
-        "nev": "Jakabszállás",
-        "ido": "2026-12-27 07",
-        "t10": 1.8,
-        "t20": 3.3,
-        "fagy_cm": null,
-        "min10_24h": 1.8
-      },
-      {
-        "nev": "Olaszfalu",
-        "ido": "2026-12-27 07",
-        "t10": 1.8,
-        "t20": 2.7,
-        "fagy_cm": null,
-        "min10_24h": 1.8
-      },
-      {
         "nev": "Kartal",
-        "ido": "2026-12-27 07",
+        "ido": "2026-12-27 13",
+        "t10": 1.6,
+        "t20": 2.8,
+        "fagy_cm": null,
+        "min10_24h": 1.6
+      },
+      {
+        "nev": "Szakoly",
+        "ido": "2026-12-27 13",
         "t10": 1.8,
-        "t20": 3.1,
+        "t20": 2.8,
         "fagy_cm": null,
         "min10_24h": 1.8
       },
       {
-        "nev": "Nyírmártonfalva",
-        "ido": "2026-12-27 07",
-        "t10": 1.9,
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-27 13",
+        "t10": 1.8,
         "t20": 3.0,
+        "fagy_cm": null,
+        "min10_24h": 1.8
+      },
+      {
+        "nev": "Tiszaeszlár",
+        "ido": "2026-12-27 13",
+        "t10": 1.9,
+        "t20": 3.1,
         "fagy_cm": null,
         "min10_24h": 1.9
       },
       {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-27 07",
+        "nev": "Sárospatak",
+        "ido": "2026-12-27 13",
         "t10": 2.0,
-        "t20": 3.3,
+        "t20": 4.2,
         "fagy_cm": null,
         "min10_24h": 2.0
       },
       {
-        "nev": "Tata",
-        "ido": "2026-12-27 07",
-        "t10": 2.1,
-        "t20": 3.0,
+        "nev": "Nyírmártonfalva",
+        "ido": "2026-12-27 13",
+        "t10": 2.0,
+        "t20": 2.8,
         "fagy_cm": null,
-        "min10_24h": 2.1
-      },
-      {
-        "nev": "Szakoly",
-        "ido": "2026-12-27 07",
-        "t10": 2.1,
-        "t20": 3.0,
-        "fagy_cm": null,
-        "min10_24h": 2.1
+        "min10_24h": 1.7
       }
     ],
-    "median_t10": 3.6,
+    "median_t10": 3.5,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
