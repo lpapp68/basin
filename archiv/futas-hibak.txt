@@ -1,1 +1,3 @@
-ERA5-Land parolgas keresztellenorzes: requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/5cb87a0f-b140-4ae4-8caf-f54c1a3ef07c/results The job has failed 
+IMERG műholdas csapadék:     raise HTTPError(req.full_url, code, msg, hdrs, fp) urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached 
+LSA SAF párolgás:     raise HTTPError(req.full_url, code, msg, hdrs, fp) urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached 
+ERA5-Land parolgas keresztellenorzes:     raise HTTPError(req.full_url, code, msg, hdrs, fp) urllib.error.HTTPError: HTTP Error 503: Backend.max_conn reached 
