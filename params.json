@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-27T03:06:15+00:00",
+    "lekerve": "2026-12-27T03:36:36+00:00",
     "datum": "2026-12-26",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -4931,7 +4931,7 @@
         "orak": 132
       }
     ],
-    "keszult": "2026-12-27T03:06:20Z",
+    "keszult": "2026-12-27T03:36:43Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8132,8 +8132,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-27T00:11:43+00:00",
-    "adat_ido": "2026-12-26 19",
+    "futas_utc": "2026-12-27T03:36:44+00:00",
+    "adat_ido": "2026-12-27 01",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8141,71 +8141,71 @@
     "legmelyebb": null,
     "leghidegebb": [
       {
-        "nev": "Olaszfalu",
-        "ido": "2026-12-26 19",
-        "t10": 2.5,
-        "t20": 3.3,
-        "fagy_cm": null,
-        "min10_24h": 2.5
-      },
-      {
-        "nev": "Kartal",
-        "ido": "2026-12-26 19",
-        "t10": 2.9,
-        "t20": 3.8,
-        "fagy_cm": null,
-        "min10_24h": 2.1
-      },
-      {
-        "nev": "Tata",
-        "ido": "2026-12-26 19",
-        "t10": 3.0,
-        "t20": 3.7,
-        "fagy_cm": null,
-        "min10_24h": 2.5
-      },
-      {
-        "nev": "Bernecebaráti",
-        "ido": "2026-12-26 19",
-        "t10": 3.1,
-        "t20": 3.9,
-        "fagy_cm": null,
-        "min10_24h": 2.8
-      },
-      {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-26 19",
-        "t10": 3.1,
-        "t20": 3.9,
-        "fagy_cm": null,
-        "min10_24h": 2.5
-      },
-      {
-        "nev": "Bakonypéterd",
-        "ido": "2026-12-26 19",
-        "t10": 3.3,
-        "t20": 4.2,
-        "fagy_cm": null,
-        "min10_24h": 3.0
-      },
-      {
         "nev": "Gemzse",
-        "ido": "2026-12-26 19",
-        "t10": 3.3,
-        "t20": 4.1,
+        "ido": "2026-12-27 01",
+        "t10": 1.9,
+        "t20": 3.1,
         "fagy_cm": null,
         "min10_24h": 1.8
       },
       {
+        "nev": "Olaszfalu",
+        "ido": "2026-12-27 01",
+        "t10": 2.0,
+        "t20": 3.0,
+        "fagy_cm": null,
+        "min10_24h": 2.0
+      },
+      {
+        "nev": "Kartal",
+        "ido": "2026-12-27 01",
+        "t10": 2.2,
+        "t20": 3.4,
+        "fagy_cm": null,
+        "min10_24h": 2.1
+      },
+      {
         "nev": "Jakabszállás",
-        "ido": "2026-12-26 19",
-        "t10": 3.3,
-        "t20": 4.6,
+        "ido": "2026-12-27 01",
+        "t10": 2.3,
+        "t20": 3.8,
+        "fagy_cm": null,
+        "min10_24h": 2.3
+      },
+      {
+        "nev": "Nyírmártonfalva",
+        "ido": "2026-12-27 01",
+        "t10": 2.3,
+        "t20": 3.5,
+        "fagy_cm": null,
+        "min10_24h": 2.3
+      },
+      {
+        "nev": "Tata",
+        "ido": "2026-12-27 01",
+        "t10": 2.4,
+        "t20": 3.3,
         "fagy_cm": null,
         "min10_24h": 2.4
+      },
+      {
+        "nev": "Szilvásvárad",
+        "ido": "2026-12-27 01",
+        "t10": 2.4,
+        "t20": 3.6,
+        "fagy_cm": null,
+        "min10_24h": 2.4
+      },
+      {
+        "nev": "Szakoly",
+        "ido": "2026-12-27 01",
+        "t10": 2.5,
+        "t20": 3.5,
+        "fagy_cm": null,
+        "min10_24h": 2.5
       }
     ],
-    "median_t10": 4.7,
+    "median_t10": 4.2,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
