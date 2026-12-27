@@ -3565,7 +3565,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-27T06:06:09+00:00",
+    "lekerve": "2026-12-27T06:32:52+00:00",
     "datum": "2026-12-26",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3605,6 +3605,14 @@
         "vizallas_cm": 324.0,
         "hozam_m3s": 3546.0,
         "vizho_c": 4.7
+      },
+      {
+        "nev": "Ipoly, Ipolyszalka",
+        "szerep": "profil",
+        "forras_nev": "Salka - Ipeľ",
+        "vizallas_cm": 121.0,
+        "hozam_m3s": 15.0,
+        "vizho_c": 5.7
       }
     ],
     "provenance": "mert",
@@ -3826,16 +3834,6 @@
         ]
       },
       {
-        "nev": "Méntelek",
-        "cm": 357.0,
-        "lat": 46.9611298647258,
-        "lon": 19.5633532894941,
-        "terkep_xy": [
-          511.4,
-          348.6
-        ]
-      },
-      {
         "nev": "Tiszaroff TR1",
         "cm": 357.0,
         "lat": 47.3922400782636,
@@ -3843,6 +3841,16 @@
         "terkep_xy": [
           644.5,
           255.2
+        ]
+      },
+      {
+        "nev": "Méntelek",
+        "cm": 357.0,
+        "lat": 46.9611298647258,
+        "lon": 19.5633532894941,
+        "terkep_xy": [
+          511.4,
+          348.6
         ]
       },
       {
@@ -4923,7 +4931,7 @@
         "orak": 132
       }
     ],
-    "keszult": "2026-12-27T06:06:13Z",
+    "keszult": "2026-12-27T06:32:58Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
