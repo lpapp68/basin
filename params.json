@@ -4074,14 +4074,10 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": 14.0,
-    "vizallas_cm": 82.0,
-    "vizho_c": 4.0,
-    "provenance": "helyszini",
-    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
-    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
-    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
-    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
+    "ertek": null,
+    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
+    "provenance": "hianyzik",
+    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -4646,7 +4642,7 @@
         "orak": 84
       }
     ],
-    "keszult": "2026-12-28T21:04:33Z",
+    "keszult": "2026-12-28T21:34:50Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8048,8 +8044,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-28T18:34:48+00:00",
-    "adat_ido": "2026-12-28 19",
+    "futas_utc": "2026-12-28T21:35:35+00:00",
+    "adat_ido": "2026-12-28 20",
     "allomas": 135,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8058,70 +8054,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-28 13",
+        "ido": "2026-12-28 19",
         "t10": 1.3,
         "t20": 2.0,
         "fagy_cm": null,
         "min10_24h": 1.2
       },
       {
-        "nev": "Tiszaeszlár",
-        "ido": "2026-12-28 13",
-        "t10": 1.7,
-        "t20": 2.5,
-        "fagy_cm": null,
-        "min10_24h": 1.5
-      },
-      {
         "nev": "Sárospatak",
-        "ido": "2026-12-28 13",
+        "ido": "2026-12-28 19",
         "t10": 1.8,
         "t20": 3.6,
         "fagy_cm": null,
         "min10_24h": 1.8
       },
       {
+        "nev": "Cigánd",
+        "ido": "2026-12-28 19",
+        "t10": 2.1,
+        "t20": 3.4,
+        "fagy_cm": null,
+        "min10_24h": 2.1
+      },
+      {
         "nev": "Nyíregyháza",
-        "ido": "2026-12-28 13",
-        "t10": 2.0,
+        "ido": "2026-12-28 19",
+        "t10": 2.3,
         "t20": 2.9,
         "fagy_cm": null,
         "min10_24h": 2.0
       },
       {
-        "nev": "Cigánd",
-        "ido": "2026-12-28 13",
-        "t10": 2.2,
-        "t20": 3.5,
+        "nev": "Nyírvasvári",
+        "ido": "2026-12-28 19",
+        "t10": 2.5,
+        "t20": 3.3,
         "fagy_cm": null,
-        "min10_24h": 2.2
+        "min10_24h": 2.4
       },
       {
-        "nev": "Kartal",
-        "ido": "2026-12-28 10",
-        "t10": 2.2,
+        "nev": "Fényeslitke",
+        "ido": "2026-12-28 19",
+        "t10": 2.5,
         "t20": 2.9,
         "fagy_cm": null,
-        "min10_24h": 1.6
-      },
-      {
-        "nev": "Szakoly",
-        "ido": "2026-12-28 13",
-        "t10": 2.3,
-        "t20": 2.8,
-        "fagy_cm": null,
-        "min10_24h": 1.8
+        "min10_24h": 2.5
       },
       {
         "nev": "Demecser",
-        "ido": "2026-12-28 13",
-        "t10": 2.4,
-        "t20": 3.2,
+        "ido": "2026-12-28 19",
+        "t10": 2.5,
+        "t20": 3.1,
         "fagy_cm": null,
         "min10_24h": 2.4
+      },
+      {
+        "nev": "Szakoly",
+        "ido": "2026-12-28 19",
+        "t10": 2.7,
+        "t20": 2.9,
+        "fagy_cm": null,
+        "min10_24h": 2.1
       }
     ],
-    "median_t10": 4.7,
+    "median_t10": 4.9,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
