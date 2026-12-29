@@ -1,8 +1,7 @@
 kert_nap=2026-12-28
 feldolgozott_nap=2026-12-27
-ido=2026-12-29T00:08:25Z
+ido=2026-12-29T00:36:29Z
 hol=bot
 visszalepes=igen
 --- naplo ---
 IMERG műholdas csapadék:     raise ConnectionError(e, request=request) requests.exceptions.ConnectionError: HTTPSConnectionPool(host='urs.earthdata.nasa.gov', port=443): Max retries exceeded with url: /api/users/find_or_create_token (Caused by NewConnectionError("HTTPSConnection(host='urs.earthdata.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")) 
-teljes medence falai:     raise URLError(err) urllib.error.URLError: <urlopen error [Errno 101] Network is unreachable> 
