@@ -3562,7 +3562,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-29T07:56:27+00:00",
+    "lekerve": "2026-12-29T08:06:56+00:00",
     "datum": "2026-12-28",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3747,14 +3747,14 @@
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 135.0,
+    "sullyedes_cm": 135.5,
     "evek": 10,
     "datum": "2026-12-29",
-    "kut_db": 501,
-    "melyult": 479,
+    "kut_db": 494,
+    "melyult": 472,
     "emelkedett": 18,
-    "also_kvartilis": 80.0,
-    "felso_kvartilis": 204.0,
+    "also_kvartilis": 79.5,
+    "felso_kvartilis": 204.5,
     "leginkabb": [
       {
         "nev": "Kiskunmajsa-Bodoglár",
@@ -3762,7 +3762,7 @@
       },
       {
         "nev": "Bugac",
-        "cm": 446.0
+        "cm": 445.5
       },
       {
         "nev": "Tázlár",
@@ -3975,6 +3975,7 @@
         "cm": 192.0,
         "lat": 47.4307031975603,
         "lon": 17.6268114889549,
+        "referencia": "Zirc",
         "terkep_xy": [
           226.0,
           246.8
@@ -4031,17 +4032,6 @@
         ]
       },
       {
-        "nev": "Csót-2",
-        "cm": 89.5,
-        "lat": 47.3571486469682,
-        "lon": 17.581753067218,
-        "referencia": "Zirc",
-        "terkep_xy": [
-          219.3,
-          262.8
-        ]
-      },
-      {
         "nev": "Szigetszentmiklós",
         "cm": -14.0,
         "lat": 47.3540089034996,
@@ -4054,7 +4044,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 501 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 494 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -4648,7 +4638,7 @@
         "orak": 84
       }
     ],
-    "keszult": "2026-12-29T07:56:33Z",
+    "keszult": "2026-12-29T08:07:02Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
