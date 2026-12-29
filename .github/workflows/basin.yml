@@ -85,6 +85,13 @@ jobs:
           echo "frissit.sh kilépési kód: $kod"
           exit $kod
 
+      # Hibás szövegű hír (2026-12-29): a kiemelt.js kihagyja, a lap kimegy nélküle. Itt kerül a nyilvántartásba;
+      # az új hibát az utolsó lépés jelzi, a publikálás után.
+      - name: Hírek ellenőrzése
+        run: |
+          node hirellenor.js data.json archiv/kihagyott-hirek.json "$RUNNER_TEMP/uj-hirhiba.txt" \
+            || echo "::warning::a hírellenőr nem futott le"
+
       - name: Archívum visszaírása
         run: |
           git config user.name  "basin-bot"
@@ -143,3 +150,11 @@ jobs:
           npx --yes wrangler pages deploy _publish \
             --project-name basin --commit-dirty=true >> "$RUNNER_TEMP/pub.txt" 2>&1 || { echo "Pages-kitétel hiba"; exit 1; }
           echo "publikálva"
+
+      # A lap ekkor már kint van. A piros futás egyetlen célja a GitHub-levél: hibánként egy, a következő futás újra zöld.
+      - name: Új hibás hír jelzése
+        run: |
+          if [ -s "$RUNNER_TEMP/uj-hirhiba.txt" ]; then
+            while IFS= read -r sor; do echo "::error title=Kihagyott hír (a lap frissült)::$sor"; done < "$RUNNER_TEMP/uj-hirhiba.txt"
+            exit 1
+          fi
