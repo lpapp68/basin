@@ -3561,7 +3561,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-30T03:36:16+00:00",
+    "lekerve": "2026-12-30T04:06:20+00:00",
     "datum": "2026-12-29",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3752,7 +3752,7 @@
     "kut_db": 493,
     "melyult": 470,
     "emelkedett": 19,
-    "also_kvartilis": 79.5,
+    "also_kvartilis": 80.0,
     "felso_kvartilis": 204.5,
     "leginkabb": [
       {
@@ -3765,7 +3765,7 @@
       },
       {
         "nev": "Tázlár",
-        "cm": 442.5
+        "cm": 442.0
       },
       {
         "nev": "Lajosmizse",
@@ -3801,7 +3801,7 @@
       },
       {
         "nev": "Tázlár",
-        "cm": 442.5,
+        "cm": 442.0,
         "lat": 46.5606028482933,
         "lon": 19.517643147905,
         "terkep_xy": [
@@ -3961,7 +3961,7 @@
       },
       {
         "nev": "Aba",
-        "cm": 195.5,
+        "cm": 194.5,
         "lat": 47.0260617066066,
         "lon": 18.5408629136489,
         "terkep_xy": [
@@ -4497,7 +4497,7 @@
         "orak": 60
       }
     ],
-    "keszult": "2026-12-30T03:36:21Z",
+    "keszult": "2026-12-30T04:06:24Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7933,7 +7933,7 @@
     "figyelmeztetes": "A tárolt víz a szondák köré osztott rétegekből számol (0–15, 15–25, 25–37,5, 37,5–52,5, 52,5–67,5, 67,5–75 cm). Ahol a front két szonda között jár, a réteg egésze a szonda értékét kapja, ezért a frissen nedvesedő rétegnél a becslés felfelé torzít. A talajban maradt hányad (ΔS / P) a szonda és a csapadékmérő helyi viszonyait együtt teszteli."
   },
   "hodtavak": {
-    "futas_utc": "2026-12-29T03:36:55+00:00",
+    "futas_utc": "2026-12-30T04:06:25+00:00",
     "forras": "https://forest.equora.institute/adat/hodtavak.json",
     "modszer": "https://forest.equora.institute/modszer/#hodtavak",
     "licenc": "CC BY 4.0 · EQUORA Institute; a vízfolyások az OpenStreetMapből: ODbL 1.0, © OpenStreetMap közreműködők",
