@@ -4364,7 +4364,7 @@
         "orak": 36
       }
     ],
-    "keszult": "2026-12-30T14:04:41Z",
+    "keszult": "2026-12-30T14:34:36Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -7990,8 +7990,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-30T11:34:38+00:00",
-    "adat_ido": "2026-12-30 07",
+    "futas_utc": "2026-12-30T14:34:38+00:00",
+    "adat_ido": "2026-12-30 13",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -7999,71 +7999,71 @@
     "legmelyebb": null,
     "leghidegebb": [
       {
-        "nev": "Gemzse",
-        "ido": "2026-12-30 07",
-        "t10": 1.9,
-        "t20": 2.5,
+        "nev": "Fényeslitke",
+        "ido": "2026-12-30 08",
+        "t10": 2.9,
+        "t20": 3.1,
         "fagy_cm": null,
-        "min10_24h": 1.4
+        "min10_24h": 2.4
       },
       {
-        "nev": "Tiszaeszlár",
-        "ido": "2026-12-30 07",
-        "t10": 2.1,
-        "t20": 3.0,
-        "fagy_cm": null,
-        "min10_24h": 2.1
-      },
-      {
-        "nev": "Jakabszállás",
-        "ido": "2026-12-30 07",
-        "t10": 2.2,
-        "t20": 3.8,
-        "fagy_cm": null,
-        "min10_24h": 2.2
-      },
-      {
-        "nev": "Sárospatak",
-        "ido": "2026-12-30 07",
-        "t10": 2.3,
-        "t20": 3.7,
-        "fagy_cm": null,
-        "min10_24h": 1.7
-      },
-      {
-        "nev": "Olaszfalu",
-        "ido": "2026-12-30 07",
-        "t10": 2.5,
+        "nev": "Szakoly",
+        "ido": "2026-12-30 03",
+        "t10": 3.1,
         "t20": 3.5,
+        "fagy_cm": null,
+        "min10_24h": 3.1
+      },
+      {
+        "nev": "Alsóvadász",
+        "ido": "2026-12-30 13",
+        "t10": 3.1,
+        "t20": 3.4,
+        "fagy_cm": null,
+        "min10_24h": 2.7
+      },
+      {
+        "nev": "Cigánd",
+        "ido": "2026-12-30 13",
+        "t10": 3.1,
+        "t20": 3.7,
         "fagy_cm": null,
         "min10_24h": 2.5
       },
       {
-        "nev": "Demecser",
-        "ido": "2026-12-30 07",
-        "t10": 2.7,
-        "t20": 3.3,
+        "nev": "Sárospatak",
+        "ido": "2026-12-30 13",
+        "t10": 3.2,
+        "t20": 3.6,
         "fagy_cm": null,
-        "min10_24h": 2.6
+        "min10_24h": 2.1
       },
       {
-        "nev": "Mélykút",
-        "ido": "2026-12-30 07",
-        "t10": 2.8,
-        "t20": 4.3,
+        "nev": "Mencshely",
+        "ido": "2026-12-30 13",
+        "t10": 3.3,
+        "t20": 4.1,
         "fagy_cm": null,
-        "min10_24h": 2.8
+        "min10_24h": 3.1
       },
       {
-        "nev": "Prügy",
-        "ido": "2026-12-30 07",
-        "t10": 2.8,
-        "t20": 3.9,
+        "nev": "Csongrád",
+        "ido": "2026-12-30 13",
+        "t10": 3.3,
+        "t20": 4.1,
         "fagy_cm": null,
-        "min10_24h": 2.8
+        "min10_24h": 2.9
+      },
+      {
+        "nev": "Enying",
+        "ido": "2026-12-30 13",
+        "t10": 3.3,
+        "t20": 3.6,
+        "fagy_cm": null,
+        "min10_24h": 2.7
       }
     ],
-    "median_t10": 4.2,
+    "median_t10": 4.5,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
