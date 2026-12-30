@@ -4075,14 +4075,10 @@
     "figyelmeztetes": "Ez a REFERENCIA-párolgás: mennyi víz párologna el egy alacsonyra nyírt, korlátlan vízellátású fűfelszínről. A tényleges párolgásra földi mérőhálózat nincs — az műholdas mérésből (LSA SAF) származik."
   },
   "hernad_hatarszelveny": {
-    "ertek": 12.0,
-    "vizallas_cm": 77.0,
-    "vizho_c": 4.2,
-    "provenance": "helyszini",
-    "forras": "SHMÚ (Szlovák Hidrometeorológiai Intézet) napi hidrológiai jelentés, Ždaňa – Hornád, az utolsó szlovák szelvény a határ előtt",
-    "megjegyzes": "A Hernád a Sajóba torkollik, a magyar Sajópüspöki mérce a torkolat fölött van — enélkül ez a hozam kimaradna a bejövő oldalról.",
-    "figyelmeztetes": "HTML-táblából olvasva, nem API-ból. A modul minden futáskor ellenőrzi a tábla szerkezetét; eltérés esetén nem ad értéket.",
-    "hivatkozas": "https://www.shmu.sk/sk/?page=110"
+    "ertek": null,
+    "hiba": "<urlopen error [Errno 101] Network is unreachable>",
+    "provenance": "hianyzik",
+    "forras": "SHMÚ napi hidrológiai jelentés, Ždaňa – Hornád"
   },
   "elorejelzes": {
     "szelvenyek": [
@@ -4093,58 +4089,38 @@
         "megjegyzes": "a főváros szelvénye",
         "pontok": [
           {
-            "ido": "2026-12-29 12:00:00",
-            "cm": 363.0,
+            "ido": "2026-12-30 12:00:00",
+            "cm": 321.0,
             "sav": 0.6
           },
           {
-            "ido": "2026-12-29 18:00:00",
-            "cm": 353.0,
+            "ido": "2026-12-30 18:00:00",
+            "cm": 313.0,
             "sav": 1.1
           },
           {
-            "ido": "2026-12-30 00:00:00",
-            "cm": 343.0,
+            "ido": "2026-12-31 00:00:00",
+            "cm": 306.0,
             "sav": 1.7
           },
           {
-            "ido": "2026-12-30 06:00:00",
-            "cm": 332.0,
+            "ido": "2026-12-31 06:00:00",
+            "cm": 299.0,
             "sav": 2.3
           },
           {
-            "ido": "2026-12-30 12:00:00",
-            "cm": 323.0,
+            "ido": "2026-12-31 12:00:00",
+            "cm": 293.0,
             "sav": 3.5
           },
           {
-            "ido": "2026-12-30 18:00:00",
-            "cm": 315.0,
-            "sav": 4.8
-          },
-          {
-            "ido": "2026-12-31 00:00:00",
-            "cm": 308.0,
-            "sav": 6.0
-          },
-          {
-            "ido": "2026-12-31 06:00:00",
-            "cm": 301.0,
-            "sav": 7.2
-          },
-          {
-            "ido": "2026-12-31 12:00:00",
-            "cm": 295.0,
-            "sav": 8.6
-          },
-          {
             "ido": "2026-12-31 18:00:00",
-            "cm": 288.0,
-            "sav": 10.0
+            "cm": 286.0,
+            "sav": 4.8
           }
         ],
-        "valtozas_cm": -75.0,
-        "orak": 60
+        "valtozas_cm": -35.0,
+        "orak": 36
       },
       {
         "statid": 128,
@@ -4153,58 +4129,38 @@
         "megjegyzes": "az ország alsó kapuja",
         "pontok": [
           {
-            "ido": "2026-12-29 12:00:00",
-            "cm": 422.0,
+            "ido": "2026-12-30 12:00:00",
+            "cm": 441.0,
             "sav": 0.5
           },
           {
-            "ido": "2026-12-29 18:00:00",
-            "cm": 436.0,
+            "ido": "2026-12-30 18:00:00",
+            "cm": 437.0,
             "sav": 1.0
           },
           {
-            "ido": "2026-12-30 00:00:00",
-            "cm": 442.0,
+            "ido": "2026-12-31 00:00:00",
+            "cm": 431.0,
             "sav": 1.6
           },
           {
-            "ido": "2026-12-30 06:00:00",
-            "cm": 445.0,
+            "ido": "2026-12-31 06:00:00",
+            "cm": 422.0,
             "sav": 2.1
           },
           {
-            "ido": "2026-12-30 12:00:00",
-            "cm": 445.0,
+            "ido": "2026-12-31 12:00:00",
+            "cm": 412.0,
             "sav": 2.8
           },
           {
-            "ido": "2026-12-30 18:00:00",
-            "cm": 442.0,
-            "sav": 3.5
-          },
-          {
-            "ido": "2026-12-31 00:00:00",
-            "cm": 436.0,
-            "sav": 4.2
-          },
-          {
-            "ido": "2026-12-31 06:00:00",
-            "cm": 428.0,
-            "sav": 4.9
-          },
-          {
-            "ido": "2026-12-31 12:00:00",
-            "cm": 419.0,
-            "sav": 5.5
-          },
-          {
             "ido": "2026-12-31 18:00:00",
-            "cm": 409.0,
-            "sav": 6.2
+            "cm": 403.0,
+            "sav": 3.5
           }
         ],
-        "valtozas_cm": -13.0,
-        "orak": 60
+        "valtozas_cm": -38.0,
+        "orak": 36
       },
       {
         "statid": 125,
@@ -4507,7 +4463,7 @@
         "orak": 60
       }
     ],
-    "keszult": "2026-12-30T09:06:42Z",
+    "keszult": "2026-12-30T09:38:10Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
