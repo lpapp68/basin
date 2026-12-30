@@ -3561,7 +3561,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 127 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2026-12-30T07:37:00+00:00",
+    "lekerve": "2026-12-30T08:07:05+00:00",
     "datum": "2026-12-29",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -3746,14 +3746,14 @@
     "figyelmeztetes": "Reanalízis: modell asszimilált megfigyeléssel, nem közvetlen mérés. Öt-hat napos késéssel érkezik, ezért visszamenőleges keresztellenőrzésre való, nem napi működésre."
   },
   "talajviz": {
-    "sullyedes_cm": 135.0,
+    "sullyedes_cm": 134.8,
     "evek": 10,
     "datum": "2026-12-30",
-    "kut_db": 493,
-    "melyult": 471,
+    "kut_db": 488,
+    "melyult": 466,
     "emelkedett": 19,
     "also_kvartilis": 79.0,
-    "felso_kvartilis": 204.0,
+    "felso_kvartilis": 204.5,
     "leginkabb": [
       {
         "nev": "Kiskunmajsa-Bodoglár",
@@ -3831,7 +3831,7 @@
       },
       {
         "nev": "Tiszaroff TR1",
-        "cm": 357.0,
+        "cm": 356.5,
         "lat": 47.3922400782636,
         "lon": 20.4661208159184,
         "terkep_xy": [
@@ -3847,16 +3847,6 @@
         "terkep_xy": [
           609.2,
           499.2
-        ]
-      },
-      {
-        "nev": "Kup-2",
-        "cm": 328.0,
-        "lat": 47.251231191448,
-        "lon": 17.4745767220833,
-        "terkep_xy": [
-          203.5,
-          285.7
         ]
       },
       {
@@ -3940,13 +3930,13 @@
         ]
       },
       {
-        "nev": "Gyarmat",
-        "cm": 216.5,
-        "lat": 47.4604054025085,
-        "lon": 17.4887951732272,
+        "nev": "Alsóújlak",
+        "cm": 211.5,
+        "lat": 47.0558566629553,
+        "lon": 16.8547349054333,
         "terkep_xy": [
-          205.6,
-          240.4
+          112.1,
+          328.1
         ]
       },
       {
@@ -3961,23 +3951,12 @@
       },
       {
         "nev": "Aba",
-        "cm": 194.0,
+        "cm": 193.5,
         "lat": 47.0260617066066,
         "lon": 18.5408629136489,
         "terkep_xy": [
           360.7,
           334.5
-        ]
-      },
-      {
-        "nev": "Lovászpatona",
-        "cm": 192.0,
-        "lat": 47.4307031975603,
-        "lon": 17.6268114889549,
-        "referencia": "Zirc",
-        "terkep_xy": [
-          226.0,
-          246.8
         ]
       },
       {
@@ -3992,12 +3971,22 @@
       },
       {
         "nev": "Prügy",
-        "cm": 154.0,
+        "cm": 153.0,
         "lat": 48.0805033165927,
         "lon": 21.2478269166859,
         "terkep_xy": [
           759.7,
           105.9
+        ]
+      },
+      {
+        "nev": "Fertőd",
+        "cm": 137.0,
+        "lat": 47.6127903966546,
+        "lon": 16.8631295080806,
+        "terkep_xy": [
+          113.4,
+          207.3
         ]
       },
       {
@@ -4021,6 +4010,16 @@
         ]
       },
       {
+        "nev": "Győrújbarát-Kisbarát",
+        "cm": 68.0,
+        "lat": 47.6229283117284,
+        "lon": 17.6452437161174,
+        "terkep_xy": [
+          228.7,
+          205.1
+        ]
+      },
+      {
         "nev": "Eger",
         "cm": -8.0,
         "lat": 47.8946522620158,
@@ -4028,6 +4027,17 @@
         "terkep_xy": [
           633.1,
           146.2
+        ]
+      },
+      {
+        "nev": "Sárszentmihály",
+        "cm": 140.0,
+        "lat": 47.1663655110122,
+        "lon": 18.3116494223041,
+        "referencia": "Zirc",
+        "terkep_xy": [
+          326.9,
+          304.1
         ]
       },
       {
@@ -4043,7 +4053,7 @@
       }
     ],
     "provenance": "helyszini",
-    "forras": "OVF nyílt adat-API, 493 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
+    "forras": "OVF nyílt adat-API, 488 talajvízkút; a mai és a 10 évvel ezelőtti azonos naptári időszak (±15 nap) medián szintjének különbsége",
     "figyelmeztetes": "A napi változás mediánja nulla: a talajvíz lassú rekesz, egyetlen nap alig mond róla valamit. Ezért évtizedes léptékben mérünk, azonos naptári időszakot összevetve — így az évszakos ciklus kiesik. Az országos érték a kutankénti különbségek mediánja."
   },
   "csapadek_omsz_mm_nap": {
@@ -4497,7 +4507,7 @@
         "orak": 60
       }
     ],
-    "keszult": "2026-12-30T07:37:06Z",
+    "keszult": "2026-12-30T08:07:12Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8094,8 +8104,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-30T05:07:00+00:00",
-    "adat_ido": "2026-12-30 03",
+    "futas_utc": "2026-12-30T08:07:13+00:00",
+    "adat_ido": "2026-12-30 07",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8104,70 +8114,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2026-12-30 01",
+        "ido": "2026-12-30 07",
         "t10": 1.9,
-        "t20": 2.6,
+        "t20": 2.5,
         "fagy_cm": null,
-        "min10_24h": 1.3
+        "min10_24h": 1.4
       },
       {
         "nev": "Tiszaeszlár",
-        "ido": "2026-12-30 01",
+        "ido": "2026-12-30 07",
+        "t10": 2.1,
+        "t20": 3.0,
+        "fagy_cm": null,
+        "min10_24h": 2.1
+      },
+      {
+        "nev": "Jakabszállás",
+        "ido": "2026-12-30 07",
         "t10": 2.2,
-        "t20": 3.4,
+        "t20": 3.8,
         "fagy_cm": null,
         "min10_24h": 2.2
       },
       {
         "nev": "Sárospatak",
-        "ido": "2026-12-30 01",
-        "t10": 2.6,
+        "ido": "2026-12-30 07",
+        "t10": 2.3,
         "t20": 3.7,
         "fagy_cm": null,
         "min10_24h": 1.7
       },
       {
-        "nev": "Nyírvasvári",
-        "ido": "2026-12-30 03",
-        "t10": 2.8,
-        "t20": 3.7,
+        "nev": "Olaszfalu",
+        "ido": "2026-12-30 07",
+        "t10": 2.5,
+        "t20": 3.5,
         "fagy_cm": null,
-        "min10_24h": 2.7
+        "min10_24h": 2.5
       },
       {
         "nev": "Demecser",
-        "ido": "2026-12-30 01",
+        "ido": "2026-12-30 07",
+        "t10": 2.7,
+        "t20": 3.3,
+        "fagy_cm": null,
+        "min10_24h": 2.6
+      },
+      {
+        "nev": "Mélykút",
+        "ido": "2026-12-30 07",
         "t10": 2.8,
-        "t20": 3.6,
+        "t20": 4.3,
         "fagy_cm": null,
         "min10_24h": 2.8
       },
       {
-        "nev": "Fényeslitke",
-        "ido": "2026-12-30 01",
-        "t10": 3.0,
-        "t20": 3.2,
+        "nev": "Prügy",
+        "ido": "2026-12-30 07",
+        "t10": 2.8,
+        "t20": 3.9,
         "fagy_cm": null,
-        "min10_24h": 2.4
-      },
-      {
-        "nev": "Jakabszállás",
-        "ido": "2026-12-30 01",
-        "t10": 3.1,
-        "t20": 4.7,
-        "fagy_cm": null,
-        "min10_24h": 3.1
-      },
-      {
-        "nev": "Szakoly",
-        "ido": "2026-12-30 01",
-        "t10": 3.1,
-        "t20": 3.6,
-        "fagy_cm": null,
-        "min10_24h": 3.1
+        "min10_24h": 2.8
       }
     ],
-    "median_t10": 4.7,
+    "median_t10": 4.2,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
@@ -8175,7 +8185,7 @@
       },
       "fagymentes": {
         "esemeny": 734,
-        "arany_median": 0.741
+        "arany_median": 0.739
       },
       "szabaly": {
         "rogzites": "2026-12-05",
