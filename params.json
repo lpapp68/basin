@@ -4991,7 +4991,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2027-01-01T02:07:08Z",
+    "keszult": "2027-01-01T02:37:43Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8745,8 +8745,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2026-12-31T23:34:35+00:00",
-    "adat_ido": "2026-12-31 22",
+    "futas_utc": "2027-01-01T02:38:29+00:00",
+    "adat_ido": "2027-01-01 01",
     "allomas": 135,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8755,70 +8755,70 @@
     "leghidegebb": [
       {
         "nev": "Fényeslitke",
-        "ido": "2026-12-31 19",
-        "t10": 4.0,
-        "t20": 3.9,
-        "fagy_cm": null,
-        "min10_24h": 3.0
-      },
-      {
-        "nev": "Szilvásvárad",
-        "ido": "2026-12-31 13",
+        "ido": "2027-01-01 01",
         "t10": 4.2,
-        "t20": 4.0,
+        "t20": 4.1,
         "fagy_cm": null,
         "min10_24h": 3.0
-      },
-      {
-        "nev": "Cigánd",
-        "ido": "2026-12-31 19",
-        "t10": 4.3,
-        "t20": 4.4,
-        "fagy_cm": null,
-        "min10_24h": 2.9
       },
       {
         "nev": "Sárospatak",
-        "ido": "2026-12-31 19",
-        "t10": 4.4,
-        "t20": 4.3,
+        "ido": "2027-01-01 01",
+        "t10": 4.6,
+        "t20": 4.5,
         "fagy_cm": null,
         "min10_24h": 2.7
       },
       {
         "nev": "Alsóvadász",
-        "ido": "2026-12-31 19",
-        "t10": 4.4,
-        "t20": 4.2,
+        "ido": "2027-01-01 01",
+        "t10": 4.6,
+        "t20": 4.4,
         "fagy_cm": null,
         "min10_24h": 3.3
       },
       {
+        "nev": "Cigánd",
+        "ido": "2027-01-01 01",
+        "t10": 4.6,
+        "t20": 4.6,
+        "fagy_cm": null,
+        "min10_24h": 2.9
+      },
+      {
+        "nev": "Olaszfalu",
+        "ido": "2027-01-01 01",
+        "t10": 4.7,
+        "t20": 4.7,
+        "fagy_cm": null,
+        "min10_24h": 3.1
+      },
+      {
         "nev": "Csaroda",
-        "ido": "2026-12-31 16",
-        "t10": 4.5,
-        "t20": 4.2,
+        "ido": "2027-01-01 01",
+        "t10": 4.8,
+        "t20": 4.6,
         "fagy_cm": null,
         "min10_24h": 3.8
       },
       {
         "nev": "Gemzse",
-        "ido": "2026-12-31 19",
-        "t10": 4.8,
-        "t20": 4.5,
+        "ido": "2027-01-01 01",
+        "t10": 4.9,
+        "t20": 4.6,
         "fagy_cm": null,
-        "min10_24h": 2.3
+        "min10_24h": 2.4
       },
       {
-        "nev": "Prügy",
-        "ido": "2026-12-31 19",
-        "t10": 4.9,
+        "nev": "Nyírvasvári",
+        "ido": "2026-12-31 22",
+        "t10": 5.0,
         "t20": 4.8,
         "fagy_cm": null,
-        "min10_24h": 3.2
+        "min10_24h": 3.4
       }
     ],
-    "median_t10": 5.9,
+    "median_t10": 6.0,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
