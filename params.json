@@ -4991,7 +4991,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2027-01-01T19:04:26Z",
+    "keszult": "2027-01-01T19:34:32Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
@@ -8745,8 +8745,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2027-01-01T16:04:35+00:00",
-    "adat_ido": "2027-01-01 16",
+    "futas_utc": "2027-01-01T19:34:33+00:00",
+    "adat_ido": "2027-01-01 19",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8755,70 +8755,70 @@
     "leghidegebb": [
       {
         "nev": "Olaszfalu",
-        "ido": "2027-01-01 13",
-        "t10": 3.7,
-        "t20": 4.0,
+        "ido": "2027-01-01 19",
+        "t10": 3.3,
+        "t20": 3.9,
         "fagy_cm": null,
-        "min10_24h": 3.6
+        "min10_24h": 3.3
       },
       {
-        "nev": "Fényeslitke",
-        "ido": "2027-01-01 13",
-        "t10": 4.6,
-        "t20": 4.4,
+        "nev": "Gemzse",
+        "ido": "2027-01-01 19",
+        "t10": 4.0,
+        "t20": 4.8,
         "fagy_cm": null,
-        "min10_24h": 3.6
+        "min10_24h": 4.0
       },
       {
         "nev": "Szilvásvárad",
-        "ido": "2027-01-01 13",
-        "t10": 4.6,
+        "ido": "2027-01-01 19",
+        "t10": 4.0,
         "t20": 4.7,
         "fagy_cm": null,
-        "min10_24h": 4.2
+        "min10_24h": 4.0
       },
       {
-        "nev": "Mencshely",
-        "ido": "2027-01-01 12",
-        "t10": 4.7,
-        "t20": 5.2,
-        "fagy_cm": null,
-        "min10_24h": 4.6
-      },
-      {
-        "nev": "Alsóvadász",
-        "ido": "2027-01-01 13",
-        "t10": 4.8,
+        "nev": "Fényeslitke",
+        "ido": "2027-01-01 19",
+        "t10": 4.5,
         "t20": 4.6,
         "fagy_cm": null,
         "min10_24h": 4.0
       },
       {
-        "nev": "Bernecebaráti",
-        "ido": "2027-01-01 13",
-        "t10": 4.9,
+        "nev": "Kartal",
+        "ido": "2027-01-01 19",
+        "t10": 4.5,
         "t20": 5.2,
         "fagy_cm": null,
-        "min10_24h": 4.8
+        "min10_24h": 4.5
       },
       {
-        "nev": "Cigánd",
-        "ido": "2027-01-01 13",
-        "t10": 4.9,
-        "t20": 5.1,
+        "nev": "Bernecebaráti",
+        "ido": "2027-01-01 19",
+        "t10": 4.6,
+        "t20": 5.2,
         "fagy_cm": null,
-        "min10_24h": 3.7
+        "min10_24h": 4.6
       },
       {
-        "nev": "Vasszentmihály",
-        "ido": "2027-01-01 13",
-        "t10": 5.0,
-        "t20": 5.1,
+        "nev": "Jakabszállás",
+        "ido": "2027-01-01 19",
+        "t10": 4.6,
+        "t20": 5.7,
         "fagy_cm": null,
-        "min10_24h": 4.4
+        "min10_24h": 4.6
+      },
+      {
+        "nev": "Szakoly",
+        "ido": "2027-01-01 19",
+        "t10": 4.6,
+        "t20": 5.2,
+        "fagy_cm": null,
+        "min10_24h": 4.6
       }
     ],
-    "median_t10": 5.9,
+    "median_t10": 5.7,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
