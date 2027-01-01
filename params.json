@@ -3559,12 +3559,12 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 126 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2027-01-01T05:46:42+00:00",
+    "lekerve": "2027-01-01T06:36:17+00:00",
     "datum": "2026-12-31",
     "belepo": {
       "nev": "Duna, Dévény",
-      "hozam_m3s": 2045.0,
-      "vizallas_cm": 279.0,
+      "hozam_m3s": 1963.0,
+      "vizallas_cm": 269.0,
       "vizho_c": 5.8,
       "forras": "SHMÚ napi jelentés (shmu.sk), operatív, korrekció nélküli adat"
     },
@@ -3574,39 +3574,39 @@
       "sokeves_atlag_m3s": 5100.0,
       "forras": "INHGA napi hidrológiai bulletin (hidro.ro), prózából kinyerve"
     },
-    "kulonbseg_m3s": 3355.0,
+    "kulonbseg_m3s": 3437.0,
     "duna_profil": [
       {
         "nev": "Duna, Medve",
         "szerep": "profil",
         "forras_nev": "Medveďov - Dunaj",
-        "vizallas_cm": 284.0,
-        "hozam_m3s": 2073.0,
-        "vizho_c": 6.0
+        "vizallas_cm": 244.0,
+        "hozam_m3s": 1813.0,
+        "vizho_c": 5.9
       },
       {
         "nev": "Duna, Komárom",
         "szerep": "profil",
         "forras_nev": "Komárno - Dunaj",
-        "vizallas_cm": 293.0,
-        "hozam_m3s": 2326.0,
-        "vizho_c": 6.0
+        "vizallas_cm": 260.0,
+        "hozam_m3s": 2043.0,
+        "vizho_c": 6.2
       },
       {
         "nev": "Duna, Párkány",
         "szerep": "profil",
         "forras_nev": "Štúrovo - Dunaj",
-        "vizallas_cm": 228.0,
-        "hozam_m3s": 2533.0,
-        "vizho_c": 5.3
+        "vizallas_cm": 204.0,
+        "hozam_m3s": 2312.0,
+        "vizho_c": 5.6
       },
       {
         "nev": "Ipoly, Ipolyszalka",
         "szerep": "profil",
         "forras_nev": "Salka - Ipeľ",
-        "vizallas_cm": 90.0,
-        "hozam_m3s": 7.59,
-        "vizho_c": 7.0
+        "vizallas_cm": 87.0,
+        "hozam_m3s": 6.92,
+        "vizho_c": 7.5
       }
     ],
     "provenance": "mert",
@@ -4995,7 +4995,7 @@
         "orak": 144
       }
     ],
-    "keszult": "2027-01-01T06:06:33Z",
+    "keszult": "2027-01-01T06:36:22Z",
     "provenance": "modellezett",
     "forras": "Országos Vízjelző Szolgálat (OVF) hydroinfo API, getfc — vízállás-előrejelzés hatóránként",
     "megjegyzes": "Ez az OVSZ hivatalos előrejelzése, nem a lap saját számítása. A sáv (±) a szolgálat saját bizonytalansági becslése, amely az idővel nő.",
