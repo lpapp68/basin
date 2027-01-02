@@ -3557,7 +3557,7 @@
     "figyelmeztetes": "Számított mennyiség: a talajnedvesség-mérésből és a szántóföldi vízkapacitásból az OVF modellje adja. Az átlag mind a 126 állomásból számol; a térképre tíz, egymástól távoli állomás kerül, hogy olvasható maradjon."
   },
   "mdb_falak": {
-    "lekerve": "2027-01-02T07:09:15+00:00",
+    "lekerve": "2027-01-02T07:40:13+00:00",
     "datum": "2027-01-01",
     "belepo": {
       "nev": "Duna, Dévény",
@@ -8747,8 +8747,8 @@
     "kozelito_leiras": "A hód védett faj; a vár és a gát zavarása tilos. A hódtavak helyét ezért környezetvédelmi okból csak egy kb. 10 km-es négyzet pontosságával közöljük; a négyzet neve a középpontjához legközelebbi település."
   },
   "talajfagy": {
-    "futas_utc": "2027-01-02T04:37:55+00:00",
-    "adat_ido": "2027-01-02 01",
+    "futas_utc": "2027-01-02T07:44:59+00:00",
+    "adat_ido": "2027-01-02 07",
     "allomas": 136,
     "fagyott_10cm": 0,
     "fagyott_10cm_24h": 0,
@@ -8757,70 +8757,70 @@
     "leghidegebb": [
       {
         "nev": "Gemzse",
-        "ido": "2027-01-02 01",
-        "t10": 2.3,
-        "t20": 3.4,
+        "ido": "2027-01-02 07",
+        "t10": 1.9,
+        "t20": 2.8,
         "fagy_cm": null,
-        "min10_24h": 2.3
+        "min10_24h": 1.8
       },
       {
         "nev": "Olaszfalu",
-        "ido": "2027-01-02 01",
-        "t10": 3.0,
+        "ido": "2027-01-02 07",
+        "t10": 3.1,
         "t20": 3.5,
         "fagy_cm": null,
         "min10_24h": 2.9
       },
       {
-        "nev": "Tiszaeszlár",
-        "ido": "2027-01-02 01",
-        "t10": 3.1,
-        "t20": 4.3,
+        "nev": "Fényeslitke",
+        "ido": "2027-01-02 07",
+        "t10": 3.4,
+        "t20": 3.8,
         "fagy_cm": null,
-        "min10_24h": 3.1
+        "min10_24h": 3.4
       },
       {
         "nev": "Szilvásvárad",
-        "ido": "2027-01-02 01",
-        "t10": 3.1,
-        "t20": 4.2,
+        "ido": "2027-01-02 07",
+        "t10": 3.5,
+        "t20": 4.0,
         "fagy_cm": null,
         "min10_24h": 3.1
       },
       {
         "nev": "Sárospatak",
-        "ido": "2027-01-02 01",
-        "t10": 3.2,
-        "t20": 4.9,
+        "ido": "2027-01-02 07",
+        "t10": 3.6,
+        "t20": 4.6,
         "fagy_cm": null,
-        "min10_24h": 3.2
+        "min10_24h": 3.0
       },
       {
-        "nev": "Kartal",
-        "ido": "2027-01-02 01",
-        "t10": 3.2,
-        "t20": 4.5,
+        "nev": "Alsóvadász",
+        "ido": "2027-01-02 07",
+        "t10": 3.6,
+        "t20": 4.1,
         "fagy_cm": null,
-        "min10_24h": 3.2
+        "min10_24h": 3.5
+      },
+      {
+        "nev": "Cigánd",
+        "ido": "2027-01-02 07",
+        "t10": 3.6,
+        "t20": 4.6,
+        "fagy_cm": null,
+        "min10_24h": 3.6
       },
       {
         "nev": "Szakoly",
-        "ido": "2027-01-02 01",
-        "t10": 3.4,
-        "t20": 4.2,
+        "ido": "2027-01-02 07",
+        "t10": 3.7,
+        "t20": 4.0,
         "fagy_cm": null,
-        "min10_24h": 3.4
-      },
-      {
-        "nev": "Jakabszállás",
-        "ido": "2027-01-02 01",
-        "t10": 3.5,
-        "t20": 4.8,
-        "fagy_cm": null,
-        "min10_24h": 3.5
+        "min10_24h": 3.3
       }
     ],
-    "median_t10": 4.9,
+    "median_t10": 5.0,
     "teszt": {
       "fagyott": {
         "esemeny": 0,
